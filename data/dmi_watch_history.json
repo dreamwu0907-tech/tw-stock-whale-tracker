@@ -222,7 +222,19 @@
     },
     {
       "date": "20261127",
-      "stocks": []
+      "stocks": [
+        {
+          "code": "2885",
+          "name": "元大金",
+          "close": 63.2,
+          "dmi_pick_score": 100,
+          "dmi_signal_label": "三條件交叉合格",
+          "plus_di": 25.37,
+          "minus_di": 23.59,
+          "adx": 17.16,
+          "score": 76
+        }
+      ]
     }
   ],
   "picks": [
@@ -1317,6 +1329,21 @@
         }
       ],
       "outcomes": {}
+    },
+    {
+      "date": "20261127",
+      "code": "2885",
+      "name": "元大金",
+      "entry_close": 63.2,
+      "dmi_pick_score": 100,
+      "signal": "三條件交叉合格",
+      "observations": [
+        {
+          "date": "20261127",
+          "close": 63.2
+        }
+      ],
+      "outcomes": {}
     }
   ],
   "stats": {
@@ -1336,5 +1363,5 @@
       "average_return_pct": -10.37
     }
   },
-  "updated_at": "2026-11-27 19:08 Taipei"
+  "updated_at": "2026-11-28 21:59 Taipei"
 }

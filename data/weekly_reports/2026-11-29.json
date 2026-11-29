@@ -1,0 +1,692 @@
+{
+  "status": "published",
+  "generated_at": "2026-11-29T19:50:54+08:00",
+  "period_start": "2026-11-21T18:40:50.994370+08:00",
+  "period_end": "2026-11-28T18:40:50.994370+08:00",
+  "article_count": 180,
+  "model": "ChatGPT manual analysis with source verification",
+  "source_method": "Google News RSS 180 headlines/snippets（5/10搜尋主題實際進入資料集）＋公司公告、月營收、公開行情與可信媒體補查；RSS不是完整新聞全文。",
+  "collection_errors": [],
+  "report": {
+    "executive_summary": "本週核心訊號是「AI與資料中心供應鏈營運數據仍強，但市場資金尚未確認風險解除」。台積電、封測、AI伺服器ODM及電源散熱的10月營收提供實際成長證據；另一方面，台股在前一週大跌後反彈9.09%，外資本週仍賣超約2,818億元、三大法人合計賣超約2,916億元。優先研究 Wistron（3231）、大銀微系統（4576）與華城（1519）；但三者都需要後續量價、籌碼與營收認列確認，不能把反彈或產業題材當成買進訊號。",
+    "global_macro": "11/21–11/28 RSS 原始資料共180則，但實際只涵蓋5個搜尋主題（AI/資料中心64、半導體/HBM29、機器人52、國防28、金融市場7）；其餘5個主題因收集器先前全域180則截斷而未進入資料集。本週報另以公司公告、營收、市場與可信媒體來源補查電網、生技、原物料、台股供應鏈及衛星/6G。台股11/23–11/27大幅反彈，TAIEX週漲9.09%、TPEx週漲8.53%，但外資週賣超281.802億元? 注意單位應為新台幣281.802 billion（約2,818億元）；投信買超90.377 billion（約904億元），自營商賣超100.190 billion（約1,002億元），三大法人合計仍賣超291.614 billion（約2,916億元）。因此本週行情更像高波動修復，而非資金流向已全面轉多。AI需求證據與資本市場對投資回收、出口管制及估值的疑慮同時存在。",
+    "industries": [
+      {
+        "name": "AI半導體／先進封裝／HBM／AI伺服器",
+        "direction": "中長期偏多；短期震盪與估值再定價風險高",
+        "trend_stage": "產能擴張與量產爬坡；營收已反映部分需求，但供應鏈利潤分配仍需驗證",
+        "short_term": "台積電2026年10月營收5,868.9億元、年增59.7%，前10月年增43.3%。日月光10月營收886.15億元、年增47.1%，前10月年增32.2%，Q3 EPS 6.13元。緯創10月營收4,026.1億元、年增117.6%，前10月年增99.5%，Q3 EPS 5.74元；Q3並通過台灣廠區追加資本支出及墨西哥伺服器產能投資。廣達10月營收3,533億元、年增104%，前10月年增約99.9%。以上是營收或公司財報證據，不代表所有供應商均有相同訂單或獲利增幅。",
+        "long_term": "GPU/ASIC、HBM、Chiplet及先進封裝的需求持續帶動晶圓製造、封測、伺服器整機與供電/散熱。市場接下來會更重視資本支出轉化成營收、毛利率、現金流、產能利用率及客戶集中度。",
+        "evidence": [
+          {
+            "claim": "台積電官方公布2026年10月營收5,868.9億元，月增14.7%、年增59.7%；前10月年增43.3%。",
+            "url": "https://pr.tsmc.com/schinese/news/3349"
+          },
+          {
+            "claim": "日月光Q3營收2,441.61億元、年增44.8%，Q3 EPS 6.13元；10月營收約886.15億元、年增47.1%。",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/ase-technology-holding-co-ltd-064500402.html"
+          },
+          {
+            "claim": "緯創官方Q3報告：前三季EPS 13.54元；Q3 EPS 5.74元，並核准台南/新竹追加資本支出與墨西哥伺服器產能投資。",
+            "url": "https://www.wistron.com/en/Newsroom/2026-11-11"
+          },
+          {
+            "claim": "10月台灣AI伺服器ODM營收統計：廣達10月營收約3,533億元、年增104%，前10月約99.9%年增；該資料由公開月營收整理，仍以公司MOPS公告為準。",
+            "url": "https://taipeiledger.com/revenue/2026-10/"
+          }
+        ],
+        "risks": [
+          "AI資料中心投資回收與現金流疑慮可能造成估值快速調整。",
+          "美國出口許可政策及區域資料中心採購限制可能改變專案時程。",
+          "ODM營收規模大、產品組合與毛利率可能偏低，營收成長不能直接換算EPS成長。",
+          "本週未取得個股完整法人、DMI與歷史回測，未提供總分或進場價。"
+        ],
+        "taiwan_candidates": [
+          {
+            "ticker": "3711",
+            "company": "日月光投控",
+            "category": "A_trend_beneficiary",
+            "role": "先進封裝與測試",
+            "why_benefit": "封裝/測試營收與Q3獲利均有直接數據；10月營收年增47.1%，Q3 EPS6.13元，屬直接受惠AI/HPC封裝需求的營運證據。",
+            "catalyst": "先進封裝稼動率、產能擴張與客戶新產品量產。",
+            "evidence_urls": [
+              "https://finance.yahoo.com/markets/stocks/articles/ase-technology-holding-co-ltd-064500402.html",
+              "https://toalpha.tw/en/stock/3711/revenue"
+            ],
+            "risks": [
+              "擴產、折舊與產品組合會影響毛利率。",
+              "股價週反彈12.47%，短期可能已反映部分改善。"
+            ],
+            "price_reflection": "11/27收盤514元；本週約+12.47%。營收與獲利證據強，但短期價格已反彈，未有DMI/籌碼確認。",
+            "score": {
+              "industry_trend": 24,
+              "fundamentals": 23,
+              "capital_flow": null,
+              "technical_position": null,
+              "valuation_risk": 5,
+              "total_score": null
+            },
+            "score_rationale": "產業與公司基本面可量化；資金、技術及估值完整資料不足，故不計總分。"
+          },
+          {
+            "ticker": "3231",
+            "company": "緯創",
+            "category": "A_trend_beneficiary",
+            "role": "AI伺服器ODM",
+            "why_benefit": "10月營收4,026.1億元、年增117.6%，前10月年增99.5%；Q3 EPS5.74元，並擴充台灣及墨西哥伺服器產能。",
+            "catalyst": "AI伺服器出貨、產能擴張與客戶專案交付。",
+            "evidence_urls": [
+              "https://www.wistron.com/en/Newsroom/2026-11-11",
+              "https://toalpha.tw/en/stock/3231/revenue"
+            ],
+            "risks": [
+              "ODM毛利率/淨利率通常低於營收增幅，需追蹤EPS、現金流與產品組合。",
+              "AI伺服器客戶集中與供應鏈長短料可能造成月營收波動。"
+            ],
+            "price_reflection": "11/27收盤162元，週漲約10.20%；市場已反彈，需等價格與法人流向穩定。",
+            "score": {
+              "industry_trend": 24,
+              "fundamentals": 23,
+              "capital_flow": null,
+              "technical_position": null,
+              "valuation_risk": 4,
+              "total_score": null
+            },
+            "score_rationale": "營收、Q3財報及資本支出有官方證據；缺完整籌碼/技術序列，總分留白。"
+          },
+          {
+            "ticker": "2382",
+            "company": "廣達",
+            "category": "A_trend_beneficiary",
+            "role": "AI伺服器ODM",
+            "why_benefit": "2026年10月營收約3,533億元、年增104%，前10月年增約99.9%，顯示AI伺服器與其他業務合併營收強勢。",
+            "catalyst": "AI伺服器/機櫃出貨與客戶擴建資料中心。",
+            "evidence_urls": [
+              "https://taipeiledger.com/revenue/2026-10/",
+              "https://www.investing.com/equities/quanta-historical-data"
+            ],
+            "risks": [
+              "合併營收包含其他產品，不能把全部增長歸因AI。",
+              "需追蹤毛利率、EPS、客戶集中與資本支出。"
+            ],
+            "price_reflection": "11/27收盤278元；本週日線大幅震盪，尚未完成個股DMI及法人流向查核。",
+            "score": {
+              "industry_trend": 24,
+              "fundamentals": 21,
+              "capital_flow": null,
+              "technical_position": null,
+              "valuation_risk": 4,
+              "total_score": null
+            },
+            "score_rationale": "月營收支持產業成長，盈利率、估值及籌碼尚未充分查核。"
+          }
+        ]
+      },
+      {
+        "name": "AI電源／液冷／電網與重電",
+        "direction": "中長期偏多；電網與供電是AI資料中心的實體瓶頸之一",
+        "trend_stage": "供電、散熱及電網設備需求擴張；部分股價已大幅反彈",
+        "short_term": "台達電10月營收746.66億元、年增30.12%，前10月年增36.32%。奇鋐10月營收221億元、年增34.4%，前10月年增65.6%，Q3 EPS29.32元。華城11/25表示重電訂單能見度延伸至2030年，AIDC機櫃供電規格與客戶需求仍在洽談，2027年可能較明朗；但華城10月營收年減15.38%，前10月年減2.49%，因此 backlog 與營收認列存在落差。",
+        "long_term": "AI機櫃功率提升、電網併接、變壓器、電源、液冷與資料中心建設持續形成需求。投資判斷需拆分公司既有電力/工業業務與AIDC新增營收，避免將全公司營收視為AI營收。",
+        "evidence": [
+          {
+            "claim": "台達電10月營收746.66億元、年增30.12%，前10月年增36.32%。",
+            "url": "https://money.udn.com/money/story/5612/9867262"
+          },
+          {
+            "claim": "奇鋐10月營收約221億元、年增34.4%，前10月年增65.6%；Q3 EPS29.32元。",
+            "url": "https://buytwstock.com/stock/3017"
+          },
+          {
+            "claim": "華城11/25表示部分重電訂單能見度至2030年，AIDC機櫃供電系統規格與客戶需求仍在洽談，預計2027年較明朗。",
+            "url": "https://www.cna.com.tw/news/afe/202611250196.aspx"
+          },
+          {
+            "claim": "華城2026年10月營收18.89億元、年減15.38%，前10月年減2.49%。",
+            "url": "https://tw.stock.yahoo.com/news/%E8%8F%AF%E5%9F%8E-115%E5%B9%B410%E6%9C%88%E7%87%9F%E6%94%B618-89%E5%84%84-%E5%B9%B4%E6%B8%9B15-38-091000733.html"
+          }
+        ],
+        "risks": [
+          "電網與變壓器交貨期長，專案交付可能受產能與物流影響。",
+          "華城AIDC規格洽談不是已確認新訂單；營收仍低於去年同期。",
+          "散熱與電源股本週反彈幅度大，追高風險上升。"
+        ],
+        "taiwan_candidates": [
+          {
+            "ticker": "2308",
+            "company": "台達電",
+            "category": "A_trend_beneficiary",
+            "role": "AI電源、電力與散熱",
+            "why_benefit": "10月營收年增30.12%，前10月年增36.32%，電源與資料中心基礎設施業務占比具體。",
+            "catalyst": "AI電源、資料中心基礎設施與液冷產品出貨。",
+            "evidence_urls": [
+              "https://money.udn.com/money/story/5612/9867262",
+              "https://news.cnyes.com/news/id/6653659"
+            ],
+            "risks": [
+              "公司多元業務，不能將全營收視為AI營收。",
+              "股價本週約+25%，短線反彈過快。"
+            ],
+            "price_reflection": "11/27收盤1,125元，本週約+25%；月內仍大幅修正，反彈幅度已顯著，暫不以追價方式研究。",
+            "score": {
+              "industry_trend": 23,
+              "fundamentals": 22,
+              "capital_flow": null,
+              "technical_position": null,
+              "valuation_risk": 3,
+              "total_score": null
+            },
+            "score_rationale": "營收有實證；短期價格反彈與估值風險提高，未查完整技術/籌碼。"
+          },
+          {
+            "ticker": "3017",
+            "company": "奇鋐",
+            "category": "A_trend_beneficiary",
+            "role": "AI伺服器液冷/散熱",
+            "why_benefit": "10月營收年增34.4%、前10月年增65.6%，Q3 EPS29.32元；公司產品組合與AI伺服器散熱需求關聯具體。",
+            "catalyst": "新一代GPU/ASIC伺服器散熱與液冷方案出貨。",
+            "evidence_urls": [
+              "https://buytwstock.com/stock/3017"
+            ],
+            "risks": [
+              "散熱專案與客戶集中、毛利率及產能需持續驗證。",
+              "未取得本週個股法人與DMI，價格位置需另查。"
+            ],
+            "price_reflection": "11/27收盤2,805元；股價低於MA60但高於MA20附近，TTM本益比約31倍（依公開資料計算），尚非低估判定。",
+            "score": {
+              "industry_trend": 23,
+              "fundamentals": 22,
+              "capital_flow": null,
+              "technical_position": null,
+              "valuation_risk": 3,
+              "total_score": null
+            },
+            "score_rationale": "營收/EPS支持基本面，但估值及完整技術/資金資料不足。"
+          },
+          {
+            "ticker": "1519",
+            "company": "華城",
+            "category": "B_early_potential",
+            "role": "重電、變壓器與AIDC供電",
+            "why_benefit": "公司表示重電訂單能見度延伸至2030年，AIDC機櫃供電規格洽談可能在2027年明朗；但10月營收年減15.38%、前10月年減2.49%，尚未由月營收確認轉折。",
+            "catalyst": "北美電網、變壓器交付與AIDC供電系統規格確認。",
+            "evidence_urls": [
+              "https://www.cna.com.tw/news/afe/202611250196.aspx",
+              "https://tw.stock.yahoo.com/news/%E8%8F%AF%E5%9F%8E-115%E5%B9%B410%E6%9C%88%E7%87%9F%E6%94%B618-89%E5%84%84-%E5%B9%B4%E6%B8%9B15-38-091000733.html"
+            ],
+            "risks": [
+              "AIDC客戶規格洽談不等於已取得訂單。",
+              "月營收仍年減，訂單到營收認列時間較長。",
+              "估值約31.6倍本益比（公開行情資料），需以未來EPS驗證。"
+            ],
+            "price_reflection": "11/27收盤484元，較11/20收盤421.5元反彈約14.8%；短線反彈已反映部分期待。",
+            "score": {
+              "industry_trend": 21,
+              "fundamentals": 16,
+              "capital_flow": null,
+              "technical_position": null,
+              "valuation_risk": 3,
+              "total_score": null
+            },
+            "score_rationale": "長期訂單能見度為正面，但月營收尚未轉強且新AIDC訂單未確認。"
+          }
+        ]
+      },
+      {
+        "name": "機器人／自動化／精密傳動與CPO檢測",
+        "direction": "中長期偏多；工業導入與精密定位先於大規模人形機器人普及",
+        "trend_stage": "商業化驗證與小批量出貨；仍未進入廣泛量產階段",
+        "short_term": "Volvo Cars於11/26公布在比利時Ghent工廠訓練Hexagon AEON人形機器人，目標2027年工廠試點、2027年中起投入實際生產，這是導入驗證而非大量採購。台灣上銀10月營收年增35.66%、前10月年增25.11%，公司表示線性滑軌與半導體設備需求及美系機器人客戶小批量訂單有助能見度。大銀微系統10月營收年增68.75%、前10月年增59.29%，公司CPO高階檢測定位平台訂單能見度至2027年中。",
+        "long_term": "工業自動化、精密傳動、直驅馬達、定位平台與機器人整合可受惠缺工、半導體製程及高精度檢測需求；人形機器人仍需成本、可靠度、安全及投資回收驗證。",
+        "evidence": [
+          {
+            "claim": "Volvo Cars於Ghent工廠訓練Hexagon AEON人形機器人，計畫2027年上半年試點，目標2027年中開始投入生產。",
+            "url": "https://robotics.hexagon.com/volvo-cars-aeon-humanoid-robots-for-manufacturing/"
+          },
+          {
+            "claim": "上銀10月營收28.50億元、年增35.66%，前10月年增25.11%；公司報告線性滑軌/半導體設備與機器人客戶小批量需求。",
+            "url": "https://www.cna.com.tw/news/afe/202611050177.aspx"
+          },
+          {
+            "claim": "大銀微系統10月營收4.10億元、年增68.75%，前10月年增59.29%；CPO高階檢測定位平台訂單能見度至2027年中。",
+            "url": "https://www.cna.com.tw/news/afe/202611110282.aspx"
+          }
+        ],
+        "risks": [
+          "人形機器人小批量訂單不等於量產訂單。",
+          "CPO檢測平台訂單能見度不代表全公司營收都來自CPO。",
+          "產業導入仍需安全、維護、成本及投資回收驗證。"
+        ],
+        "taiwan_candidates": [
+          {
+            "ticker": "2049",
+            "company": "上銀",
+            "category": "B_early_potential",
+            "role": "精密傳動與機器人/半導體設備",
+            "why_benefit": "10月營收年增35.66%、前10月年增25.11%，公司揭露線性滑軌與半導體設備需求、機器人客戶小批量訂單。",
+            "catalyst": "精密傳動在半導體設備、工業機器人及人形機器人逐步導入。",
+            "evidence_urls": [
+              "https://www.cna.com.tw/news/afe/202611050177.aspx",
+              "https://news.cnyes.com/news/id/6648334"
+            ],
+            "risks": [
+              "小批量訂單尚非大量量產。",
+              "11/27收盤與完整法人/DMI資料本次未核實。"
+            ],
+            "price_reflection": "本次未取得11/27可靠收盤價與最新DMI/法人序列，不能判斷是否尚未發動。",
+            "score": {
+              "industry_trend": 22,
+              "fundamentals": 20,
+              "capital_flow": null,
+              "technical_position": null,
+              "valuation_risk": 5,
+              "total_score": null
+            },
+            "score_rationale": "營收與公司供應鏈資訊支持研究，但價格、資金及量產規模仍待確認。"
+          },
+          {
+            "ticker": "4576",
+            "company": "大銀微系統",
+            "category": "B_early_potential",
+            "role": "精密定位、直驅馬達與CPO檢測平台",
+            "why_benefit": "10月營收4.10億元、年增68.75%，前10月年增59.29%；公司表示CPO高階檢測定位平台訂單能見度至2027年中。",
+            "catalyst": "矽光子/CPO檢測平台量產、半導體設備與新品交付。",
+            "evidence_urls": [
+              "https://www.cna.com.tw/news/afe/202611110282.aspx",
+              "https://statementdog.com/analysis/4576/monthly-revenue"
+            ],
+            "risks": [
+              "訂單能見度不等於收入已全部認列。",
+              "11/27本益比約36.1倍，估值與客戶集中風險較高。"
+            ],
+            "price_reflection": "11/27收盤174元，市場已關注CPO與精密定位題材，尚未確認技術底部。",
+            "score": {
+              "industry_trend": 22,
+              "fundamentals": 22,
+              "capital_flow": null,
+              "technical_position": null,
+              "valuation_risk": 3,
+              "total_score": null
+            },
+            "score_rationale": "營收及訂單能見度有證據；估值、資金與技術資料不足，總分留白。"
+          }
+        ]
+      },
+      {
+        "name": "國防／航太／無人系統",
+        "direction": "全球需求方向偏多；台灣個股仍需逐一確認在手訂單與交付",
+        "trend_stage": "多年度採購與供應鏈擴產；並非所有國防題材股同步受惠",
+        "short_term": "Reuters於11/26報導五個歐洲國家共同採購超過430輛CV90戰鬥車、總額超過75億歐元，反映多年度防務採購與共同採購趨勢。台灣漢翔（2634）10月營收年增4.91%、前10月年增6.95%，但本週未查到能直接連結此全球採購事件或新國防訂單的公司公告，僅列監測，不列候選推薦。",
+        "long_term": "國防預算、無人系統、航太維修與電子化需求可形成多年訂單，但交付週期、政府預算、合約與產能是主要限制。",
+        "evidence": [
+          {
+            "claim": "五個歐洲國家共同採購CV90車輛，Reuters報導採購超過430輛、價值超過75億歐元。",
+            "url": "https://www.reuters.com/business/aerospace-defense/five-european-nations-buy-combat-vehicles-bae-systems-finland-says-2026-11-26/"
+          },
+          {
+            "claim": "漢翔2026年10月營收33.77億元、年增4.91%，前10月年增6.95%；目前未確認本週新增國防訂單。",
+            "url": "https://tw.stock.yahoo.com/news/%E6%BC%A2%E7%BF%94-115%E5%B9%B410%E6%9C%88%E7%87%9F%E6%94%B633-77%E5%84%84-%E5%B9%B4%E5%A2%9E4-91-112800289.html"
+          }
+        ],
+        "risks": [
+          "政府採購與國防合約需要較長驗證、預算及交付周期。",
+          "全球採購新聞不等於台灣供應商取得合約。",
+          "漢翔本週沒有足夠的新公司級訂單證據，不列候選。"
+        ],
+        "taiwan_candidates": []
+      },
+      {
+        "name": "醫療／生技／商業化藥品",
+        "direction": "選擇性偏多；以已上市藥品營收優先於未驗證研發題材",
+        "trend_stage": "商業化產品擴張；未把AI藥物研發新聞直接轉換成台灣個股訂單",
+        "short_term": "RSS原始資料沒有生技/醫療專題。本次補查最新10月營收：藥華藥（6446）10月營收約28.4億元、年增102%，前10月累計約226億元、年增85.67%，主要受Ropeg銷售成長支持。這是商業營收證據，但非本週新事件或臨床成功證據。",
+        "long_term": "已上市產品在海外市場擴張、製造能力與藥品供應鏈可提供較可量化的成長；研發管線仍需以臨床、核准、授權及現金流逐步驗證。",
+        "evidence": [
+          {
+            "claim": "藥華藥2026年10月營收約28.4億元、年增102%，前10月約226億元、年增85.67%；公司報導指出Ropeg需求增加。",
+            "url": "https://www.taiwannews.com.tw/news/6472938"
+          }
+        ],
+        "risks": [
+          "藥品銷售成長可能集中於單一產品或市場。",
+          "高成長可能已反映於股價，估值與未來產品競爭需另外查核。",
+          "本週RSS未涵蓋醫療生技主題，研究補查資料不能視為本週新聞全貌。"
+        ],
+        "taiwan_candidates": [
+          {
+            "ticker": "6446",
+            "company": "藥華藥",
+            "category": "A_trend_beneficiary",
+            "role": "已上市血液疾病治療藥物",
+            "why_benefit": "10月營收年增102%、前10月年增85.67%，已上市產品銷售提供實際營收證據。",
+            "catalyst": "Ropeg海外市場銷售、供應能力及新市場擴張。",
+            "evidence_urls": [
+              "https://www.taiwannews.com.tw/news/6472938"
+            ],
+            "risks": [
+              "產品與市場集中度、價格/給付、競爭及未來營收基期。",
+              "本次未查核最新估值與技術指標。"
+            ],
+            "price_reflection": "11/27收盤1,160元；目前無可靠最新估值倍數核實，快速營收成長不代表股價仍低估。",
+            "score": {
+              "industry_trend": 21,
+              "fundamentals": 22,
+              "capital_flow": null,
+              "technical_position": null,
+              "valuation_risk": 2,
+              "total_score": null
+            },
+            "score_rationale": "商業營收證據強，但估值與技術/資金資料不足。"
+          }
+        ]
+      },
+      {
+        "name": "能源／電網／原物料與供應鏈韌性",
+        "direction": "結構性偏多／供應鏈風險偏高；本週RSS未覆蓋此主題",
+        "trend_stage": "電網設備需求擴張、原物料供應政策仍是中長期風險",
+        "short_term": "本週RSS未收集到電力、能源、原物料主題。補查華城資料顯示電網與AIDC供電設備訂單能見度延伸，但公司10月營收仍年減；中國11/9延長部分稀土新出口限制暫停至2027/1/10，該消息在本報期間外，僅作背景。對台灣供應鏈而言，電網設備、變壓器、材料成本與原料出口管制都可能影響交期與成本。",
+        "long_term": "AI資料中心電力需求、電網更新、儲能與關鍵原料供應安全是長期建設需求；需要以各公司訂單、實際出貨與產能投資驗證。",
+        "evidence": [
+          {
+            "claim": "華城11/25表示部分重電訂單能見度至2030年，AIDC供電系統規格洽談預計2027年明朗。",
+            "url": "https://www.cna.com.tw/news/afe/202611250196.aspx"
+          },
+          {
+            "claim": "中國11/9延長部分稀土出口控制措施暫停至2027年1月10日；七項重稀土相關出口限制仍然存在，這是報期間外背景資料。",
+            "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027"
+          }
+        ],
+        "risks": [
+          "本週RSS沒有能源與原物料資料，這一區塊的研究覆蓋低於其他產業。",
+          "稀土政策消息為報期間外背景，不當作本週新催化。",
+          "原料價格、電網併接及設備交期可能影響毛利與營收認列。"
+        ],
+        "taiwan_candidates": []
+      },
+      {
+        "name": "6G／NTN／低軌衛星與高階PCB",
+        "direction": "長期研究題材；本週沒有直接訂單/認證證據",
+        "trend_stage": "技術驗證與產品規格演進；商業營收連結仍需確認",
+        "short_term": "原始RSS的台股衛星/6G搜尋主題未進入資料集，補查亦未取得本週可確認的台灣公司衛星訂單或6G認證。華通（2313）10月營收年增24.7%、前10月年增14.3%，其PCB產品具高密度互連等應用，但本週股價上漲約20.98%，且沒有查證其取得特定低軌衛星/NTN訂單；故不列候選推薦。",
+        "long_term": "衛星網路、地面終端、毫米波、RF與高階PCB可能受惠新規格，但需以產品規格、客戶驗證、量產及營收占比確認。",
+        "evidence": [
+          {
+            "claim": "華通10月營收約87.8億元、年增24.7%，前10月年增14.3%；公司產品與PCB供應鏈相關，但未查證特定低軌衛星訂單。",
+            "url": "https://toalpha.tw/en/stock/2313/revenue"
+          },
+          {
+            "claim": "華通11/27收盤184.5元，週漲約20.98%；股價已快速反彈，不能把衛星題材視為尚未發動。",
+            "url": "https://stockanalysis.com/quote/tpe/2313/history/"
+          }
+        ],
+        "risks": [
+          "PCB產品的衛星/6G用途未證實，不能把通用PCB供應商當成已認證衛星供應商。",
+          "股價本週約+20.98%，追價風險較高。",
+          "本週RSS沒有6G/NTN專題，未完成產業全貌查核。"
+        ],
+        "taiwan_candidates": []
+      }
+    ],
+    "capital_flow": [
+      {
+        "market_or_asset": "台灣股票市場（11/23–11/27）",
+        "observation": "TAIEX週漲9.09%至39,308.08點；TPEx週漲8.53%。外資週賣超281.802億元，投信買超90.377億元，自營商賣超100.190億元，三大法人合計賣超291.614億元。反彈與法人流向背離，尚不能判定資金全面轉多。",
+        "evidence_urls": [
+          "https://taipeiticker.com/en/2026-11-28.html"
+        ],
+        "confidence": "中高（公開交易統計整理，數字可回溯TWSE；本次未直接下載TWSE原始表格）",
+        "data_type": "weekly price and institutional net flows",
+        "limitations": [
+          "沒有逐檔法人與大戶資料，無法判斷個股資金啟動。",
+          "本週總體反彈幅度大，價格與資金流向背離。"
+        ]
+      },
+      {
+        "market_or_asset": "美國與亞洲半導體/AI股票",
+        "observation": "美國半導體指數週反彈約9.25%，AI與記憶體股票波動仍大；亞洲股價反彈不代表AI需求風險消失。市場同時在評估資料中心投資回收、資本支出與出口政策。",
+        "evidence_urls": [
+          "https://taipeiticker.com/en/2026-11-28.html"
+        ],
+        "confidence": "中（市場週資料與新聞摘要）",
+        "data_type": "price performance and sentiment",
+        "limitations": [
+          "本週沒有取得ETF逐日資金流或跨市場完整資金流數據。",
+          "價格變動不等於實際ETF資金流。"
+        ]
+      },
+      {
+        "market_or_asset": "電網/能源與原物料資金",
+        "observation": "本週RSS未涵蓋能源/原物料，未取得可量化的ETF資金流或商品持倉變化；華城公司訂單能見度只能視為需求/容量證據，不是資金流。",
+        "evidence_urls": [
+          "https://www.cna.com.tw/news/afe/202611250196.aspx"
+        ],
+        "confidence": "低",
+        "data_type": "company backlog and supply-chain context",
+        "limitations": [
+          "缺乏商品價格、ETF流量及期貨持倉序列。"
+        ]
+      }
+    ],
+    "watchlist": [],
+    "priority_research": [
+      {
+        "ticker": "3231",
+        "company": "緯創",
+        "reason": "10月營收年增117.6%、前10月年增99.5%，Q3 EPS5.74元且有AI伺服器產能投資；但毛利率、現金流及客戶集中度需同步追蹤。"
+      },
+      {
+        "ticker": "4576",
+        "company": "大銀微系統",
+        "reason": "10月營收年增68.75%、前10月年增59.29%，CPO檢測定位平台訂單能見度至2027年中；仍需驗證訂單認列與估值。"
+      },
+      {
+        "ticker": "1519",
+        "company": "華城",
+        "reason": "重電訂單能見度延伸至2030年，AIDC供電規格洽談預計2027年明朗；但10月營收年減、前10月年減，需確認營收轉折。"
+      }
+    ],
+    "avoid_chasing": [
+      {
+        "ticker": "2308",
+        "company": "台達電",
+        "reason": "10月營收年增30.12%，但股價本週約+25%，短期反彈幅度已大；等待量價/法人確認。",
+        "evidence_urls": [
+          "https://money.udn.com/money/story/5612/9867262",
+          "https://www.marketscreener.com/quote/stock/DELTA-ELECTRONICS-INC-6492343/quotes/"
+        ]
+      },
+      {
+        "ticker": "2313",
+        "company": "華通",
+        "reason": "10月營收年增24.7%，但本週股價約+20.98%；未查證特定衛星/NTN訂單，避免將題材與快速反彈混為未發動機會。",
+        "evidence_urls": [
+          "https://toalpha.tw/en/stock/2313/revenue",
+          "https://stockanalysis.com/quote/tpe/2313/history/"
+        ]
+      }
+    ],
+    "next_week_events": [
+      {
+        "event": "台灣上市櫃公司11月月營收披露",
+        "when": "12/1–12/10（依公司提前公告；法定披露期限通常為12/10）",
+        "why_it_matters": "確認AI伺服器、封裝、電源/散熱及機器人供應鏈營收是否延續10月成長；注意基期與產品組合。",
+        "source_url": "https://mops.twse.com.tw/"
+      },
+      {
+        "event": "持續監測AI晶片出口許可、資料中心建置及電網併接政策",
+        "when": "下週持續追蹤，未指定日期",
+        "why_it_matters": "政策與電力供應可能影響AI伺服器、資料中心及供電設備專案的實際部署時程。",
+        "source_url": "https://www.cfr.org/"
+      },
+      {
+        "event": "台股反彈後的資金流向確認",
+        "when": "11/30開盤後至下週",
+        "why_it_matters": "觀察外資是否轉為連續買超、投信買超是否集中少數權值股，以及成交量是否收斂，避免把高波動反彈當成趨勢反轉。",
+        "source_url": "https://www.twse.com.tw/"
+      }
+    ],
+    "methodology_notes": [
+      "資料期間為2026/11/21 18:40:50至2026/11/28 18:40:50（台灣時間）。原始RSS 180則、10個搜尋主題設定，但資料只含5個主題：AI/資料中心64、半導體/HBM29、機器人52、國防28、金融市場7；能源、醫療、生技、原物料與台股供應鏈5個主題未收集到，原因是舊收集器全域180則截斷造成前序主題偏差。本週報以外部來源補查，但不視為RSS完整覆蓋。",
+      "RSS僅提供標題、摘要及連結，非完整新聞全文；RSS內容是新聞線索，未經公司或可信來源查證者不當作事實。",
+      "市場流向數字取自公開市場統計整理頁面，未在本次直接下載TWSE逐日原始CSV，故標示中高可信而非完全原始驗證。",
+      "候選股評分只提供產業/基本面/估值風險的質化分數；個股法人資金流與DMI/完整技術序列未完成，因此capital_flow、technical_position及total_score留白。",
+      "公司月營收為最新已公布2026年10月資料，11月營收尚未公布；11月營收通常於12月上旬發布。",
+      "華城AIDC供電規格洽談、上銀小批量機器人訂單、大銀CPO平台訂單能見度均不等於所有相關訂單已完成量產或全部認列營收。",
+      "6G/NTN與低軌衛星本週沒有查證到台灣公司新增訂單或認證；華通僅以一般PCB營收與產品相關性作背景，未列推薦。",
+      "國防全球採購新聞不等於台灣供應商取得訂單；漢翔僅列監測，未列候選。",
+      "候選股為研究觀察，不是買進訊號；未提供進場價、目標價、停損價或勝率。"
+    ]
+  },
+  "source_articles": [
+    {
+      "title": "The Global AI Data Center Debate, Explained - Council on Foreign Relations",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54UGt6TGJGbEVseE9jaERtcDlfMVBLQ0U5eUplV1M2dkhuN1UxRUlLUHBUNWtnbXROSnJ6NXdCbWFJaVhmSnBKbVhqeWlrWWJYYkRjUnZudEdVd2NPRExSb01hNTQxRERyT20wbmszcmRTTmE5UGtfVll6UQ?oc=5",
+      "published": "Mon, 23 Nov 2026 19:21:59 GMT",
+      "query": "global AI data center semiconductor investment"
+    },
+    {
+      "title": "7 Best Data Center Stocks, ETFs and REITs | Investing - US News Money",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQVlEtUGdBN0dkZkI1N0d0djdKN0xzVE10N0xBemhGQ2lJRHVfSjY3ZGQwMDhxZGRCb1B0b21kR1RNTFJxbHV1d3c5WFcyVF85ME5NRjRwX3hZblNZelFrN3lmT0hVdWIyVnM5MnhBNG5vS2h6b3c?oc=5",
+      "published": "Mon, 23 Nov 2026 18:59:00 GMT",
+      "query": "global AI data center semiconductor investment"
+    },
+    {
+      "title": "The AI Boom and the Price of Permission - Haver Analytics",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9mclZfU0kyU2Nia2lYU0c1Ti1pZnQ4ckg3bmJ4amFzc3g2OXpua1NoT0pGX3dsZHlwR2puYWo0bUktVks3czBqVi1uTjJjR0lrYkFhYjB0MXpweHNUWEgxdmJmUHA5Qm9LQ2VJdHA3VDlJUVlEXy1RN3hn?oc=5",
+      "published": "Tue, 24 Nov 2026 07:34:32 GMT",
+      "query": "global AI data center semiconductor investment"
+    },
+    {
+      "title": "Advanced Packaging Drives Lam Research's Growth: Can It Gain More Share? - Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQjk0dDFwQzBhQ2oydHAtSy1VMlVyVl9NcmwyOEhKYmFoWkh2bWxWOWR6OUZmSDZnMTFQNE9SSlBJcEV6MkhFYUtXdXpQQmFIeFFiRk5IaEJLUVluelJSb3RySmFyaVplcU1sM1pGX0VtLXhQWUVRT3JfRDNKWkU4TXVzUGhpdUM1cWpjUm5vTWpFQQ?oc=5",
+      "published": "Thu, 26 Nov 2026 12:36:00 GMT",
+      "query": "global semiconductor foundry advanced packaging HBM demand"
+    },
+    {
+      "title": "US Extends Prior-Approval Rule to 16nm Non-AI Chips, Creating China-Related Variable for Samsung Foundry - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFS09JS0lTQ2ZKU3dJTFVKRnB5QkE0OE13V2lnWExXN01sUWoxbjROaFQ1MlFTNDBSWVpFTjFvMExSNkViMmd3RjY0VEtVM2UxdVhkWWwtUDhlQlZzQlFGMGtSQmw3SUVTdUU1Z21pMmZVZURBYlE?oc=5",
+      "published": "Wed, 25 Nov 2026 07:35:00 GMT",
+      "query": "global semiconductor foundry advanced packaging HBM demand"
+    },
+    {
+      "title": "Global 300mm Fab Capacity Trends and Strategic Outlook - TechInsights",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWW10WlUwRkhoMnhTc0VRaGRtQTNNcHpidzVRYmdVSWN2alBwZVVVUHFvalhEOFNJWnBDcDJUOUFSZ1loNjBwUVNsajE2TnQ2T3BZNlc5N0FiUGYwenpTZkJuS3locWFQSFMzbU5QcWRKSWVjYWdsektIQXRTQThRZ3l5c3BIdnJsUG5meVlyejBjZw?oc=5",
+      "published": "Wed, 25 Nov 2026 16:45:56 GMT",
+      "query": "global semiconductor foundry advanced packaging HBM demand"
+    },
+    {
+      "title": "Volvo puts humanoid robots to work at Belgium plant as automakers chase factory automation - Automotive News",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9oWjgwR3VhLUdIMy11bFhtamc3Sk5aNVFEcDZmOWhaS0JObmF5Q21XZWRUbVhWNnlHNWN6cGVScU1yVFFqNVJ6VnpoS3IySDVocm5Zam40bDgxNmJGaE9Tajd2LTRRRkliNHVld1J6RDM3bzNnLWRPVzY2d1dXdw?oc=5",
+      "published": "Thu, 26 Nov 2026 11:00:00 GMT",
+      "query": "global robotics automation humanoid industrial robots"
+    },
+    {
+      "title": "SCHUNK Bets the Next Robotics Revolution Will Be in the Hands - A3 Association for Advancing Automation",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZngxNUhPNzVCdENrc2p6U3dVcElyczBVcjNGb3VwQ3dTeE5FYmZxdWJMb0ltRUtONngtZzFhRkRrT1BvVDIxZ0lDdXI3T3R1SWh4T3FvOUNXcUlVeUI4OFRfakt3Y0c2YW03RnBHc2ZEbDhzZ09mMV9zSlNhYmJmdDdvNU45OHBERWtiZGhnR3Jodl9MbUtJYnkxb1lTYlZSZGZoV1FMSTdZS2xTa0R3MzRnbTU2djE4VGNR?oc=5",
+      "published": "Mon, 23 Nov 2026 21:27:11 GMT",
+      "query": "global robotics automation humanoid industrial robots"
+    },
+    {
+      "title": "Beyond the Machine: How Software Is Driving the Next Robotics Revolution - Robotics Tomorrow",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMk9VMDBqZDJlMy02UVpIMlZKbUxjeFVaNHZ3dnFpRVQ4SFJqLS10X3FuU2FDaGU0OFNWMWhfYU5UXzNId0xBTEdJQmhuYVdnN293M2JXTzUwdnRMQ0owT2ZlZE9WQVA0VXNYOEx0RVdIZ09JMzhDUG5BdDY4NXl5blRjR2tmb3VsVGdVU2Rucl8wNWRpakZHRm9vZVZBYVcwZTdDOW9RWE8tUkJiWW1IV2tZUXVycklmMDdVOVVmd2R2cTA?oc=5",
+      "published": "Mon, 23 Nov 2026 13:56:37 GMT",
+      "query": "global robotics automation humanoid industrial robots"
+    },
+    {
+      "title": "Global Defence Technology and Autonomous Systems Market Report 2026-2031 | AI, Unmanned Systems and Higher Defence Spending Drive 9.5% CAGR and Procurement Growth - Supply Chain Digital",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rcHREcGVmVl9YOXNCV2YtRG9lajhJZWk0YnFIVEZCSU1kbGhqSllwV1REd25QMlFFY21rbnZlaUt4d3FpV25WNHBrUVNSc1gtc0xBcHdoOTNxbWkxOV92Qkln?oc=5",
+      "published": "Fri, 27 Nov 2026 16:24:39 GMT",
+      "query": "global defense aerospace military procurement"
+    },
+    {
+      "title": "“Beyond Arms Exports to Production and Technology Cooperation”: South Korea’s Defense Industry Expands Its Middle East Push, Accelerating a Shift in Global Defense Competition - https://economy.ac/",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1vaVpyc3g4OWM0aTJaby16Nmd0eUNhS0xrWDc1UUJfdnUzN2dMdzZtcWt0RWw3UUJBbGl0TWVLNkctUTl5S0l2VmJPMXhxRXk3dldSVGRXTQ?oc=5",
+      "published": "Sat, 28 Nov 2026 08:27:09 GMT",
+      "query": "global defense aerospace military procurement"
+    },
+    {
+      "title": "RTX vs. HEI: Which Defense Stock Has Greater Upside Potential? - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSUU3b3BmZTFwY0Z5eGZSa1VTaVVzbDd5UXB0My04WDJaak9xOHNpczRnRmVEVnlHLWdxRk9ONjZzTmMwZkJWX1VzZDk3aDBQREt4dFEyTmJvT3Bjc09jTHJKMU1DN2V5NVdHbFYwc0d2dWI5QlVkZUhBNUl1Qmo1Y2NZN0Q2QzlSZGtvb1owYjZKVFp4SU9vRXRnVTBkb0VfYVdZZEhGUjBnNEZWYkVETWNhbDlfZw?oc=5",
+      "published": "Thu, 26 Nov 2026 13:29:00 GMT",
+      "query": "global defense aerospace military procurement"
+    },
+    {
+      "title": "Weekly market commentary - BlackRock",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLWJDTjBBalYwVHVpc0VxV1BwRE1xeUt1RWlLQ1VJdnJQRXNnb3p6MnFNbjRBV0s0TnlldW4wSVIycFRQeVNISWJ3VV9wMWdjX1ZndE1Tc24tNzc0anNYWjl0SVBsRDhSa0dVTWlyVVYxX0w5b2JhTFB0Tm9Vb2FwYVZubTU1SVJlcy0zMEpXOEM4ZlhiSU1QazdVQVlldw?oc=5",
+      "published": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "query": "global financial markets central banks interest rates capital flows"
+    },
+    {
+      "title": "A New Euro-Dollar Divide: The Banking and Market Risks Heading into 2027: By Nanne Parmar - Finextra Research",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOFo3T2k0RVVMbW5yUmlJLVctdjdTSkxtWXgzUEpfQUR4NlEyUVc0YkczY09pakZrdVZGb0x4dTI4d0Z6SFloa3JVdXBTUWMzTDYxOVRmRkl6UFNjcFdlSHcyckhFZTNRemloZTZjbVRRNGtEZHlkamhVdUxrX3FtUUctR0lpNzJLdTBvdjhWTWlEUTJtOUF3aTVtM0EtS1VEbVJBMmY4NF9TdkVUa0w3ZEdTdHI?oc=5",
+      "published": "Thu, 26 Nov 2026 04:15:07 GMT",
+      "query": "global financial markets central banks interest rates capital flows"
+    },
+    {
+      "title": "Turkish banks remain sound as investors stay in lira assets: CBRT | Daily Sabah - Daily Sabah",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPekdVWVVvMlNMcnJpSjZFX09SWnZaZWdXX0Nlb201YUdrTDZLQXpqT0RDS2hEWEh0Q0VyQTJWMHIyM24wOW9HUHBnQmpmQXdNU2sxaC1kOGpUZDRnT1hrYVFVd0hSazhDU3JsV1JYczAzRmVjZk51TnBld1pOODczcEZUUGxUZlNIWHFyNXRUZzJpRHBaMGI3N3Q4blp4dkpIN2k1bWZ6U3YwUHBY0gGyAUFVX3lxTE5xR2E5WFNTdlA2UmtEelhGNkhlamVheHJ0TFlNWHFpRVRSUlJKNnM2NEhNM2ZFcllsRzEwZ18xcF9rckE5d3ZBZEdDNElPU1I5SlMzbTdZTXpxZVk5clh1MkpzSW9GWHFCMVRTalR0bTJzb3lBUVkzN3daNHhneUpDa2lOUnFqTmpIeWRrSVBZN2t5SG1sUWo0SUZRSzQ5MDRDbE82amJTWElxdlNzVF9VQWc?oc=5",
+      "published": "Fri, 27 Nov 2026 10:28:00 GMT",
+      "query": "global financial markets central banks interest rates capital flows"
+    },
+    {
+      "title": "台積電 2026 年 10 月營收報告",
+      "url": "https://pr.tsmc.com/schinese/news/3349"
+    },
+    {
+      "title": "Wistron Q3 2026 financial results and capex",
+      "url": "https://www.wistron.com/en/Newsroom/2026-11-11"
+    },
+    {
+      "title": "ASE Q3 2026 financial results",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ase-technology-holding-co-ltd-064500402.html"
+    },
+    {
+      "title": "Delta Electronics October 2026 revenue",
+      "url": "https://money.udn.com/money/story/5612/9867262"
+    },
+    {
+      "title": "HIWIN October revenue and robotics/semiconductor supply-chain report",
+      "url": "https://www.cna.com.tw/news/afe/202611050177.aspx"
+    },
+    {
+      "title": "Bigwin CPO positioning-platform orders",
+      "url": "https://www.cna.com.tw/news/afe/202611110282.aspx"
+    },
+    {
+      "title": "Huacheng order visibility and AIDC power-system plans",
+      "url": "https://www.cna.com.tw/news/afe/202611250196.aspx"
+    },
+    {
+      "title": "PharmaEssentia October revenue",
+      "url": "https://www.taiwannews.com.tw/news/6472938"
+    },
+    {
+      "title": "Compeq October revenue and stock price",
+      "url": "https://toalpha.tw/en/stock/2313/revenue"
+    },
+    {
+      "title": "Rare-earth export suspension context (9 November; outside this report period)",
+      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027"
+    },
+    {
+      "title": "European five-nation CV90 procurement",
+      "url": "https://www.reuters.com/business/aerospace-defense/five-european-nations-buy-combat-vehicles-bae-systems-finland-says-2026-11-26/"
+    },
+    {
+      "title": "Volvo Cars trains Hexagon humanoids in factory ahead of 2027 pilot",
+      "url": "https://robotics.hexagon.com/volvo-cars-aeon-humanoid-robots-for-manufacturing/"
+    },
+    {
+      "title": "Taiwan market and weekly institutional-flow summary (23–27 November)",
+      "url": "https://taipeiticker.com/en/2026-11-28.html"
+    },
+    {
+      "title": "Compeq historical price data",
+      "url": "https://stockanalysis.com/quote/tpe/2313/history/"
+    },
+    {
+      "title": "Wistron historical quote",
+      "url": "https://www.marketscreener.com/quote/stock/WISTRON-CORPORATION-6496539/quotes/"
+    }
+  ]
+}

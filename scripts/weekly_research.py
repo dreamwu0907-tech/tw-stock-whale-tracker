@@ -46,22 +46,28 @@ def collect():
     end = now_tw()
     start = end - timedelta(days=7)
     all_items, errors = [], []
+    # Balanced collection: cap each query independently so early queries cannot
+    # consume the entire article budget and hide later industry topics.
+    per_query_limit = 20
     for q in QUERIES:
         params = urllib.parse.urlencode({"q": q + " when:7d", "hl": "en-US", "gl": "US", "ceid": "US:en"})
         url = "https://news.google.com/rss/search?" + params
         try:
-            all_items.extend(rss_items(fetch(url), q))
+            feed_items = rss_items(fetch(url), q)
+            all_items.extend(feed_items[:per_query_limit])
         except Exception as e:
             errors.append({"query": q, "error": str(e)[:300]})
         time.sleep(0.25)
-    # Deduplicate by canonical URL and title; keep items with date in the last 7 days when parsable.
+    # Deduplicate across feeds; retain balanced per-topic sampling (up to 200).
     unique, seen = [], set()
     for item in all_items:
         key = item["url"].split("&")[0]
         if key in seen: continue
         seen.add(key)
         unique.append(item)
-    unique = unique[:180]
+    unique = unique[:200]
+    query_counts = {q: sum(1 for item in unique if item.get("query") == q) for q in QUERIES}
+    query_coverage = {q: query_counts[q] > 0 for q in QUERIES}
     payload = {
         "status": "collected" if unique else "collection_empty",
         "collected_at": end.isoformat(),
@@ -70,6 +76,8 @@ def collect():
         "source_method": "Google News RSS search feeds; links lead to original publishers",
         "queries": QUERIES,
         "article_count": len(unique),
+        "query_counts": query_counts,
+        "query_coverage": query_coverage,
         "articles": unique,
         "collection_errors": errors,
         "limitations": ["RSS headlines/snippets are not full-text article crawling.",

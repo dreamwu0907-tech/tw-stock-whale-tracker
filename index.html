@@ -23,7 +23,7 @@ table{width:100%;border-collapse:collapse;white-space:nowrap}th,td{padding:11px 
 </head>
 <body><main>
 <div class="top"><div><h1>台股大戶動向觀察站</h1><p class="sub">免費公開資料｜收盤後更新｜以籌碼與量價訊號篩選觀察股</p></div><span class="pill">MVP v0.1 · 上市股票</span></div>
-<nav class="page-nav"><button class="page-tab active" data-page="marketPage">第一頁｜市場排行</button><button class="page-tab" data-page="watchPage">第二頁｜自選個股評估</button><button class="page-tab" data-page="globalPage">第三頁｜全球產業週報</button><button class="page-tab" data-page="whalePage">第四頁｜大戶與資金流向</button></nav><section id="marketPage" class="page-view"><div class="cards">
+<nav class="page-nav"><button class="page-tab active" data-page="marketPage">第一頁｜市場排行</button><button class="page-tab" data-page="watchPage">第二頁｜AI 個股研究</button><button class="page-tab" data-page="globalPage">第三頁｜全球產業週報</button><button class="page-tab" data-page="whalePage">第四頁｜大戶與資金流向</button></nav><section id="marketPage" class="page-view"><div class="cards">
  <div class="card"><div class="k">行情資料日期</div><div class="v" id="date">—</div></div>
  <div class="card"><div class="k">策略合格股票</div><div class="v" id="count">—</div></div>
  <div class="card"><div class="k">優先觀察（80分以上）</div><div class="v" id="bull">—</div></div>
@@ -58,7 +58,13 @@ table{width:100%;border-collapse:collapse;white-space:nowrap}th,td{padding:11px 
 <div class="rank-table-wrap scroll"><table><thead><tr><th>排名</th><th>代號／名稱</th><th>收盤價</th><th>漲跌%</th><th>近5日漲幅</th><th>外資近5日(張)</th><th>投信近5日(張)</th><th>法人方向</th><th>DMI</th><th>歷史 K 線相似度</th><th>總分</th><th>策略資格</th><th>訊號摘要</th></tr></thead><tbody id="rows"><tr><td colspan="13" class="muted" style="text-align:center">正在載入資料…</td></tr></tbody></table></div><div class="mobile-list" id="mobileRows"><div class="muted">正在載入資料…</div></div>
 <div class="status" id="status">資料讀取中。</div>
 </section>
-</section><section id="watchPage" class="page-view" hidden><section class="panel" id="stockAnalysisPanel"><h2>自選個股評估</h2><p class="note">輸入股票代號或名稱，查看技術面與基本面評估。</p><div class="filters"><input id="analysisInput" placeholder="輸入股票代號或名稱，例如 2330"><button id="analyzeStock">開始分析</button></div><div id="analysisResult"><div class="muted">請輸入股票代號或名稱開始分析。</div></div></section></section><section id="globalPage" class="page-view" hidden>
+</section><section id="watchPage" class="page-view" hidden>
+<section class="panel" id="stockAnalysisPanel">
+<h2>AI 個股投資研究助手｜技術分析</h2>
+<p class="note">輸入台股代號或名稱。V1.0 先提供可驗證的量化技術分析；基本面、法人、產業新聞與 AI 問答將依後續階段接入，未取得資料會明確標示。</p>
+<div class="filters"><input id="analysisInput" placeholder="輸入股票代號或名稱，例如 2330"><button id="analyzeStock">開始分析</button></div>
+<div id="analysisResult"><div class="muted">請輸入股票代號或名稱開始分析。</div></div>
+</section></section><section id="globalPage" class="page-view" hidden>
 <section class="panel"><h2>全球產業趨勢週報</h2><p class="note">每週六固定更新研究分析。現階段採半人工流程：取得當週 RSS 原始資料後，由 ChatGPT 完成分析並發布；本頁只顯示已發布的週報，不會把舊報告標示為新報告。</p><div id="weeklyStatus" class="status">正在讀取最新週報…</div><div class="note" id="weeklyMeta"></div></section>
 <section class="panel"><h2>每週研究更新規則</h2><ul><li><strong>固定每週更新一次：</strong>每週六檢視最新全球產業、總體環境、資金流向及台股候選。</li><li><strong>市場平淡也照常發布：</strong>若本週沒有重大變化，明確記錄「本週無重大變化」，並說明觀察依據，不沿用上週內容充當新分析。</li><li><strong>資金流向必須交代：</strong>分別記錄流入、流出、持平或資料不足；不可把沒有資料寫成資金沒有變化。</li><li><strong>台股候選不硬湊：</strong>Top 10 是上限，證據不足時可以少於 10 檔，並列出缺少的驗證資料。</li><li><strong>保留每週紀錄：</strong>每次發布都標示資料期間、產生時間、來源及研究限制，並保留歷史週報。</li></ul></section>
 <section class="panel"><h2>本週全球趨勢與產業方向</h2><div id="weeklySummary" class="watch-detail">尚未有已發布週報。</div><div id="weeklyIndustries" class="watchlist-grid" style="margin-top:12px"></div></section>
@@ -232,7 +238,7 @@ async function fetchStockHistory(code){
  if(STOCK_HISTORY_API.includes("REPLACE-WITH-YOUR-WORKER")){
   throw new Error(cacheMessage+" 即時查詢服務尚未部署：請先部署 stock-history-worker.js，並設定 STOCK_HISTORY_API。");
  }
- const url=STOCK_HISTORY_API+"?code="+encodeURIComponent(code)+"&months=9";
+ const url=STOCK_HISTORY_API+"?code="+encodeURIComponent(code)+"&months=60";
  const response=await fetch(url,{cache:"no-store"});
  const payload=await response.json().catch(()=>({}));
  if(!response.ok||!Array.isArray(payload.rows))throw new Error(payload.error||("官方歷史行情查詢失敗（HTTP "+response.status+"）。"));
@@ -266,74 +272,112 @@ function calcDmiFromHistory(a,period=14){
  return out.length>=3?out:null;
 }
 function analyzeTechnical(x,history){
- const a=history||x.ohlc_history||x.ohlc_60||[];
- if(a.length<22)return {ready:false,side:"wait",advice:"技術資料不足",why:"可用日線少於 22 根，無法可靠計算 MA20 與 ATR(14)"};
- const c=a[a.length-1],p=a[a.length-2],cl=a.map(z=>Number(z.close));
- const avg=n=>cl.slice(-n).reduce((s,v)=>s+v,0)/n;
- const ma5=avg(5),ma10=avg(10),ma20=avg(20);
+ const a=(history||x.ohlc_history||x.ohlc_60||[]).filter(z=>[z.open,z.high,z.low,z.close].every(v=>Number.isFinite(Number(v))&&Number(v)>0)).sort((u,v)=>String(u.date).localeCompare(String(v.date)));
+ if(a.length<60)return {ready:false,side:"wait",stage:"資料不足",advice:"歷史資料不足",why:"有效日線少於60根，無法完整計算本版 MA60 與技術模組。",bars:a.length};
+ const c=a.at(-1),p=a.at(-2),cl=a.map(z=>Number(z.close)),vol=a.map(z=>Number(z.volume||0));
+ const avg=(arr,n)=>arr.slice(-n).reduce((s,v)=>s+v,0)/n;
+ const ma5=avg(cl,5),ma10=avg(cl,10),ma20=avg(cl,20),ma60=avg(cl,60);
  const trs=a.slice(1).map((z,i)=>Math.max(z.high-z.low,Math.abs(z.high-a[i].close),Math.abs(z.low-a[i].close)));
- const atr=trs.slice(-14).reduce((s,v)=>s+v,0)/Math.min(14,trs.length);
- const dmis=calcDmiFromHistory(a),d=dmis?.at(-1),dprev=dmis?.at(-2);
+ const atr=avg(trs,14);
+ const dmis=calcDmiFromHistory(a),d=dmis?.at(-1),d3=dmis?.slice(-3),dprev=dmis?.at(-2);
  const dmiBull=!!(d&&d.plus>d.minus),dmiBear=!!(d&&d.plus<d.minus);
- const pdiRising=!!(dmis&&dmis.length>=3&&dmis.at(-3).plus<dmis.at(-2).plus&&dmis.at(-2).plus<dmis.at(-1).plus);
- const mdiFalling=!!(dmis&&dmis.length>=3&&dmis.at(-3).minus>dmis.at(-2).minus&&dmis.at(-2).minus>dmis.at(-1).minus);
- const adxFalling=!!(dmis&&dmis.length>=3&&dmis.at(-3).adx>dmis.at(-2).adx&&dmis.at(-2).adx>dmis.at(-1).adx);
- const cross=!!(dmis&&dmis.length>=2&&dmis.at(-2).plus<=dmis.at(-2).minus&&dmis.at(-1).plus>dmis.at(-1).minus);
- const early=pdiRising&&mdiFalling&&d&&d.plus<d.minus;
+ const pdi3=!!(d3&&d3.length===3&&d3[0].plus<d3[1].plus&&d3[1].plus<d3[2].plus);
+ const mdi3=!!(d3&&d3.length===3&&d3[0].minus>d3[1].minus&&d3[1].minus>d3[2].minus);
+ const gap3=!!(d3&&d3.length===3&&Math.abs(d3[2].plus-d3[2].minus)<Math.abs(d3[0].plus-d3[0].minus));
+ const adxRising=!!(d3&&d3.length===3&&d3[0].adx<=d3[1].adx&&d3[1].adx<d3[2].adx);
+ const adxFlatOrFalling=!!(d3&&d3.length===3&&d3[2].adx<=d3[0].adx+1.5);
+ const earlyDmi=pdi3&&mdi3&&gap3&&d.plus<d.minus;
+ const vma5=avg(vol,5),vma20=avg(vol,20),volumeRatio=vma20>0?Number(c.volume||0)/vma20:0;
+ const prior20=a.slice(-21,-1),platformHigh=Math.max(...prior20.map(z=>Number(z.high)));
+ const breakoutToday=c.close>platformHigh&&volumeRatio>=1.5;
+ const yesterday=a.at(-2),before20=a.slice(-22,-2),priorPlatformHigh=Math.max(...before20.map(z=>Number(z.high)));
+ const yesterdayBreakout=!!(yesterday&&before20.length===20&&yesterday.close>priorPlatformHigh&&Number(yesterday.volume||0)>=avg(a.slice(-22,-2).map(z=>Number(z.volume||0)),20)*1.5);
+ const holdBreakout=!!(yesterdayBreakout&&c.close>priorPlatformHigh);
+ const suspectedBreakout=!!(c.close>platformHigh&&volumeRatio<1.5);
+ const upVol=a.slice(-5).filter(z=>z.close>z.open).reduce((s,z)=>s+Number(z.volume||0),0);
+ const downVol=a.slice(-5).filter(z=>z.close<z.open).reduce((s,z)=>s+Number(z.volume||0),0);
+ const volumeImproving=vma5>vma20;
+ const volumeHealthy=volumeRatio>=1.5&&c.close>c.open;
+ const volumeRisk=volumeRatio>=1.8&&c.close<c.open;
+ const lowPoints=a.slice(-20,-1).map(z=>Number(z.low));
+ const lowsRising=lowPoints.slice(-6).length>=6&&lowPoints.slice(-3).every((v,i)=>v>lowPoints[i]);
+ const priceStabilizing=c.close>ma5&&ma5>=ma10*.985;
+ const maImproving=ma5>ma10&&ma10>=ma20*.97;
+ const support=Math.min(...a.slice(-10).map(z=>Number(z.low)));
+ const resistance=platformHigh;
  const body=Math.abs(c.close-c.open),range=Math.max(c.high-c.low,.0001),lower=Math.min(c.open,c.close)-c.low,upper=c.high-Math.max(c.open,c.close);
  const bullEngulf=p.close<p.open&&c.close>c.open&&c.open<=p.close&&c.close>=p.open;
  const bearEngulf=p.close>p.open&&c.close<p.open&&c.open>=p.close&&c.close<=p.open;
  const hammer=lower>=Math.max(body*2,range*.45)&&upper<=range*.25&&c.close>=c.open;
  const star=upper>=Math.max(body*2,range*.45)&&lower<=range*.25&&c.close<=c.open;
  const candle=bullEngulf?"多頭吞噬":hammer?"錘子線":bearEngulf?"空頭吞噬":star?"射擊之星":"無明確反轉 K 線";
- const prior=a.slice(-21,-1),priorHigh=Math.max(...prior.map(z=>z.high)),avgVol=prior.reduce((s,z)=>s+Number(z.volume||0),0)/prior.length;
- const breakout=c.close>priorHigh&&avgVol>0&&Number(c.volume||0)>=avgVol*1.2;
- let wBottom=false;const base=a.slice(-20,-1);
+ let wBottom=false;const base=a.slice(-30,-1);
  for(let i=0;i<base.length-5&&!wBottom;i++)for(let j=i+4;j<base.length-1&&!wBottom;j++){
   const l1=base[i].low,l2=base[j].low;
   if(Math.abs(l1-l2)/Math.max(l1,l2)<.04){const neck=Math.max(...base.slice(i+1,j).map(z=>z.high));if(c.close>neck)wBottom=true;}
  }
- const pattern=breakout?"平台帶量突破":wBottom?"W 底突破頸線":"未確認 W 底／平台突破";
- const bullishCandle=bullEngulf||hammer,bearishCandle=bearEngulf||star;
- let side="wait",advice="觀察等待",why=[];
- if((bearishCandle&&dmiBear)||(c.close<ma20&&dmiBear)){side="sell";advice="偏弱，留意減碼風險";why.push("空方 K 線或跌破 MA20");if(dmiBear)why.push("+DI 低於 −DI");}
- else if(((breakout||wBottom)&&(dmiBull||early))||(bullishCandle&&(dmiBull||cross))){side="buy";advice="偏多，等待買點確認";why.push(pattern!=="未確認 W 底／平台突破"?pattern:candle);if(dmiBull)why.push("+DI 高於 −DI");if(early)why.push("DMI 起漲預警");}
- else {if(dmiBear)why.push("DMI 空方佔優");if(bearishCandle)why.push("出現空方反轉 K 線");if(!why.length)why.push("等待型態突破與 DMI 確認");}
- const support=Math.min(...a.slice(-10).map(z=>z.low)),buyBase=Math.max(ma10,support),buyLow=Math.max(0,buyBase-.35*atr),buyHigh=buyBase+.25*atr;
- const stop=Math.min(support-.25*atr,c.close-1.5*atr),risk=Math.max(c.close-stop,.5*atr),tp1=c.close+1.5*risk,tp2=c.close+2.5*risk;
- if(side==="buy"&&c.close>buyHigh){advice="偏多但不追價";why.push("等待回檔至買入區");}
- return {ready:true,side,advice,why:why.join("；"),candle,pattern,ma5,ma10,ma20,atr,buyLow,buyHigh,stop,tp1,tp2,dmi:d,early,cross,pdiRising,mdiFalling,adxFalling};
+ const earlyScore=(pdi3?18:0)+(mdi3?17:0)+(gap3?10:0)+(priceStabilizing?10:0)+(lowsRising?15:0)+(volumeImproving?10:0)+(upVol>downVol?10:0)+(maImproving?10:0);
+ const confirmationScore=(dmiBull?20:0)+(adxRising?10:0)+(maImproving?15:0)+(c.close>resistance?15:0)+(volumeRatio>=1.5?20:volumeRatio>=1.2?8:0)+(holdBreakout?20:0);
+ const earlySignal=earlyDmi&&priceStabilizing&&(volumeImproving||upVol>downVol);
+ let stage="底部整理／尚未發現機會";
+ if(earlySignal)stage="早期轉強";
+ if(breakoutToday)stage="放量突破候選（待隔日確認）";
+ if(holdBreakout)stage="趨勢確認";
+ if(holdBreakout&&ma5>ma10&&ma10>ma20&&dmiBull)stage="多頭延續";
+ const bearishWarnings=[];
+ if(dmiBear)bearishWarnings.push("+DI低於-DI，空方動能仍佔優");
+ if(c.close<ma20)bearishWarnings.push("收盤跌破MA20");
+ if(volumeRisk)bearishWarnings.push("放量收黑，注意賣壓");
+ if(c.close<support-.25*atr)bearishWarnings.push("跌破近期支撐區");
+ if(d?.plus<dprev?.plus&&d?.minus>dprev?.minus&&d?.adx>dprev?.adx)bearishWarnings.push("空方動能增強");
+ if(c.close>ma20+2*atr)bearishWarnings.push("股價明顯偏離MA20，注意追價風險");
+ const riskWarnings=bearishWarnings;
+ const earlyGrade=Math.min(100,earlyScore),confirmGrade=Math.min(100,confirmationScore);
+ const stop=Math.min(support-.25*atr,c.close-1.5*atr),risk=Math.max(c.close-stop,.5*atr);
+ const buyLow=Math.max(0,Math.max(ma10,support)-.35*atr),buyHigh=Math.max(ma10,support)+.25*atr;
+ const tp1=c.close+1.5*risk,tp2=c.close+2.5*risk;
+ let side="wait",advice="觀察等待";
+ if(riskWarnings.length>=3||c.close<ma20&&dmiBear){side="sell";advice="趨勢轉弱，優先檢查持倉風險";}
+ else if(holdBreakout&&confirmGrade>=75){side="buy";advice="趨勢確認，評估風險報酬後再決定進場";}
+ else if(earlySignal){advice="早期轉強，列入觀察，不視為買進確認";}
+ else if(breakoutToday){advice="放量突破候選，等待隔日守住平台";}
+ else if(suspectedBreakout){advice="疑似突破但量能不足，暫不確認";}
+ const pattern=holdBreakout?"放量突破且隔日守住":breakoutToday?"當日放量突破，待隔日確認":wBottom?"W底型態候選":"尚未確認平台突破";
+ return {ready:true,side,advice,stage,earlyScore:earlyGrade,confirmationScore:confirmGrade,earlySignal,earlyDmi,breakoutToday,holdBreakout,suspectedBreakout,volumeRatio,vma5,vma20,ma5,ma10,ma20,ma60,atr,support,resistance,buyLow,buyHigh,stop,tp1,tp2,dmi:d,candle,pattern,pdi3,mdi3,gap3,adxRising,volumeImproving,volumeHealthy,riskWarnings,why:[earlyDmi?"DMI三日改善":"DMI三日條件未完整",volumeHealthy?"突破日量能達1.5倍":volumeImproving?"5日均量高於20日均量":"量能尚未改善",holdBreakout?"隔日守住突破區":breakoutToday?"等待隔日確認":"尚無有效放量突破"].join("；"),bars:a.length,latestDate:c.date,adjusted:false};
 }
 async function renderStockAnalysis(){
  const q=document.getElementById("analysisInput").value.trim().toLowerCase(),el=document.getElementById("analysisResult");
  if(!q){el.innerHTML='<div class="muted">請輸入股票代號或名稱。</div>';return;}
  const button=document.getElementById("analyzeStock");button.disabled=true;button.textContent="查詢行情中…";
- el.innerHTML='<div class="muted">正在搜尋個股歷史行情並計算技術指標，請稍候…</div>';
+ el.innerHTML='<div class="muted">正在取得歷史日線並計算雙階段技術訊號…</div>';
  try{
   let x=allRows.find(r=>String(r.code)===q||String(r.name||"").toLowerCase()===q||String(r.name||"").toLowerCase().includes(q));
-  let code=x?.code||(/^\d{4,6}$/.test(q)?q:null);
-  if(!code)throw new Error("找不到這檔股票。請輸入台灣股票代號，或使用排行資料中可辨識的公司名稱。");
-  let history=[],source="GitHub Actions 共用技術快取";
-  let latest=x?.close,name=x?.name||"";
-  const fetched=await fetchStockHistory(code);history=fetched.rows;source=fetched.source;latest=fetched.latest||history.at(-1).close;
-  name=name||fetched.meta?.name||fetched.meta?.longName||fetched.meta?.shortName||"";
+  const code=x?.code||(/^\\d{4,6}$/.test(q)?q:null);
+  if(!code)throw new Error("找不到這檔股票。請輸入台灣股票代號。");
+  const fetched=await fetchStockHistory(code),history=fetched.rows,latest=fetched.latest||history.at(-1).close;
+  const name=x?.name||fetched.meta?.name||"";
   if(!x)x={code,name,close:latest,change_pct:null};
-  const t=analyzeTechnical(x,history),cls=t.side==="buy"?"buy":t.side==="sell"?"sell":"wait";
-  const last=history.at(-1),prev=history.at(-2),change=prev?.close?((last.close/prev.close)-1)*100:null;
+  const t=analyzeTechnical(x,history),last=history.at(-1),prev=history.at(-2);
+  const change=prev?.close?((last.close/prev.close)-1)*100:null;
   const company=encodeURIComponent(code+" "+name),mops="https://mops.twse.com.tw/",twse="https://www.twse.com.tw/";
   const news="https://www.google.com/search?q="+company+"+(重大訊息+OR+擴廠+OR+資本支出+OR+投資+OR+併購)";
-  const d=t.dmi;
-  el.innerHTML='<article class="watch-item"><div class="watch-head"><strong>'+safeText(code+" "+name)+'</strong><span class="muted">最新收盤：'+fmt(last.close)+'｜單日漲跌：'+fmt(change)+'%</span></div>'+
-  '<div class="watch-detail">行情來源：'+safeText(source)+'｜日線筆數：'+history.length+'｜最新交易日：'+safeText(last.date||"來源未提供")+'</div>'+
-  '<div class="watch-advice '+cls+'">'+t.advice+'</div><div class="watch-detail">K 線：'+(t.candle||"資料不足")+'｜型態：'+(t.pattern||"資料不足")+'｜DMI：+DI '+fmt(d?.plus)+'／−DI '+fmt(d?.minus)+'／ADX '+fmt(d?.adx)+'</div>'+
-  (t.ready?'<div class="price-grid"><div class="price-box"><span>回檔觀察區（估算）</span><strong class="buy">'+fmt(t.buyLow)+'～'+fmt(t.buyHigh)+'</strong></div><div class="price-box"><span>風險停損參考（估算）</span><strong class="sell">'+fmt(t.stop)+'</strong></div><div class="price-box"><span>第一情境目標（1.5R）</span><strong>'+fmt(t.tp1)+'</strong></div><div class="price-box"><span>第二情境目標（2.5R）</span><strong>'+fmt(t.tp2)+'</strong></div></div><div class="watch-detail">MA5 '+fmt(t.ma5)+'／MA10 '+fmt(t.ma10)+'／MA20 '+fmt(t.ma20)+'｜ATR(14) '+fmt(t.atr)+'｜DMI方向：'+(t.cross?"已向上交叉":t.early?"接近起漲型態":d?.plus>d?.minus?"+DI領先":"尚未轉強")+'｜+DI連升：'+(t.pdiRising?"是":"否")+'｜−DI連降：'+(t.mdiFalling?"是":"否")+'｜ADX連降：'+(t.adxFalling?"是":"否")+'</div>':'')+
-  '<div class="watch-detail">技術判斷依據：'+safeText(t.why)+'。區間、停損與目標價均為歷史行情推算的情境參考，不是即時委託價或保證價位。</div>'+
-  '<div class="panel" style="margin-top:12px"><h3 style="margin:0 0 6px;font-size:15px">基本面與財務風險</h3><div class="muted">目前尚未自動取得可驗證的月營收、毛利率、EPS、負債與現金流歷史資料，因此不計基本面分數，也不以缺漏資料當成零風險。</div></div>'+
-  '<div class="panel" style="margin-top:12px"><h3 style="margin:0 0 6px;font-size:15px">重大投資與事件風險</h3><p class="note">請透過官方公告查核投資金額、資金來源、投產時間、折舊負擔及訂單支撐；未確認消息不視為公司事實。</p><div class="stock-footer"><a href="'+mops+'" target="_blank" rel="noreferrer">公開資訊觀測站</a><a href="'+twse+'" target="_blank" rel="noreferrer">證交所</a><a href="'+news+'" target="_blank" rel="noreferrer">搜尋重大投資與擴廠消息</a></div></div>'+
-  '<div class="status">技術面資料已依本次取得的歷史行情計算；基本面與重大事件尚未自動接入。此頁提供研究參考，不構成投資建議。</div></article>';
+  const bar=(label,value)=>'<div class="price-box"><span>'+label+'</span><strong>'+value+'</strong></div>';
+  const warnings=t.riskWarnings?.length?t.riskWarnings.map(v=>'<li>'+safeText(v)+'</li>').join(""):"<li>目前未偵測到主要空方警示；仍須持續追蹤。</li>";
+  el.innerHTML='<article class="watch-item"><div class="watch-head"><strong>'+safeText(code+" "+name)+'</strong><span class="muted">收盤 '+fmt(last.close)+'｜'+fmt(change)+'%</span></div>'+
+  '<div class="watch-detail">資料來源：'+safeText(fetched.source)+'｜日線 '+history.length+' 根｜最新交易日 '+safeText(last.date||"未知")+'</div>'+
+  '<div class="watch-advice '+(t.side==="buy"?"buy":t.side==="sell"?"sell":"wait")+'">'+safeText(t.advice)+'</div>'+
+  '<div class="price-grid">'+bar("早期轉強分數",fmt(t.earlyScore,0)+"/100")+bar("趨勢確認分數",fmt(t.confirmationScore,0)+"/100")+bar("目前階段",safeText(t.stage))+bar("成交量比／20日均量",fmt(t.volumeRatio,2)+"倍")+'</div>'+
+  '<div class="watch-detail">技術條件：'+safeText(t.why)+'</div>'+
+  '<div class="panel" style="margin-top:12px"><h3 style="margin:0 0 8px;font-size:15px">量能與突破判斷</h3><div class="price-grid">'+bar("5日均量",fmt(t.vma5,0))+bar("20日均量",fmt(t.vma20,0))+bar("突破狀態",t.holdBreakout?"隔日守住，已確認":t.breakoutToday?"當日放量，待隔日確認":t.suspectedBreakout?"價格突破但量能不足":"尚未放量突破")+bar("量能改善",t.volumeImproving?"是":"否")+'</div><p class="note">正式放量門檻：當日成交量至少為20日均量1.5倍；突破當日不直接視為趨勢確認，須等下一交易日收盤守住平台上緣。</p></div>'+
+  '<div class="panel" style="margin-top:12px"><h3 style="margin:0 0 8px;font-size:15px">趨勢與動能</h3><div class="watch-detail">MA5 '+fmt(t.ma5)+'｜MA10 '+fmt(t.ma10)+'｜MA20 '+fmt(t.ma20)+'｜MA60 '+fmt(t.ma60)+'<br>+DI '+fmt(t.dmi?.plus)+'｜−DI '+fmt(t.dmi?.minus)+'｜ADX '+fmt(t.dmi?.adx)+'｜ATR14 '+fmt(t.atr)+'<br>三日+DI連升：'+(t.pdi3?"是":"否")+'｜三日-DI連降：'+(t.mdi3?"是":"否")+'｜DI差距收斂：'+(t.gap3?"是":"否")+'</div></div>'+
+  '<div class="panel" style="margin-top:12px"><h3 style="margin:0 0 8px;font-size:15px">進場與風險參考</h3><div class="price-grid">'+bar("回檔觀察區",fmt(t.buyLow)+"～"+fmt(t.buyHigh))+bar("結構／ATR停損參考",fmt(t.stop))+bar("第一情境目標（1.5R）",fmt(t.tp1))+bar("第二情境目標（2.5R）",fmt(t.tp2))+bar("近期支撐",fmt(t.support))+bar("近期平台壓力",fmt(t.resistance))+'</div><p class="note">以上為程式依歷史價格與ATR估算的情境參考，不是委託價或保證價；進場前須確認風險報酬比。</p></div>'+
+  '<div class="panel" style="margin-top:12px"><h3 style="margin:0 0 8px;font-size:15px">空方風險警示</h3><ul>'+warnings+'</ul></div>'+
+  '<div class="panel" style="margin-top:12px"><h3 style="margin:0 0 8px;font-size:15px">資料品質與尚未接入項目</h3><p class="note">歷史行情 '+history.length+' 根；'+(history.length>=750?"達到約3年以上日線資料量":"未達約3年日線資料量，長期驗證有限")+'。目前官方日行情未完成還原權息，價格與長期均線可能受除權息影響；本版不自行推估還原價。基本面（月營收、EPS、毛利率、估值）、法人、產業新聞及AI問答尚未接入，不能將其視為已完成分析。</p></div>'+
+  '<div class="panel" style="margin-top:12px"><h3 style="margin:0 0 8px;font-size:15px">延伸查證</h3><div class="stock-footer"><a href="'+mops+'" target="_blank" rel="noreferrer">公開資訊觀測站</a><a href="'+twse+'" target="_blank" rel="noreferrer">證交所</a><a href="'+news+'" target="_blank" rel="noreferrer">搜尋公司重大事件</a></div></div>'+
+  '<div class="status">技術分析依可取得的歷史行情計算；不構成投資建議。資料缺漏或未還原權息可能影響結果。</div></article>';
  }catch(e){
-  const code=/^\d{4,6}$/.test(q)?q:"";
-  el.innerHTML='<div class="watch-item"><strong>目前無法完成歷史行情查詢</strong><p class="watch-detail">'+safeText(e.message)+'</p><p class="watch-detail">系統會保留已知最新收盤行情，但不會在缺少歷史 K 線時虛構 DMI、均線或買賣區間。可稍後重試，或查看證交所／櫃買中心公開行情。</p><div class="stock-footer"><a href="https://www.twse.com.tw/" target="_blank" rel="noreferrer">證交所</a><a href="https://www.tpex.org.tw/" target="_blank" rel="noreferrer">櫃買中心</a>'+(code?'<a href="https://tw.stock.yahoo.com/quote/'+code+'.TW/technical-analysis" target="_blank" rel="noreferrer">Yahoo 技術分析頁</a>':"")+'</div></div>';
+  const code=/^\\d{4,6}$/.test(q)?"":""; 
+  el.innerHTML='<div class="watch-item"><strong>目前無法完成歷史行情分析</strong><p class="watch-detail">'+safeText(e.message)+'</p><p class="watch-detail">不會在缺少日線時虛構指標或進場價位。請稍後重試，並確認歷史行情 Worker 已部署支援60個月資料。</p><div class="stock-footer"><a href="https://www.twse.com.tw/" target="_blank" rel="noreferrer">證交所</a><a href="https://www.tpex.org.tw/" target="_blank" rel="noreferrer">櫃買中心</a></div></div>';
  }finally{button.disabled=false;button.textContent="開始分析";}
 }
 async function loadWhaleFlow(){

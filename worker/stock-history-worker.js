@@ -101,7 +101,7 @@ export default {
   if(url.pathname!=="/api/history"||request.method!=="GET") return json({error:"找不到 API 路徑。"},404);
   const code=(url.searchParams.get("code")||"").trim();
   if(!/^\d{4,6}$/.test(code)) return json({error:"股票代號格式錯誤。"},400);
-  const monthsCount=Math.max(3,Math.min(12,Number(url.searchParams.get("months")||9)));
+  const monthsCount=Math.max(3,Math.min(60,Number(url.searchParams.get("months")||60)));
   const months=monthsBack(monthsCount);
   try{
     let rows=[],market="";
@@ -109,9 +109,9 @@ export default {
     if(!rows.length){rows=await tpex(code,months);if(rows.length)market="TPEx 上櫃";}
     const unique=new Map();
     rows.forEach(r=>unique.set(r.date,r));
-    const result=[...unique.values()].sort((a,b)=>a.date.localeCompare(b.date)).slice(-180);
-    if(result.length<30)return json({error:"官方來源未回傳足夠歷史日 K（取得 "+result.length+" 筆）。請確認代號、上市櫃別或稍後再試。"},404);
-    return json({code,market,source:market+" 官方月行情 API",rows:result});
+    const result=[...unique.values()].sort((a,b)=>a.date.localeCompare(b.date)).slice(-1300);
+    if(result.length<60)return json({error:"官方來源未回傳足夠歷史日 K（取得 "+result.length+" 筆）。至少需要60筆有效資料。"},404);
+    return json({code,market,source:market+" 官方月行情 API（未還原權息）",adjusted:false,adjustment_note:"官方月行情原始價格；尚未完成除權息還原。",months_requested:monthsCount,rows:result});
   }catch(e){return json({error:e.message||"歷史行情服務暫時異常。"},502);}
  }
 };

@@ -282,8 +282,8 @@ function calcDmiFromHistory(a,period=14){
  if(dx.length<period+2)return null;
  let adx=dx.slice(0,period).reduce((s,v)=>s+v,0)/period;
  const out=[];
- for(let i=period;i<dx.length;i++){
-  if(i>period)adx=(adx*(period-1)+dx[i])/period;
+ for(let i=period-1;i<dx.length;i++){
+  if(i>=period)adx=(adx*(period-1)+dx[i])/period;
   out.push({...di[i],adx});
  }
  return out.length>=3?out:null;
@@ -317,7 +317,7 @@ function analyzeTechnical(x,history){
  const volumeHealthy=volumeRatio>=1.5&&c.close>c.open;
  const volumeRisk=volumeRatio>=1.8&&c.close<c.open;
  const lowPoints=a.slice(-20,-1).map(z=>Number(z.low));
- const lowsRising=lowPoints.slice(-6).length>=6&&lowPoints.slice(-3).every((v,i)=>v>lowPoints[i]);
+ const lowsRising=lowPoints.slice(-6).length>=6&&lowPoints.slice(-3).every((v,i)=>v>lowPoints.slice(-6,-3)[i]);
  const priceStabilizing=c.close>ma5&&ma5>=ma10*.985;
  const maImproving=ma5>ma10&&ma10>=ma20*.97;
  const support=Math.min(...a.slice(-10).map(z=>Number(z.low)));
@@ -393,8 +393,7 @@ async function renderStockAnalysis(){
   '<div class="panel" style="margin-top:12px"><h3 style="margin:0 0 8px;font-size:15px">延伸查證</h3><div class="stock-footer"><a href="'+mops+'" target="_blank" rel="noreferrer">公開資訊觀測站</a><a href="'+twse+'" target="_blank" rel="noreferrer">證交所</a><a href="'+news+'" target="_blank" rel="noreferrer">搜尋公司重大事件</a></div></div>'+
   '<div class="status">技術分析依可取得的歷史行情計算；不構成投資建議。資料缺漏或未還原權息可能影響結果。</div></article>';
  }catch(e){
-  const code=/^\\d{4,6}$/.test(q)?"":""; 
-  el.innerHTML='<div class="watch-item"><strong>目前無法完成歷史行情分析</strong><p class="watch-detail">'+safeText(e.message)+'</p><p class="watch-detail">不會在缺少日線時虛構指標或進場價位。請稍後重試，並確認歷史行情 Worker 已部署支援60個月資料。</p><div class="stock-footer"><a href="https://www.twse.com.tw/" target="_blank" rel="noreferrer">證交所</a><a href="https://www.tpex.org.tw/" target="_blank" rel="noreferrer">櫃買中心</a></div></div>';
+  el.innerHTML='<div class="watch-item"><strong>目前無法完成歷史行情分析</strong><p class="watch-detail">'+safeText(e.message)+'</p><p class="watch-detail">已保留錯誤原因；不會在缺少有效日線時虛構指標或進場價位。請稍後重試，若仍失敗可將此訊息提供作為診斷。</p><div class="stock-footer"><a href="https://www.twse.com.tw/" target="_blank" rel="noreferrer">證交所</a><a href="https://www.tpex.org.tw/" target="_blank" rel="noreferrer">櫃買中心</a></div></div>';
  }finally{button.disabled=false;button.textContent="開始分析";}
 }
 async function loadWhaleFlow(){

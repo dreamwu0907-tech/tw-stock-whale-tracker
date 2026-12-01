@@ -13,6 +13,6 @@ test("page JavaScript parses",()=>{
 });
 test("page 2 requires 60 bars and validates rows before indicators",()=>{
   assert.match(html,/const MIN_BARS=60/);
-  assert.match(html,/payload\.rows\.filter/);
+  assert.match(html,/for\(const z of payload\.rows\)/);
   assert.match(html,/error_code/);
 });

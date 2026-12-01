@@ -225,26 +225,43 @@ async function loadWeeklyReport(){
 
 async function fetchStockHistory(code){
  let cacheMessage="";
+ const MIN_BARS=60;
  try{
   const r=await fetch("./data/technical_cache.json?t="+Date.now(),{cache:"no-store"});
   if(r.ok){
    const cache=await r.json(),row=(cache.rows||[]).find(x=>String(x.code)===String(code));
-   if(row?.status==="ready"&&Array.isArray(row.ohlc_history)&&row.ohlc_history.length>=30){
-    return {rows:row.ohlc_history,source:"GitHub Actions 共用技術快取（"+(row.source||"官方行情")+"）",latest:row.close,meta:{name:row.name},dataDate:row.data_date};
-   }
-   cacheMessage=row?"共用快取資料不足，改查官方歷史行情。":"此股票不在每日快取名單，改查官方歷史行情。";
-  }else cacheMessage="共用快取讀取失敗，改查官方歷史行情。";
- }catch(e){cacheMessage="共用快取暫時無法讀取，改查官方歷史行情。";}
- if(STOCK_HISTORY_API.includes("REPLACE-WITH-YOUR-WORKER")){
-  throw new Error(cacheMessage+" 即時查詢服務尚未部署：請先部署 stock-history-worker.js，並設定 STOCK_HISTORY_API。");
- }
+   if(row?.status==="ready"&&Array.isArray(row.ohlc_history)){
+    const cachedRows=row.ohlc_history.filter(z=>[z.open,z.high,z.low,z.close,z.volume].every(v=>Number.isFinite(Number(v))&&Number(v)>=0)&&Number(z.open)>0&&Number(z.high)>=Math.max(Number(z.open),Number(z.close))&&Number(z.low)<=Math.min(Number(z.open),Number(z.close))).sort((u,v)=>String(u.date).localeCompare(String(v.date)));
+    if(cachedRows.length>=MIN_BARS)return {rows:cachedRows,source:"GitHub Actions 共用技術快取（"+(row.source||"官方行情")+"）",latest:row.close,meta:{name:row.name},dataDate:row.data_date};
+    cacheMessage="共用快取有效日線不足60根（"+cachedRows.length+"根），改查即時歷史行情。";
+   }else cacheMessage=row?"快取未達可用狀態，改查即時歷史行情。":"此股票不在每日快取名單，改查即時歷史行情。";
+  }else cacheMessage="共用快取讀取失敗（HTTP "+r.status+"），改查即時歷史行情。";
+ }catch(e){cacheMessage="共用快取暫時無法讀取，改查即時歷史行情。";}
+ if(STOCK_HISTORY_API.includes("REPLACE-WITH-YOUR-WORKER"))throw new Error(cacheMessage+" 即時查詢服務尚未部署：請先部署 stock-history-worker.js，並設定 STOCK_HISTORY_API。");
  const url=STOCK_HISTORY_API+"?code="+encodeURIComponent(code)+"&months=60";
- const response=await fetch(url,{cache:"no-store"});
- const payload=await response.json().catch(()=>({}));
- if(!response.ok||!Array.isArray(payload.rows))throw new Error(payload.error||("官方歷史行情查詢失敗（HTTP "+response.status+"）。"));
- const rows=payload.rows.filter(x=>[x.open,x.high,x.low,x.close].every(v=>Number.isFinite(Number(v))&&Number(v)>0)).sort((a,b)=>String(a.date).localeCompare(String(b.date)));
- if(rows.length<30)throw new Error("官方來源僅取得 "+rows.length+" 根有效日 K，至少需要 30 根才能分析。");
- return {rows,source:payload.source||"TWSE／TPEx 官方歷史行情（即時查詢）",latest:rows.at(-1).close,meta:{name:payload.name||""},dataDate:rows.at(-1).date};
+ const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),20000);
+ let response,payload;
+ try{
+  response=await fetch(url,{cache:"no-store",signal:controller.signal});
+  payload=await response.json().catch(()=>({}));
+ }catch(e){
+  clearTimeout(timer);
+  if(e?.name==="AbortError")throw new Error(cacheMessage+" 即時歷史行情查詢逾時（20秒）；請稍後重試。");
+  throw new Error(cacheMessage+" 即時歷史行情連線失敗："+String(e?.message||e));
+ }finally{clearTimeout(timer);}
+ if(!response.ok||!Array.isArray(payload.rows)){
+  const codeText=payload.error_code?" ["+payload.error_code+"]":"";
+  const diag=payload.diagnostics?("｜診斷："+JSON.stringify(payload.diagnostics)):"";
+  throw new Error(cacheMessage+" "+(payload.error||("歷史行情查詢失敗（HTTP "+response.status+"）"))+codeText+diag);
+ }
+ const byDate=new Map();
+ for(const z of payload.rows){
+  const row={date:String(z.date||""),open:Number(z.open),high:Number(z.high),low:Number(z.low),close:Number(z.close),volume:Number(z.volume)};
+  if(/^\d{4}-\d{2}-\d{2}$/.test(row.date)&&[row.open,row.high,row.low,row.close,row.volume].every(Number.isFinite)&&row.open>0&&row.high>=Math.max(row.open,row.close)&&row.low<=Math.min(row.open,row.close)&&row.low>0&&row.volume>=0)byDate.set(row.date,row);
+ }
+ const rows=[...byDate.values()].sort((a,b)=>a.date.localeCompare(b.date));
+ if(rows.length<MIN_BARS)throw new Error(cacheMessage+" 官方來源僅取得 "+rows.length+" 根有效日K；技術分析至少需要60根。");
+ return {rows,source:payload.source||payload.market||"TWSE／TPEx 官方歷史行情",latest:rows.at(-1).close,meta:{name:payload.name||""},dataDate:payload.latest_date||rows.at(-1).date,diagnostics:payload.diagnostics};
 }
 
 function calcDmiFromHistory(a,period=14){

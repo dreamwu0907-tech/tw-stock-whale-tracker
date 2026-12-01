@@ -1,16 +1,18 @@
 /**
  * Cloudflare Worker: on-demand Taiwan stock daily OHLC history.
- * Deploy as a separate Worker named tw-stock-history-api.
+ * Generic routing, monthly response cache, bounded parallel fetches and diagnostics.
  */
 const ALLOWED_ORIGIN = "https://dreamwu0907-tech.github.io";
-const json = (body, status = 200) => new Response(JSON.stringify(body), {
+const MIN_ROWS = 60;
+const BATCH_SIZE = 6;
+const json = (body, status = 200, cacheControl = "no-store") => new Response(JSON.stringify(body), {
   status,
   headers: {
     "Content-Type": "application/json; charset=utf-8",
     "Access-Control-Allow-Origin": ALLOWED_ORIGIN,
     "Access-Control-Allow-Methods": "GET, OPTIONS",
     "Access-Control-Allow-Headers": "Content-Type",
-    "Cache-Control": "no-store",
+    "Cache-Control": cacheControl,
     "Vary": "Origin"
   }
 });
@@ -21,97 +23,167 @@ const num = v => {
   return Number(s);
 };
 const rocDate = s => {
-  const m = String(s || "").trim().match(/^(\d{2,3})\/(\d{1,2})\/(\d{1,2})$/);
-  if (m) return String(Number(m[1]) + 1911).padStart(4,"0")+"-"+m[2].padStart(2,"0")+"-"+m[3].padStart(2,"0");
-  const d = String(s || "").replace(/\D/g,"");
-  if (d.length === 7) return String(Number(d.slice(0,3))+1911)+"-"+d.slice(3,5)+"-"+d.slice(5,7);
-  if (d.length === 8) return d.slice(0,4)+"-"+d.slice(4,6)+"-"+d.slice(6,8);
+  const raw=String(s||"").trim();
+  let m=raw.match(/^(\d{4})[-/](\d{1,2})[-/](\d{1,2})$/);
+  if(m){
+    const year=Number(m[1])>=1911?Number(m[1]):Number(m[1])+1911;
+    return String(year).padStart(4,"0")+"-"+m[2].padStart(2,"0")+"-"+m[3].padStart(2,"0");
+  }
+  m=raw.match(/^(\d{2,3})\/(\d{1,2})\/(\d{1,2})$/);
+  if(m)return String(Number(m[1])+1911).padStart(4,"0")+"-"+m[2].padStart(2,"0")+"-"+m[3].padStart(2,"0");
+  const d=raw.replace(/\D/g,"");
+  if(d.length===7)return String(Number(d.slice(0,3))+1911).padStart(4,"0")+"-"+d.slice(3,5)+"-"+d.slice(5,7);
+  if(d.length===8)return d.slice(0,4)+"-"+d.slice(4,6)+"-"+d.slice(6,8);
   return "";
 };
 const monthsBack = n => {
-  const now = new Date();
-  const out=[];
+  const now=new Date(),out=[];
   for(let i=0;i<n;i++){
     const d=new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth()-i,1));
     out.push(d.getUTCFullYear()+"-"+String(d.getUTCMonth()+1).padStart(2,"0")+"-01");
   }
   return out;
 };
-async function getJson(url, host) {
-  const r=await fetch(url,{headers:{
-    "User-Agent":"Mozilla/5.0 (compatible; TWStockHistory/1.0)",
-    "Accept":"application/json, text/plain, */*",
-    "Referer":host
-  }});
-  const text=await r.text();
-  if(!r.ok) throw new Error("上游 HTTP "+r.status);
-  try{return JSON.parse(text);}catch(_){throw new Error("官方行情回傳非 JSON（可能暫時被防護或限流）");}
+const cacheKeyFor = url => new Request(url,{method:"GET"});
+async function getJson(url, host, ttl, diagnostics) {
+  const cache=globalThis.caches?.default,key=cacheKeyFor(url);
+  if(cache){
+    try{
+      const hit=await cache.match(key);
+      if(hit){diagnostics.monthCacheHits++;return await hit.json();}
+    }catch(_){}
+  }
+  diagnostics.upstreamRequests++;
+  let r,text;
+  try{
+    r=await fetch(url,{headers:{
+      "User-Agent":"Mozilla/5.0 (compatible; TWStockHistory/2.0)",
+      "Accept":"application/json, text/plain, */*",
+      "Referer":host
+    },signal:AbortSignal.timeout(10000)});
+    text=await r.text();
+  }catch(e){
+    diagnostics.upstreamErrors.push(String(e?.message||e).slice(0,160));
+    throw new Error("上游連線或逾時："+String(e?.message||e).slice(0,120));
+  }
+  if(!r.ok){
+    diagnostics.upstreamErrors.push("HTTP "+r.status);
+    throw new Error("上游 HTTP "+r.status);
+  }
+  let p;
+  try{p=JSON.parse(text);}catch(_){
+    diagnostics.upstreamErrors.push("非 JSON 回應");
+    throw new Error("官方行情回傳非 JSON（可能暫時被防護或限流）");
+  }
+  if(cache){
+    try{
+      await cache.put(key,new Response(text,{headers:{
+        "Content-Type":"application/json; charset=utf-8",
+        "Cache-Control":"public, max-age="+Math.max(60,ttl)
+      }}));
+    }catch(_){}
+  }
+  return p;
 }
-async function twse(code, months) {
-  const rows=[];
-  for(const date of months){
-    const compact=date.replace(/-/g,"");
+const validRow = r => r.date && [r.open,r.high,r.low,r.close,r.volume].every(Number.isFinite)
+  && r.open>0&&r.high>0&&r.low>0&&r.close>0&&r.volume>=0
+  && r.high>=Math.max(r.open,r.close)&&r.low<=Math.min(r.open,r.close)&&r.high>=r.low;
+function parseTwse(p){
+  if(p?.stat!=="OK"||!Array.isArray(p.data))return [];
+  return p.data.map(a=>({date:rocDate(a?.[0]),volume:num(a?.[1]),open:num(a?.[3]),high:num(a?.[4]),low:num(a?.[5]),close:num(a?.[6])})).filter(validRow);
+}
+function parseTpex(p){
+  const fields=p?.fields||p?.columns||[],data=p?.aaData||p?.data||p?.rows||[];
+  if(!Array.isArray(data))return [];
+  const find=(patterns,fallback)=>{
+    const i=fields.findIndex(x=>patterns.some(re=>re.test(String(x))));
+    return i>=0?i:fallback;
+  };
+  const ix={date:find([/日期/],0),volume:find([/成交股數|成交數量|成交量/],1),open:find([/開盤價/],3),high:find([/最高價/],4),low:find([/最低價/],5),close:find([/收盤價/],6)};
+  return data.map(a=>{
+    if(Array.isArray(a))return {date:rocDate(a[ix.date]),volume:num(a[ix.volume]),open:num(a[ix.open]),high:num(a[ix.high]),low:num(a[ix.low]),close:num(a[ix.close])};
+    if(a&&typeof a==="object"){
+      const get=(re,keys)=>{const k=Object.keys(a).find(k=>re.test(k));return k?a[k]:keys.map(k=>a[k]).find(v=>v!==undefined);};
+      return {date:rocDate(get(/日期/,["date"])),volume:num(get(/成交股數|成交數量|成交量/,["volume"])),open:num(get(/開盤價/,["open"])),high:num(get(/最高價/,["high"])),low:num(get(/最低價/,["low"])),close:num(get(/收盤價/,["close"]))};
+    }
+    return {date:"",volume:NaN,open:NaN,high:NaN,low:NaN,close:NaN};
+  }).filter(validRow);
+}
+async function fetchMonth(code,date,market,diagnostics,index){
+  const compact=date.replace(/-/g,""),ttl=index===0?1800:604800;
+  if(market==="TWSE"){
     const url="https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?response=json&date="+compact+"&stockNo="+encodeURIComponent(code);
-    const p=await getJson(url,"https://www.twse.com.tw/");
-    if(p.stat==="OK" && Array.isArray(p.data)){
-      for(const a of p.data){
-        const row={date:rocDate(a[0]),volume:num(a[1]),open:num(a[3]),high:num(a[4]),low:num(a[5]),close:num(a[6])};
-        if(row.date&&[row.open,row.high,row.low,row.close].every(Number.isFinite)) rows.push(row);
-      }
-    }
+    try{return parseTwse(await getJson(url,"https://www.twse.com.tw/",ttl,diagnostics));}
+    catch(e){diagnostics.errors.push("TWSE "+date+": "+e.message);return [];}
   }
-  return rows;
+  const url="https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code="+encodeURIComponent(code)+"&date="+encodeURIComponent(date.replace(/-/g,"/"))+"&response=json";
+  try{return parseTpex(await getJson(url,"https://www.tpex.org.tw/",ttl,diagnostics));}
+  catch(e){diagnostics.errors.push("TPEx "+date+": "+e.message);return [];}
 }
-async function tpex(code, months) {
-  const rows=[];
-  for(const date of months){
-    const url="https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code="+encodeURIComponent(code)+"&date="+encodeURIComponent(date.replace(/-/g,"/"))+"&response=json";
-    const p=await getJson(url,"https://www.tpex.org.tw/");
-    const fields=p.fields||p.columns||[];
-    const data=p.aaData||p.data||p.rows||[];
-    const find=(patterns, fallback)=> {
-      const i=fields.findIndex(x=>patterns.some(re=>re.test(String(x))));
-      return i>=0?i:fallback;
-    };
-    const ix={date:find([/日期/],0),volume:find([/成交股數|成交數量|成交量/],1),open:find([/開盤價/],3),high:find([/最高價/],4),low:find([/最低價/],5),close:find([/收盤價/],6)};
-    for(const a of data){
-      if(Array.isArray(a)){
-        const row={date:rocDate(a[ix.date]),volume:num(a[ix.volume]),open:num(a[ix.open]),high:num(a[ix.high]),low:num(a[ix.low]),close:num(a[ix.close])};
-        if(row.date&&[row.open,row.high,row.low,row.close].every(Number.isFinite)) rows.push(row);
-      }else if(a&&typeof a==="object"){
-        const get=(re,keys)=>{const k=Object.keys(a).find(k=>re.test(k));return k?a[k]:keys.map(k=>a[k]).find(v=>v!==undefined);};
-        const row={date:rocDate(get(/日期/,["date"])),volume:num(get(/成交股數|成交數量|成交量/,["volume"])),open:num(get(/開盤價/,["open"])),high:num(get(/最高價/,["high"])),low:num(get(/最低價/,["low"])),close:num(get(/收盤價/,["close"]))};
-        if(row.date&&[row.open,row.high,row.low,row.close].every(Number.isFinite)) rows.push(row);
-      }
-    }
+async function fetchMonths(code,months,market,diagnostics){
+  const all=[];
+  for(let i=0;i<months.length;i+=BATCH_SIZE){
+    const batch=months.slice(i,i+BATCH_SIZE);
+    const rows=await Promise.all(batch.map((date,j)=>fetchMonth(code,date,market,diagnostics,i+j)));
+    rows.forEach(x=>all.push(...x));
   }
-  return rows;
+  return all;
+}
+function uniqueRows(rows){
+  const m=new Map();
+  for(const r of rows)if(validRow(r))m.set(r.date,r);
+  return [...m.values()].sort((a,b)=>a.date.localeCompare(b.date));
 }
 export default {
  async fetch(request) {
   const origin=request.headers.get("Origin")||"";
-  if(origin && origin!==ALLOWED_ORIGIN) return json({error:"不允許的網站來源。"},403);
-  if(request.method==="OPTIONS") return new Response(null,{status:204,headers:{
-    "Access-Control-Allow-Origin":ALLOWED_ORIGIN,
-    "Access-Control-Allow-Methods":"GET, OPTIONS",
-    "Access-Control-Allow-Headers":"Content-Type",
-    "Vary":"Origin"
+  if(origin&&origin!==ALLOWED_ORIGIN)return json({error:"不允許的網站來源。",error_code:"CORS_DENIED"},403);
+  if(request.method==="OPTIONS")return new Response(null,{status:204,headers:{
+    "Access-Control-Allow-Origin":ALLOWED_ORIGIN,"Access-Control-Allow-Methods":"GET, OPTIONS",
+    "Access-Control-Allow-Headers":"Content-Type","Vary":"Origin"
   }});
   const url=new URL(request.url);
-  if(url.pathname!=="/api/history"||request.method!=="GET") return json({error:"找不到 API 路徑。"},404);
+  if(url.pathname!=="/api/history"||request.method!=="GET")return json({error:"找不到 API 路徑。",error_code:"NOT_FOUND"},404);
   const code=(url.searchParams.get("code")||"").trim();
-  if(!/^\d{4,6}$/.test(code)) return json({error:"股票代號格式錯誤。"},400);
+  if(!/^\d{4,6}$/.test(code))return json({error:"股票代號格式錯誤。",error_code:"INVALID_CODE"},400);
   const monthsCount=Math.max(3,Math.min(60,Number(url.searchParams.get("months")||60)));
-  const months=monthsBack(monthsCount);
+  const months=monthsBack(monthsCount),cache=globalThis.caches?.default;
+  const cacheKey=new Request(url.origin+url.pathname+"?code="+encodeURIComponent(code)+"&months="+monthsCount,{method:"GET"});
+  if(cache){
+    try{const hit=await cache.match(cacheKey);if(hit)return hit;}catch(_){}
+  }
+  const diagnostics={upstreamRequests:0,monthCacheHits:0,upstreamErrors:[],errors:[]};
   try{
-    let rows=[],market="";
-    try{rows=await twse(code,months);if(rows.length)market="TWSE 上市";}catch(e){console.log("TWSE lookup:",e.message);}
-    if(!rows.length){rows=await tpex(code,months);if(rows.length)market="TPEx 上櫃";}
-    const unique=new Map();
-    rows.forEach(r=>unique.set(r.date,r));
-    const result=[...unique.values()].sort((a,b)=>a.date.localeCompare(b.date)).slice(-1300);
-    if(result.length<60)return json({error:"官方來源未回傳足夠歷史日 K（取得 "+result.length+" 筆）。至少需要60筆有效資料。"},404);
-    return json({code,market,source:market+" 官方月行情 API（未還原權息）",adjusted:false,adjustment_note:"官方月行情原始價格；尚未完成除權息還原。",months_requested:monthsCount,rows:result});
-  }catch(e){return json({error:e.message||"歷史行情服務暫時異常。"},502);}
+    let selected="",probeRows={TWSE:[],TPEx:[]};
+    const probeMonths=months.slice(0,6);
+    const probes=await Promise.all([
+      fetchMonths(code,probeMonths,"TWSE",diagnostics),
+      fetchMonths(code,probeMonths,"TPEx",diagnostics)
+    ]);
+    probeRows.TWSE=probes[0];probeRows.TPEx=probes[1];
+    if(!probeRows.TWSE.length&&!probeRows.TPEx.length){
+      const second=months.slice(6,12);
+      if(second.length){
+        const more=await Promise.all([fetchMonths(code,second,"TWSE",diagnostics),fetchMonths(code,second,"TPEx",diagnostics)]);
+        probeRows.TWSE=more[0];probeRows.TPEx=more[1];
+      }
+    }
+    if(probeRows.TWSE.length||probeRows.TPEx.length)selected=probeRows.TWSE.length>=probeRows.TPEx.length?"TWSE":"TPEx";
+    if(!selected)return json({error:"兩個官方來源在近期月份均未取得有效日線。",error_code:"SOURCE_UNAVAILABLE",code,months_requested:monthsCount,diagnostics},502);
+    let rows=await fetchMonths(code,months,selected,diagnostics);
+    if(rows.length<MIN_ROWS){
+      const other=selected==="TWSE"?"TPEx":"TWSE",otherRows=await fetchMonths(code,months,other,diagnostics);
+      if(otherRows.length>rows.length){rows=otherRows;selected=other;}
+    }
+    const result=uniqueRows(rows).slice(-1300);
+    if(result.length<MIN_ROWS)return json({error:"官方來源僅取得 "+result.length+" 筆有效日 K；本分析至少需要60筆，請確認股票歷史長度或來源狀態。",error_code:"INSUFFICIENT_HISTORY",code,market:selected,rows_available:result.length,months_requested:monthsCount,diagnostics},404);
+    const market=selected==="TWSE"?"TWSE 上市":"TPEx 上櫃";
+    const payload={code,market,source:market+" 官方月行情 API",adjusted:false,adjustment_note:"官方月行情原始價格；尚未完成除權息還原。",months_requested:monthsCount,row_count:result.length,latest_date:result.at(-1)?.date,rows:result,diagnostics};
+    const response=json(payload,200,"public, max-age=900");
+    if(cache){try{await cache.put(cacheKey,response.clone());}catch(_){}}
+    return response;
+  }catch(e){
+    return json({error:e.message||"歷史行情服務暫時異常。",error_code:"WORKER_ERROR",code,months_requested:monthsCount,diagnostics},502);
+  }
  }
 };

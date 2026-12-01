@@ -1,0 +1,21 @@
+name: Page 2 reliability tests
+on:
+  push:
+    paths:
+      - "worker/**"
+      - "index.html"
+      - "tests/**"
+      - ".github/workflows/page2-tests.yml"
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Test worker data routing, cache and diagnostics
+        run: node --test tests/worker.test.mjs
+      - name: Validate embedded page script syntax and reliability guards
+        run: node --test tests/page.test.mjs

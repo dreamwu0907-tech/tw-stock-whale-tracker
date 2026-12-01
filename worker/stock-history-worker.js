@@ -146,7 +146,7 @@ export default {
   if(url.pathname!=="/api/history"||request.method!=="GET")return json({error:"找不到 API 路徑。",error_code:"NOT_FOUND"},404);
   const code=(url.searchParams.get("code")||"").trim();
   if(!/^\d{4,6}$/.test(code))return json({error:"股票代號格式錯誤。",error_code:"INVALID_CODE"},400);
-  const monthsCount=Math.max(3,Math.min(60,Number(url.searchParams.get("months")||60)));
+  const requestedMonths=Number(url.searchParams.get("months")||60),monthsCount=Number.isFinite(requestedMonths)?Math.max(3,Math.min(60,requestedMonths)):60;
   const months=monthsBack(monthsCount),cache=globalThis.caches?.default;
   const cacheKey=new Request(url.origin+url.pathname+"?code="+encodeURIComponent(code)+"&months="+monthsCount,{method:"GET"});
   if(cache){

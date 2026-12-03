@@ -60,7 +60,7 @@ async function getJson(url, host, ttl, diagnostics) {
       "User-Agent":"Mozilla/5.0 (compatible; TWStockHistory/2.0)",
       "Accept":"application/json, text/plain, */*",
       "Referer":host
-    },signal:AbortSignal.timeout(10000)});
+    },signal:AbortSignal.timeout(20000)});
     text=await r.text();
   }catch(e){
     diagnostics.upstreamErrors.push(String(e?.message||e).slice(0,160));
@@ -126,15 +126,19 @@ function parseTpex(p){
     return {date:"",volume:NaN,open:NaN,high:NaN,low:NaN,close:NaN};
   }).filter(validRow);
 }
+async function dropMonthCache(url){
+  const cache=globalThis.caches?.default;
+  if(cache){try{await cache.delete(cacheKeyFor(url));}catch(_){}}
+}
 async function fetchMonth(code,date,market,diagnostics,index){
   const compact=date.replace(/-/g,""),ttl=index===0?1800:604800;
   if(market==="TWSE"){
     const url="https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?response=json&date="+compact+"&stockNo="+encodeURIComponent(code);
-    try{return parseTwse(await getJson(url,"https://www.twse.com.tw/",ttl,diagnostics));}
+    try{const rows=parseTwse(await getJson(url,"https://www.twse.com.tw/",ttl,diagnostics));if(!rows.length)await dropMonthCache(url);return rows;}
     catch(e){diagnostics.errors.push("TWSE "+date+": "+e.message);return [];}
   }
   const url="https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code="+encodeURIComponent(code)+"&date="+encodeURIComponent(date.replace(/-/g,"/"))+"&response=json";
-  try{return parseTpex(await getJson(url,"https://www.tpex.org.tw/",ttl,diagnostics));}
+  try{const rows=parseTpex(await getJson(url,"https://www.tpex.org.tw/",ttl,diagnostics));if(!rows.length)await dropMonthCache(url);return rows;}
   catch(e){diagnostics.errors.push("TPEx "+date+": "+e.message);return [];}
 }
 async function fetchMonths(code,months,market,diagnostics){

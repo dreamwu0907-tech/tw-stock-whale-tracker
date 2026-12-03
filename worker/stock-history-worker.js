@@ -163,7 +163,8 @@ export default {
   if(url.pathname!=="/api/history"||request.method!=="GET")return json({error:"找不到 API 路徑。",error_code:"NOT_FOUND"},404);
   const code=(url.searchParams.get("code")||"").trim();
   if(!/^\d{4,6}$/.test(code))return json({error:"股票代號格式錯誤。",error_code:"INVALID_CODE"},400);
-  const requestedMonths=Number(url.searchParams.get("months")||60),monthsCount=Number.isFinite(requestedMonths)?Math.max(3,Math.min(60,requestedMonths)):60;
+  // 36 months is ample for >=60 daily bars while staying below the Worker subrequest ceiling.
+   const requestedMonths=Number(url.searchParams.get("months")||36),monthsCount=Number.isFinite(requestedMonths)?Math.max(3,Math.min(36,requestedMonths)):36;
   const months=monthsBack(monthsCount),cache=globalThis.caches?.default;
   const cacheKey=new Request(url.origin+url.pathname+"?code="+encodeURIComponent(code)+"&months="+monthsCount,{method:"GET"});
   if(cache){
@@ -172,26 +173,29 @@ export default {
   const diagnostics={upstreamRequests:0,monthCacheHits:0,upstreamErrors:[],errors:[]};
   try{
     let selected="",probeRows={TWSE:[],TPEx:[]};
-    const probeMonths=months.slice(0,6);
+    // Probe one recent month on both exchanges. If both are empty, probe one more month.
+    // Never download the full history from both exchanges: that duplicates requests and
+    // can exceed Cloudflare's per-invocation subrequest limit.
+    const firstMonth=months.slice(0,1);
     const probes=await Promise.all([
-      fetchMonths(code,probeMonths,"TWSE",diagnostics),
-      fetchMonths(code,probeMonths,"TPEx",diagnostics)
+      fetchMonths(code,firstMonth,"TWSE",diagnostics),
+      fetchMonths(code,firstMonth,"TPEx",diagnostics)
     ]);
     probeRows.TWSE=probes[0];probeRows.TPEx=probes[1];
-    if(!probeRows.TWSE.length&&!probeRows.TPEx.length){
-      const second=months.slice(6,12);
-      if(second.length){
-        const more=await Promise.all([fetchMonths(code,second,"TWSE",diagnostics),fetchMonths(code,second,"TPEx",diagnostics)]);
-        probeRows.TWSE=more[0];probeRows.TPEx=more[1];
-      }
+    if(!probeRows.TWSE.length&&!probeRows.TPEx.length&&months.length>1){
+      const secondMonth=months.slice(1,2);
+      const more=await Promise.all([
+        fetchMonths(code,secondMonth,"TWSE",diagnostics),
+        fetchMonths(code,secondMonth,"TPEx",diagnostics)
+      ]);
+      probeRows.TWSE=more[0];probeRows.TPEx=more[1];
     }
-    if(probeRows.TWSE.length||probeRows.TPEx.length)selected=probeRows.TWSE.length>=probeRows.TPEx.length?"TWSE":"TPEx";
-    if(!selected)return json({error:"兩個官方來源在近期月份均未取得有效日線。",error_code:"SOURCE_UNAVAILABLE",code,months_requested:monthsCount,diagnostics},502);
-    let rows=await fetchMonths(code,months,selected,diagnostics);
-    if(rows.length<MIN_ROWS){
-      const other=selected==="TWSE"?"TPEx":"TWSE",otherRows=await fetchMonths(code,months,other,diagnostics);
-      if(otherRows.length>rows.length){rows=otherRows;selected=other;}
+    if(probeRows.TWSE.length||probeRows.TPEx.length){
+      selected=probeRows.TWSE.length>=probeRows.TPEx.length?"TWSE":"TPEx";
     }
+    if(!selected)return json({error:"上市與上櫃官方來源近期月份均未取得有效日線。",error_code:"SOURCE_UNAVAILABLE",code,months_requested:monthsCount,diagnostics},502);
+    // Fetch one exchange only; max 36 monthly requests + at most 4 probes.
+    const rows=await fetchMonths(code,months,selected,diagnostics);
     const result=uniqueRows(rows).slice(-1300);
     if(result.length<MIN_ROWS)return json({error:"官方來源僅取得 "+result.length+" 筆有效日 K；本分析至少需要60筆，請確認股票歷史長度或來源狀態。",error_code:"INSUFFICIENT_HISTORY",code,market:selected,rows_available:result.length,months_requested:monthsCount,diagnostics},404);
     const market=selected==="TWSE"?"TWSE 上市":"TPEx 上櫃";

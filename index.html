@@ -369,7 +369,7 @@ async function renderStockAnalysis(){
  el.innerHTML='<div class="muted">正在取得歷史日線並計算雙階段技術訊號…</div>';
  try{
   let x=allRows.find(r=>String(r.code)===q||String(r.name||"").toLowerCase()===q||String(r.name||"").toLowerCase().includes(q));
-  const code=x?.code||(/^\\d{4,6}$/.test(q)?q:null);
+  const code=x?.code||(/^\d{4,6}$/.test(q)?q:null);
   if(!code)throw new Error("找不到這檔股票。請輸入台灣股票代號。");
   const fetched=await fetchStockHistory(code),history=fetched.rows,latest=fetched.latest||history.at(-1).close;
   const name=x?.name||fetched.meta?.name||"";

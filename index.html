@@ -239,14 +239,14 @@ async function fetchStockHistory(code){
  }catch(e){cacheMessage="共用快取暫時無法讀取，改查即時歷史行情。";}
  if(STOCK_HISTORY_API.includes("REPLACE-WITH-YOUR-WORKER"))throw new Error(cacheMessage+" 即時查詢服務尚未部署：請先部署 stock-history-worker.js，並設定 STOCK_HISTORY_API。");
  const url=STOCK_HISTORY_API+"?code="+encodeURIComponent(code)+"&months=60";
- const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),20000);
+ const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),60000);
  let response,payload;
  try{
   response=await fetch(url,{cache:"no-store",signal:controller.signal});
   payload=await response.json().catch(()=>({}));
  }catch(e){
   clearTimeout(timer);
-  if(e?.name==="AbortError")throw new Error(cacheMessage+" 即時歷史行情查詢逾時（20秒）；請稍後重試。");
+  if(e?.name==="AbortError")throw new Error(cacheMessage+" 即時歷史行情查詢逾時（60秒）；請稍後重試。");
   throw new Error(cacheMessage+" 即時歷史行情連線失敗："+String(e?.message||e));
  }finally{clearTimeout(timer);}
  if(!response.ok||!Array.isArray(payload.rows)){

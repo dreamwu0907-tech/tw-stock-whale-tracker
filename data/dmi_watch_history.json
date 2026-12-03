@@ -243,6 +243,10 @@
     {
       "date": "20261202",
       "stocks": []
+    },
+    {
+      "date": "20261203",
+      "stocks": []
     }
   ],
   "picks": [
@@ -344,6 +348,10 @@
         },
         {
           "date": "20261202",
+          "close": 6.74
+        },
+        {
+          "date": "20261203",
           "close": 6.74
         }
       ],
@@ -467,6 +475,10 @@
         {
           "date": "20261202",
           "close": 171.0
+        },
+        {
+          "date": "20261203",
+          "close": 169.5
         }
       ],
       "outcomes": {
@@ -585,6 +597,10 @@
         {
           "date": "20261202",
           "close": 24.9
+        },
+        {
+          "date": "20261203",
+          "close": 24.9
         }
       ],
       "outcomes": {
@@ -699,6 +715,10 @@
         {
           "date": "20261202",
           "close": 29.8
+        },
+        {
+          "date": "20261203",
+          "close": 29.8
         }
       ],
       "outcomes": {
@@ -793,6 +813,10 @@
         {
           "date": "20261202",
           "close": 430.0
+        },
+        {
+          "date": "20261203",
+          "close": 423.0
         }
       ],
       "outcomes": {
@@ -887,6 +911,10 @@
         {
           "date": "20261202",
           "close": 66.1
+        },
+        {
+          "date": "20261203",
+          "close": 68.7
         }
       ],
       "outcomes": {
@@ -981,6 +1009,10 @@
         {
           "date": "20261202",
           "close": 61.4
+        },
+        {
+          "date": "20261203",
+          "close": 61.4
         }
       ],
       "outcomes": {
@@ -1071,6 +1103,10 @@
         {
           "date": "20261202",
           "close": 57.1
+        },
+        {
+          "date": "20261203",
+          "close": 58.3
         }
       ],
       "outcomes": {
@@ -1085,6 +1121,12 @@
           "max_close_gain_pct": 2.37,
           "max_close_drawdown_pct": -10.32,
           "end_date": "20261125"
+        },
+        "15": {
+          "return_pct": -1.35,
+          "max_close_gain_pct": 2.37,
+          "max_close_drawdown_pct": -10.32,
+          "end_date": "20261203"
         }
       }
     },
@@ -1155,6 +1197,10 @@
         {
           "date": "20261202",
           "close": 70.0
+        },
+        {
+          "date": "20261203",
+          "close": 71.8
         }
       ],
       "outcomes": {
@@ -1169,6 +1215,12 @@
           "max_close_gain_pct": 9.61,
           "max_close_drawdown_pct": -36.93,
           "end_date": "20261125"
+        },
+        "15": {
+          "return_pct": -22.46,
+          "max_close_gain_pct": 9.61,
+          "max_close_drawdown_pct": -36.93,
+          "end_date": "20261203"
         }
       }
     },
@@ -1234,6 +1286,10 @@
         },
         {
           "date": "20261202",
+          "close": 75.8
+        },
+        {
+          "date": "20261203",
           "close": 75.8
         }
       ],
@@ -1315,6 +1371,10 @@
         {
           "date": "20261202",
           "close": 37.9
+        },
+        {
+          "date": "20261203",
+          "close": 37.9
         }
       ],
       "outcomes": {
@@ -1387,6 +1447,10 @@
         {
           "date": "20261202",
           "close": 41.85
+        },
+        {
+          "date": "20261203",
+          "close": 41.85
         }
       ],
       "outcomes": {
@@ -1435,6 +1499,10 @@
         {
           "date": "20261202",
           "close": 11.35
+        },
+        {
+          "date": "20261203",
+          "close": 11.35
         }
       ],
       "outcomes": {
@@ -1477,6 +1545,10 @@
         {
           "date": "20261202",
           "close": 69.8
+        },
+        {
+          "date": "20261203",
+          "close": 76.7
         }
       ],
       "outcomes": {
@@ -1507,6 +1579,10 @@
         {
           "date": "20261202",
           "close": 65.8
+        },
+        {
+          "date": "20261203",
+          "close": 65.8
         }
       ],
       "outcomes": {}
@@ -1524,10 +1600,10 @@
       "average_return_pct": -11.33
     },
     "15": {
-      "sample_size": 7,
+      "sample_size": 9,
       "win_rate_pct": 0.0,
-      "average_return_pct": -10.52
+      "average_return_pct": -10.83
     }
   },
-  "updated_at": "2026-12-02 16:03 Taipei"
+  "updated_at": "2026-12-03 20:48 Taipei"
 }

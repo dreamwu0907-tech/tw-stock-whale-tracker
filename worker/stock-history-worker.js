@@ -23,7 +23,7 @@ const num = v => {
   return Number(s);
 };
 const rocDate = s => {
-  const raw=String(s||"").trim();
+  const raw=String(s||"").replace(/[＊*]/g,"").trim();
   let m=raw.match(/^(\d{4})[-/](\d{1,2})[-/](\d{1,2})$/);
   if(m){
     const year=Number(m[1])>=1911?Number(m[1]):Number(m[1])+1911;
@@ -93,18 +93,35 @@ function parseTwse(p){
   return p.data.map(a=>({date:rocDate(a?.[0]),volume:num(a?.[1]),open:num(a?.[3]),high:num(a?.[4]),low:num(a?.[5]),close:num(a?.[6])})).filter(validRow);
 }
 function parseTpex(p){
-  const fields=p?.fields||p?.columns||[],data=p?.aaData||p?.data||p?.rows||[];
+  // Current TPEx response nests fields/data under tables[0].
+  // Keep compatibility with older aaData/fields response shapes.
+  const table=Array.isArray(p?.tables)?p.tables.find(t=>Array.isArray(t?.data))||p.tables[0]:null;
+  const fields=table?.fields||p?.fields||p?.columns||[];
+  const data=table?.data||p?.aaData||p?.data||p?.rows||[];
   if(!Array.isArray(data))return [];
   const find=(patterns,fallback)=>{
-    const i=fields.findIndex(x=>patterns.some(re=>re.test(String(x))));
+    const i=fields.findIndex(x=>patterns.some(re=>re.test(String(x).replace(/\\s/g,""))));
     return i>=0?i:fallback;
   };
-  const ix={date:find([/日期/],0),volume:find([/成交股數|成交數量|成交量/],1),open:find([/開盤價/],3),high:find([/最高價/],4),low:find([/最低價/],5),close:find([/收盤價/],6)};
+  const ix={
+    date:find([/日期|日\\s*期/],0),
+    volume:find([/成交股數|成交張數|成交仟股|成交量|成交數量/],1),
+    open:find([/開盤價?|開盤/],3),high:find([/最高價?|最高/],4),
+    low:find([/最低價?|最低/],5),close:find([/收盤價?|收盤/],6)
+  };
   return data.map(a=>{
-    if(Array.isArray(a))return {date:rocDate(a[ix.date]),volume:num(a[ix.volume]),open:num(a[ix.open]),high:num(a[ix.high]),low:num(a[ix.low]),close:num(a[ix.close])};
+    if(Array.isArray(a)){
+      const rawVolume=num(a[ix.volume]),label=String(fields[ix.volume]||"");
+      return {date:rocDate(a[ix.date]),volume:/仟股|成交張數/.test(label)?rawVolume*1000:rawVolume,
+        open:num(a[ix.open]),high:num(a[ix.high]),low:num(a[ix.low]),close:num(a[ix.close])};
+    }
     if(a&&typeof a==="object"){
       const get=(re,keys)=>{const k=Object.keys(a).find(k=>re.test(k));return k?a[k]:keys.map(k=>a[k]).find(v=>v!==undefined);};
-      return {date:rocDate(get(/日期/,["date"])),volume:num(get(/成交股數|成交數量|成交量/,["volume"])),open:num(get(/開盤價/,["open"])),high:num(get(/最高價/,["high"])),low:num(get(/最低價/,["low"])),close:num(get(/收盤價/,["close"]))};
+      const volumeKey=Object.keys(a).find(k=>/成交仟股|成交張數/.test(k))||"";
+      const rawVolume=num(get(/成交股數|成交張數|成交仟股|成交量|成交數量/,["volume"]));
+      return {date:rocDate(get(/日期|日\\s*期/,["date"])),volume:/仟股|成交張數/.test(volumeKey)?rawVolume*1000:rawVolume,
+        open:num(get(/開盤價?|開盤/,["open"])),high:num(get(/最高價?|最高/,["high"])),
+        low:num(get(/最低價?|最低/,["low"])),close:num(get(/收盤價?|收盤/,["close"]))};
     }
     return {date:"",volume:NaN,open:NaN,high:NaN,low:NaN,close:NaN};
   }).filter(validRow);

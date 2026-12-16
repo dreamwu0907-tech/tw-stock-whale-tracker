@@ -274,7 +274,41 @@
     },
     {
       "date": "20261215",
-      "stocks": []
+      "stocks": [
+        {
+          "code": "4904",
+          "name": "遠傳",
+          "close": 107.5,
+          "dmi_pick_score": 100,
+          "dmi_signal_label": "三條件交叉合格",
+          "plus_di": 19.07,
+          "minus_di": 18.45,
+          "adx": 13.43,
+          "score": 73
+        },
+        {
+          "code": "009819",
+          "name": "中信數據及電力",
+          "close": 8.88,
+          "dmi_pick_score": 100,
+          "dmi_signal_label": "三條件交叉合格",
+          "plus_di": 37.13,
+          "minus_di": 34.01,
+          "adx": 7.93,
+          "score": 72
+        },
+        {
+          "code": "00712",
+          "name": "復華富時不動產",
+          "close": 6.85,
+          "dmi_pick_score": 100,
+          "dmi_signal_label": "三條件交叉合格",
+          "plus_di": 38.09,
+          "minus_di": 35.6,
+          "adx": 18.2,
+          "score": 71
+        }
+      ]
     }
   ],
   "picks": [
@@ -2077,6 +2111,51 @@
           "end_date": "20261215"
         }
       }
+    },
+    {
+      "date": "20261215",
+      "code": "4904",
+      "name": "遠傳",
+      "entry_close": 107.5,
+      "dmi_pick_score": 100,
+      "signal": "三條件交叉合格",
+      "observations": [
+        {
+          "date": "20261215",
+          "close": 107.5
+        }
+      ],
+      "outcomes": {}
+    },
+    {
+      "date": "20261215",
+      "code": "009819",
+      "name": "中信數據及電力",
+      "entry_close": 8.88,
+      "dmi_pick_score": 100,
+      "signal": "三條件交叉合格",
+      "observations": [
+        {
+          "date": "20261215",
+          "close": 8.88
+        }
+      ],
+      "outcomes": {}
+    },
+    {
+      "date": "20261215",
+      "code": "00712",
+      "name": "復華富時不動產",
+      "entry_close": 6.85,
+      "dmi_pick_score": 100,
+      "signal": "三條件交叉合格",
+      "observations": [
+        {
+          "date": "20261215",
+          "close": 6.85
+        }
+      ],
+      "outcomes": {}
     }
   ],
   "stats": {
@@ -2096,5 +2175,5 @@
       "average_return_pct": -10.58
     }
   },
-  "updated_at": "2026-12-15 15:52 Taipei"
+  "updated_at": "2026-12-16 12:54 Taipei"
 }

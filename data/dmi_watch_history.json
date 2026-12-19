@@ -358,7 +358,7 @@
         {
           "code": "9933",
           "name": "中鼎",
-          "close": 55.4,
+          "close": 56.9,
           "dmi_pick_score": 100,
           "dmi_signal_label": "三條件交叉合格",
           "plus_di": 28.31,
@@ -367,20 +367,20 @@
           "score": 82
         },
         {
-          "code": "009805",
-          "name": "台新美國電力基建",
-          "close": 13.86,
+          "code": "2027",
+          "name": "大成鋼",
+          "close": 47.15,
           "dmi_pick_score": 100,
           "dmi_signal_label": "三條件交叉合格",
-          "plus_di": 37.05,
-          "minus_di": 37.04,
-          "adx": 12.82,
-          "score": 67
+          "plus_di": 29.07,
+          "minus_di": 25.16,
+          "adx": 15.07,
+          "score": 63
         },
         {
           "code": "3701",
           "name": "大眾控",
-          "close": 54.7,
+          "close": 52.6,
           "dmi_pick_score": 100,
           "dmi_signal_label": "三條件交叉合格",
           "plus_di": 26.74,
@@ -2566,6 +2566,21 @@
         }
       ],
       "outcomes": {}
+    },
+    {
+      "date": "20261218",
+      "code": "2027",
+      "name": "大成鋼",
+      "entry_close": 47.15,
+      "dmi_pick_score": 100,
+      "signal": "三條件交叉合格",
+      "observations": [
+        {
+          "date": "20261218",
+          "close": 47.15
+        }
+      ],
+      "outcomes": {}
     }
   ],
   "stats": {
@@ -2585,5 +2600,5 @@
       "average_return_pct": -10.02
     }
   },
-  "updated_at": "2026-12-19 00:19 Taipei"
+  "updated_at": "2026-12-20 01:28 Taipei"
 }

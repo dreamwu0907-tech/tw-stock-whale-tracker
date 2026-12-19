@@ -1,0 +1,1081 @@
+{
+  "status": "collected",
+  "collected_at": "2026-12-19T23:15:39.263588+08:00",
+  "period_start": "2026-12-12T23:15:39.263588+08:00",
+  "period_end": "2026-12-19T23:15:39.263588+08:00",
+  "source_method": "Google News RSS search feeds; links lead to original publishers",
+  "queries": [
+    "global AI data center semiconductor investment",
+    "global semiconductor foundry advanced packaging HBM demand",
+    "global robotics automation humanoid industrial robots",
+    "global defense aerospace military procurement",
+    "global financial markets central banks interest rates capital flows",
+    "global energy electricity grid HVDC storage nuclear power",
+    "global healthcare biotechnology pharmaceutical industry",
+    "global commodities supply chain manufacturing investment",
+    "Taiwan listed companies AI server power cooling optical communication supply chain",
+    "Taiwan listed companies robotics defense aerospace energy grid supply chain"
+  ],
+  "article_count": 147,
+  "query_counts": {
+    "global AI data center semiconductor investment": 20,
+    "global semiconductor foundry advanced packaging HBM demand": 19,
+    "global robotics automation humanoid industrial robots": 20,
+    "global defense aerospace military procurement": 20,
+    "global financial markets central banks interest rates capital flows": 20,
+    "global energy electricity grid HVDC storage nuclear power": 6,
+    "global healthcare biotechnology pharmaceutical industry": 20,
+    "global commodities supply chain manufacturing investment": 20,
+    "Taiwan listed companies AI server power cooling optical communication supply chain": 2,
+    "Taiwan listed companies robotics defense aerospace energy grid supply chain": 0
+  },
+  "query_coverage": {
+    "global AI data center semiconductor investment": true,
+    "global semiconductor foundry advanced packaging HBM demand": true,
+    "global robotics automation humanoid industrial robots": true,
+    "global defense aerospace military procurement": true,
+    "global financial markets central banks interest rates capital flows": true,
+    "global energy electricity grid HVDC storage nuclear power": true,
+    "global healthcare biotechnology pharmaceutical industry": true,
+    "global commodities supply chain manufacturing investment": true,
+    "Taiwan listed companies AI server power cooling optical communication supply chain": true,
+    "Taiwan listed companies robotics defense aerospace energy grid supply chain": false
+  },
+  "articles": [
+    {
+      "title": "3 Semiconductor Stocks Retail Investors Are Watching For AI Infrastructure Exposure - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVU9aSFB6bWNlMkdvak85c3lZNVJCQzM1NEl5WENJR3FRZURycVV5bHMzVDJZVXBwcThyQ0h1eF9IeUY1WTJzblBnUC1JN2lXYThTYjNnUWx1c1dIUW5VVFF5ZnZUSzhrYVJjX3IxRHZDcmRKSXFDa2tBb29fRWo0QVVfT0N2MWxWY2R4LUJUd2tVVVcyTWZsaGFHUC1SSVlic2VzREFn?oc=5",
+      "published": "Sun, 13 Dec 2026 21:09:28 GMT",
+      "summary": "3 Semiconductor Stocks Retail Investors Are Watching For AI Infrastructure Exposure &nbsp;&nbsp; Yahoo Finance",
+      "query": "global AI data center semiconductor investment"
+    },
+    {
+      "title": "Santa Claus Rally 2026: 3 AI Infrastructure Stocks to Buy Before Year-End - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeVBMbXdjc2NqekNmejFkcV95TzlOM2g5NFpKbWlaeUNKd2RlT3BiYnpjM2d4ZHpzNmNMVEhTWmI2VmRCZVBEQi05QzZhc2I4cktObWRiS0psZE16bFFKalg2dmFEbEE0cWtZbExyRTMyTXV1RWFXRE93MFV5WS1jeTcyRWV6Rm1CcUtPNkstaTRpNTdMUE9ENEdB?oc=5",
+      "published": "Fri, 18 Dec 2026 19:00:00 GMT",
+      "summary": "Santa Claus Rally 2026: 3 AI Infrastructure Stocks to Buy Before Year-End &nbsp;&nbsp; Nasdaq",
+      "query": "global AI data center semiconductor investment"
+    },
+    {
+      "title": "AI Infrastructure Market Worth $651.00 Billion by 2032 - Exclusive Report by MarketsandMarketsTM - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRi1MY1d2dC1vT3NZcVNmSE5WZ3picGdYemNDZWpSOU56VzZvd1FqTG4zLVhLN1Nha1lKX2hzbWx4Qm9ESTR5MEVzcElpTHJWT01jTk1CNUR1TGpHQ29GNmlUUWFxbVVCMFZMOWh3bk9oRnpPNnNxQ2dlR1NudjdjNmE2MlVscG9uNjJ2MWg4UWs0Ui1Bb0RFeXFUYnAtY3E1ZV9DWDRwVDJIM0k?oc=5",
+      "published": "Fri, 18 Dec 2026 15:01:00 GMT",
+      "summary": "AI Infrastructure Market Worth $651.00 Billion by 2032 - Exclusive Report by MarketsandMarketsTM &nbsp;&nbsp; Moomoo",
+      "query": "global AI data center semiconductor investment"
+    },
+    {
+      "title": "WisdomTree Launches WAGI ETF to Target Global AI Infrastructure Supply Chain - FF News",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZl8tNDdMOHpKV1o1cVVscjRoaDBkOGVJUl9ua09wN01PWnBvMVlZYlV0alpOektDdDc4WjQ3bVA1WWcwMzQ2Mm9VVlZlbS13aWJiRkdZTk51b181ODFvYlNrNXMtc3hyenhFQjFnZlR4ZDVyOFhLNU5JV2c3eEFqUUpxazExZzQ?oc=5",
+      "published": "Thu, 17 Dec 2026 19:41:40 GMT",
+      "summary": "WisdomTree Launches WAGI ETF to Target Global AI Infrastructure Supply Chain &nbsp;&nbsp; FF News",
+      "query": "global AI data center semiconductor investment"
+    },
+    {
+      "title": "STMicroelectronics adds new laser technology for AI data centers - Electronics360",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTzRNVUV3S1VrckhYVVpoYzZaUWVVQzU1RG5vTTJ0SzJZOGR3Q0lwNXR1ZUFqNHdsaER1TGZ6QzRmMlBWenA3RVNDcDlMcjFhNmEzQmJQVG9UazdFd1ZPYndDSFVJVzZDWEZ2SDZuYzg3b2NiMHRmcTVHS3VKOG8tNzJuMTVldjhRY0xIdkRlaFlyMTBBX18zV2pnN3doSC00ZDZsMWhlRW96aUttSGFLUUxGWVJBVlU?oc=5",
+      "published": "Fri, 18 Dec 2026 17:31:00 GMT",
+      "summary": "STMicroelectronics adds new laser technology for AI data centers &nbsp;&nbsp; Electronics360",
+      "query": "global AI data center semiconductor investment"
+    },
+    {
+      "title": "“The stock market correction has already begun”: South Korea and Taiwan face the biggest blow if the AI bubble bursts; preemptive action urgently needed to avert a financial crisis - Economy.ac",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5SV0xKRWQyd3I4Uk5kT1Z5MUI3d0ZkZTF5YVN4M091TGlQU0FDSkN3eW9NVVZYMnVpYmhIOU1uOGFINjNYcUZfLUtwZzZMNk9IQkxvWUxhOA?oc=5",
+      "published": "Tue, 15 Dec 2026 05:46:50 GMT",
+      "summary": "“The stock market correction has already begun”: South Korea and Taiwan face the biggest blow if the AI bubble bursts; preemptive action urgently needed to avert a financial crisis &nbsp;&nbsp; Economy.ac",
+      "query": "global AI data center semiconductor investment"
+    },
+    {
+      "title": "MediaTek Invests in TYLsemi to Support Next-Generation AI Infrastructure - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSlFmcmRPNkFkMjlGR2VyMXVseVM3V2JpLUlyV05RaDQ3X19EMWZtMDFEM2wxbDZ1Q002cG1ObExBWUYzbHZEOGVfLUVZSURmb3p1Y0ZxRHBaRExkUXlwQV9iY2pJMTFxRjNFU1FhamR6NWE0MUNlZzViLUhKRUZmeUN1S29kQzI5NHJ5Y3JMS3BSenRUYkp5TFNfS0t2NHhfWkU3V2JQTTZTTnowdTBURDI5b0ZUVEZiZ1g5SVo4U1cyeGpIV3RDYzB4T0ZDUQ?oc=5",
+      "published": "Thu, 17 Dec 2026 14:41:00 GMT",
+      "summary": "MediaTek Invests in TYLsemi to Support Next-Generation AI Infrastructure &nbsp;&nbsp; TradingView",
+      "query": "global AI data center semiconductor investment"
+    },
+    {
+      "title": "Qualcomm confirms global job cuts amid AI chip expansion - https://internationalfinance.com/",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVFNjX20yMFJCSjhsdjE4R3JneUFMVHVSdzY2ei05elhNTTRxcExuVUp1aENrLXBjOU92Sk80Qkt3TnJQRktUaWl1VEZQTGItVVhFN1dmajNzQmVkYk9qN3FvUVdrZ2lkZHlqMVctSUdRSXlTTHM2ZDZhY2hNaUozRXdFU25JN1V0N005R3FwUUpOZEpfaU5IdzJoMmhHeGVQQWtz?oc=5",
+      "published": "Fri, 18 Dec 2026 07:58:15 GMT",
+      "summary": "Qualcomm confirms global job cuts amid AI chip expansion &nbsp;&nbsp; https://internationalfinance.com/",
+      "query": "global AI data center semiconductor investment"
+    },
+    {
+      "title": "Seattle tech leaders discuss India's AI ambitions - New India Abroad",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQUJva1VvSjcyRFlDM1dZRkNPRUxhUUVUOEN3Qk9XaGhNVzBKcXpUTHVBSDZVczZwMUhTak00eWVRZndTMXNwTGs4emVPZkhVVDVRd1FOdDdEXzkwdXhJWVV0S0ZhVXc3dFdqRXgtQXM4aUVKSkVtS1lHRXAtd1h5RVlTLTBYRkVFQkM2QjhBdC1vYkhqODFueThzNjMwWUE?oc=5",
+      "published": "Sat, 19 Dec 2026 08:49:58 GMT",
+      "summary": "Seattle tech leaders discuss India's AI ambitions &nbsp;&nbsp; New India Abroad",
+      "query": "global AI data center semiconductor investment"
+    },
+    {
+      "title": "Data centres and AI infrastructure make up 75% of Thailand's projected investment - ET CIO SEA",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQR2dsQjZYdGk4azVVWVJNVjB2LVJ0TlVQWnd3eklwZXRfdVdJR2h4WGRJMmxVN2pyTVUtTllxVUJkbjB5NkcwUlVDY1dVRDZvTnVxWGwzQVRGWE5DLTZMZFJWbkJhSmFKOGFyZUpPbm1kS3JSX3ZnYWJGS1Y1QlpwanNRbm9UTERueXNfZ29fb2tUeTZhSjlqWDhvR29KU3U5azFjdXl6MWFManBnY2M1Mm9oX3VrY3ZiSlZFUzNyQmRvQk1IeVVzRzY4dzJOTEp4RFZkc28xOFVpbFk3T2c?oc=5",
+      "published": "Fri, 18 Dec 2026 16:57:45 GMT",
+      "summary": "Data centres and AI infrastructure make up 75% of Thailand's projected investment &nbsp;&nbsp; ET CIO SEA",
+      "query": "global AI data center semiconductor investment"
+    },
+    {
+      "title": "KB Securities Says 2028 Semiconductor Oversupply Concerns Premature - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNW5VdEJubHhaNEF2LXJTbE5ITXF3aDI4M1VFandXS1F6d3dNeURXU3V6MXYtbnJDZkJuYWI2SUd1WlJwOG8wOW1Pci04SkJkUjAwZHRtSkJhNW8tRXBYRmlXVFZ5amliM1VHWHdLTVJzSXZ2WGZJOWJWSk8tdHVhZklxS0szWGl6Y0Nsblh3?oc=5",
+      "published": "Fri, 18 Dec 2026 00:42:38 GMT",
+      "summary": "KB Securities Says 2028 Semiconductor Oversupply Concerns Premature &nbsp;&nbsp; 조선일보",
+      "query": "global AI data center semiconductor investment"
+    },
+    {
+      "title": "Cambridge Associates urges investors to be selective on AI exposure in 2027 - TNGlobal",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSGt2TEotdHNYZ2NHUl9kdWJGWS1WcVhaTTlsUDhueldiZXRKMFN6UzEwX2pfMW1ubVZLNlpaOWFfVTFUckc5RGt1MEdGalIwMW9SY013QkFmNzBpbzctc3NNYlJPSEctYUVrOWcwQlVCUm5abEFKUzBVZUZoU1ZZbksyS3BPUE9qUFFUSnZ2ck9kZ0k0aGNwc01sdmVDWGE2cEtBa1hCcDcyTWRVdlZSMg?oc=5",
+      "published": "Fri, 18 Dec 2026 08:51:27 GMT",
+      "summary": "Cambridge Associates urges investors to be selective on AI exposure in 2027 &nbsp;&nbsp; TNGlobal",
+      "query": "global AI data center semiconductor investment"
+    },
+    {
+      "title": "How Much Electricity Does Taiwan's Semiconductor Industry Need?｜Politics & Society｜2026-12-17｜web only - 天下雜誌",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fd1BPSGZJS0UwanB4NThiNDVETlBNaXRMMTJmYzAtSm90Nk4xYWtZUEpVQTV1U3c0SFRydi12YVY2V1pUV05rOUpXckQ0YXhVT3o4RWJxOHEwRVdrVDdHNFZQQTFfbU0?oc=5",
+      "published": "Thu, 17 Dec 2026 01:23:20 GMT",
+      "summary": "How Much Electricity Does Taiwan's Semiconductor Industry Need?｜Politics & Society｜2026-12-17｜web only &nbsp;&nbsp; 天下雜誌",
+      "query": "global AI data center semiconductor investment"
+    },
+    {
+      "title": "WisdomTree Launches AI Infrastructure Fund (WAGI) - Business Wire",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU2I0OFhMUE5udnRtTFlYUFFWeE84cUhERExhSjRuODFqUHQta3ZZbXFFQjRKVkRNQjQ3WGF2RHFlU1Nvd2xZMkN0VmZPTkNnQURHWENmeEJkMm5WVWdHa1k2Z2hpSkdFMElKdEk4anY1R09mUU94SHNPS3h0WTU4NHR2UHpuSmtfdHgwaVMyNnRKQzZMN0tHaEJETnRWVXhhMTl5SEdfMA?oc=5",
+      "published": "Thu, 17 Dec 2026 11:00:00 GMT",
+      "summary": "WisdomTree Launches AI Infrastructure Fund (WAGI) &nbsp;&nbsp; Business Wire",
+      "query": "global AI data center semiconductor investment"
+    },
+    {
+      "title": "Samsung Electronics invests $133 billion to bolster U.S. chip manufacturing! Three new plants to be built in Texas, targeting advanced logic chips and packaging. - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbjhDc25DRkpMR2dRM3lqWWpFSkFXT0xyX3lDbGQzcjU3ZkxuVFNmM0oyOXcwMGt2MmVaWEVyUEFfOG1VU3VzVDZlWkZSeWY4V0wxNmQyMzRUcDJPU0c5Z1kwUnN1SElRUEgxaXBGTFF3dDhSUk5CMlFBM0ZwOUw5SVRWcjAxQVM2UFV1RlJnd0JlNVZPQ0VLNkNOeTczdm1mcG9MNTdqaFN2bWZKRTJuNzlSQWhRZw?oc=5",
+      "published": "Thu, 17 Dec 2026 09:59:32 GMT",
+      "summary": "Samsung Electronics invests $133 billion to bolster U.S. chip manufacturing! Three new plants to be built in Texas, targeting advanced logic chips and packaging. &nbsp;&nbsp; 富途牛牛",
+      "query": "global AI data center semiconductor investment"
+    },
+    {
+      "title": "Top 10 Countries That Made the Most Money From AI in 2026, and the Nations Poised to Cash In Big in 2027 - International Business Times Australia",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaDdxekpvclZHT3NPQ1RnS1R6eWVwbWxod3dRb3IxVGIteHR2QkEyX1ZibVdWWThoeG03bzQtalJaeDhCUnBGS0dXRDlmTFU3aXc0RWE0ZWM1UTlHclZTamJJOGhFMm1BNXBSV2tMVUtUYXc1ejh1YnRCY0RyNnhUMWt0bw?oc=5",
+      "published": "Thu, 17 Dec 2026 16:29:57 GMT",
+      "summary": "Top 10 Countries That Made the Most Money From AI in 2026, and the Nations Poised to Cash In Big in 2027 &nbsp;&nbsp; International Business Times Australia",
+      "query": "global AI data center semiconductor investment"
+    },
+    {
+      "title": "3 AI Infrastructure Stocks Worth Watching As Chip Export Controls Tighten - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZFNzUVZ4NlJwQlAyUFZHTTM1Mm0xRnNmRlBTSnp5TGxVOV9UZEpwTm1NSnFXVURsVi0zZ0N4bHE1ajkxejdpbzItQXpPdUdlVlZPeldPNU50dW4zdkI2c0ROUXkxcjB2UHg5YjFuMFBUNzBpQjRpZ0JhUUh4S2tlOG5wZFVVM1dIaGFhYy1nV2huRUJtRDBPY211Q1BHWmNDZy12TlEydnBOYnQtTWV2NDhTd2VjOG5yVWhZWnFmWnF6MVB3c2NfS2Q5UlplX2tsTnfSAdcBQVVfeXFMTXBiOERHR2ktcElfT2UzOFlkZzBmQXlnQ0ZfeUtlNDhxcU1sMGxZdWRSaXlocHFldmgycFZNQWlZTGg4ekRhUnk4NzF2WnBrN2ZPaDV0MkdMTjJaOFFqN2puQklLU1JJQXM3X2VaN0dxcDc4azB0QVotck1NQ1ZLWTQtN0RqUk9YaXd3d2dxU2VLWF9jb0NLVXlpWHA2aG55S1VORG5xZmt6dGVleEhiUk5qbWU3LUhUQ3NCRlhBSUg5UFlIa0JxV2tMbU9jRGJDVDZFUHFBZGs?oc=5",
+      "published": "Thu, 17 Dec 2026 01:11:39 GMT",
+      "summary": "3 AI Infrastructure Stocks Worth Watching As Chip Export Controls Tighten &nbsp;&nbsp; Simply Wall St",
+      "query": "global AI data center semiconductor investment"
+    },
+    {
+      "title": "Taiwan’s Record AI Fundraising Boom Faces Growing Investor Concerns - Arise News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZDYxTzZsWmY3Q203QWxxR1dmM2RJVkp0ZWRHQ3ZQcWRDUzFQZzF0WVViTFhOS1FZR0RqV3FKR2hMeWhIYkRiZm9hRUxsd3FfWTU4TENLUWlGcW9DQURYNWdaaE80NmhlUzJxNUwwU2tOM09qaTVabVI5cWhFVXhFd0ptT25pdFJBTjZBUE5zUFQwdw?oc=5",
+      "published": "Sat, 19 Dec 2026 13:41:15 GMT",
+      "summary": "Taiwan’s Record AI Fundraising Boom Faces Growing Investor Concerns &nbsp;&nbsp; Arise News",
+      "query": "global AI data center semiconductor investment"
+    },
+    {
+      "title": "AI Usage Surges 52-Fold but Spending Rises Only 8.4-Fold - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaXVJRmNCeklwOWhHMFB4aExnOXhLTzVYRmhnbDBnWkNQaWttQlVxRHNKcVdJTzVNcDQ4czFsSkhPNDVWbEdOVVZQbHl3RHdScGR2MzRFNndUVHV2Z3RTV0F3dlRiR1BMUkdKLWpNNHZkdHVfQ0tVS3hGX2c5MW9qbk1yalRZMTM4?oc=5",
+      "published": "Mon, 14 Dec 2026 21:28:36 GMT",
+      "summary": "AI Usage Surges 52-Fold but Spending Rises Only 8.4-Fold &nbsp;&nbsp; 조선일보",
+      "query": "global AI data center semiconductor investment"
+    },
+    {
+      "title": "India asserts strategic autonomy in AI as US tech firms pledge billions in investment - cfo.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYVNacnFnTE52ajd2RFFWTWR0MmdWOVBPeGxheEFjUlBTd0k1SDNEcElSbC16cHF4bG9RRkhUMjh3X2pMTkg3RzNEdlljcm9PUXlFWURaMUtNaGpxdzhrbjNiMk5NV3JkV3J0aEFCRzRSYkNrdUtrZ0hOSzhSV25pYUt5QnJHbmVEQXhRT3pueDNzajZlNTIxOUpIb0ZGeVhvY1paMjZOOWZNdTNNOHllRmNkRFFXRFJENWEtWmVMVTRBX3B0a2gyTnFLaE5YNmFjZndhRWtQdVl5YXJKZ0RNZy0xQUXSAeoBQVVfeXFMTW8yQXhYUFg2WlFRX3RaWXpPZjlad001QnRVeDBtSU1kVTFqMlQ2bjBrbkJzSHpsRmI0bVJGbmJ4Q2ZNNVJhdXlKbVpUZ3NidjFDMlpRVWRNNG5vbGVmVlhpbkhtSm50YWtLSzRDRXlXb3c1SExZV0FMZmpwVzVGNE16LUdReXM5U2FxWU15YzVYSkhOSmdwbDRvVXUtUU5IcDNkaUNOZ29pUVR5aXlLOTF6TFlIaXJlUWlSQXBOUlN0NmdWVV9sQTRvNVR5cVR5WUlVQVhWSEl4OXlIV2pHa3VORTFIWTRfNUF3?oc=5",
+      "published": "Mon, 14 Dec 2026 03:52:46 GMT",
+      "summary": "India asserts strategic autonomy in AI as US tech firms pledge billions in investment &nbsp;&nbsp; cfo.economictimes.indiatimes.com",
+      "query": "global AI data center semiconductor investment"
+    },
+    {
+      "title": "TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas - HPCwire",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTkQ0TkVIclB2WmVNNmhEUWRaV2hHNXRfY0NKNlE4aG9mby1rWHZ3X3FBRmJreDNHTEhLY3JvRkJ4OExJcjhDdUYyU003bTlNTy1YblJZNVlFMmVXNWc0X0N0cmJ0U0drSGdoMlZBWGJFUGUzV1VPT2dpYUhSYy1oeXhTTzMzVjNpWmxWd0lkLVNrUDdGeWctclZpd1k5cmo4Y3BhNC1JTm12aXpxS0ZBZHIyY2pjQXpCZnlyMkxKQQ?oc=5",
+      "published": "Fri, 18 Dec 2026 19:57:24 GMT",
+      "summary": "TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas &nbsp;&nbsp; HPCwire",
+      "query": "global semiconductor foundry advanced packaging HBM demand"
+    },
+    {
+      "title": "FORM Gains From Rising Semiconductor Test Complexity: What's Ahead? - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWktETlpCaEJJRlYwYnFENXUwMWdLZlNaNWgtY085dTQwTEpqLXAtUTc2UUVFTHFhMDRrUWY4Nks3Y2xnLTdIUGhrYjlzYkFyT3Q0NEplRDJ2ZlFDUHJqOE02bVRzRmZkdHJDVmpjeGZqQkJTNnYxV0NkLWFNb0VMY2h5RExVV2lua2dtLVhjbllBRE9UVmc?oc=5",
+      "published": "Thu, 17 Dec 2026 15:16:00 GMT",
+      "summary": "FORM Gains From Rising Semiconductor Test Complexity: What's Ahead? &nbsp;&nbsp; Nasdaq",
+      "query": "global semiconductor foundry advanced packaging HBM demand"
+    },
+    {
+      "title": "Chip Industry Week In Review - Semiconductor Engineering",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wVDdFR2xvSkFEdXI0a1FCN1FSdEFUY0pDUl85R09TTVZuWUhTNlNqanc5c3U0d2hSYUY0SVo5Nmc5c1gwMUFRbU9EYmtnZUJGb1RwcmdmTkpIYXo0WEtDZkVVWE4yMlBtSDhVVTZB?oc=5",
+      "published": "Fri, 18 Dec 2026 08:34:02 GMT",
+      "summary": "Chip Industry Week In Review &nbsp;&nbsp; Semiconductor Engineering",
+      "query": "global semiconductor foundry advanced packaging HBM demand"
+    },
+    {
+      "title": "Reindustrializing America: How AI Is Reshaping the U.S. Semiconductor Supply Chain - semivision",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE96ZXlaNGhNbnMxU2UxbXU4UC0yMGpvOVVxcjBHelhzUUNZMWR4bzduVVY2clpFVEx6WWdoYTRNQlVvbEk4enM1NkZxaVhldmlkeWVRYldDWVFZYW5lTFJCcWNadEs4Y3VLVjBMWFUxX0RkZ3QxOTVuNS02NkZVdw?oc=5",
+      "published": "Tue, 15 Dec 2026 05:52:17 GMT",
+      "summary": "Reindustrializing America: How AI Is Reshaping the U.S. Semiconductor Supply Chain &nbsp;&nbsp; semivision",
+      "query": "global semiconductor foundry advanced packaging HBM demand"
+    },
+    {
+      "title": "The AI boom has made memory chips the star of the show; Singapore stakes its role in advanced packaging - Singapore Economic Development Board (EDB)",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQakFmeU1jT2QwYzVNa1BDbVF5Si1hLW1WS0Vxd05aMXZuUWpWLWViakdCaGRZZ1U2WnRwMnlpTWxLempuRGhxT0U4aHZmQVhjbnlZU2VkSVVnSUtPYlJzUlNsaUVrSDlVQzlLUG13Vk9DTlRhRTNhN1JMTG4zUGt4Q1NjU2hGNEZrd1lUVFpVaVY4TmtuRElLeUVhc1VjR3BwU1VwRVd5ak1DOVd3bUlsaWJDdXcxaE0tVUpxdm90djQ4RjhtdjA0RVpsR2NyQjczdnZuZy1vV21jOHV5NV9xOE91QnRzTEU?oc=5",
+      "published": "Sun, 13 Dec 2026 08:00:00 GMT",
+      "summary": "The AI boom has made memory chips the star of the show; Singapore stakes its role in advanced packaging &nbsp;&nbsp; Singapore Economic Development Board (EDB)",
+      "query": "global semiconductor foundry advanced packaging HBM demand"
+    },
+    {
+      "title": "Inside Micron’s US$25bn AI HBM Packaging Hub in Marcy, NY - Technology Magazine",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVnczUVVfTU9weUtmRHFTakd5QTNqWE9oMDdzLUJpdk5xZnZDejNyYmtVYXFERzk0TVRva3VOZHBCWnRIeFlVTE8tWXEyUHNBQW5KeWJhRXNHTmVPVWJ1MUg1bjJVakRqeVN6LUdGTEVpLWpXeGZEd2ZiRnIzb1NCYVJIZFRnWnVxYkpDT1hLRkNUd1NB?oc=5",
+      "published": "Fri, 18 Dec 2026 12:35:09 GMT",
+      "summary": "Inside Micron’s US$25bn AI HBM Packaging Hub in Marcy, NY &nbsp;&nbsp; Technology Magazine",
+      "query": "global semiconductor foundry advanced packaging HBM demand"
+    },
+    {
+      "title": "[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas - Businesskorea",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SbUc0c2VpcnNlOTNrWjFXRkEzMmZtLUhuV0JMcHFXdkZBeTYzV2xqSEJDR1FnTFd0bVB0R0M1aDF6ZG5WdjZYb2F0ZUoyWnpaZm1KRHYyVUJVdGJGT29pRmFwTzdDQmVIcDloOEtjMDRMeFhj?oc=5",
+      "published": "Fri, 18 Dec 2026 11:06:14 GMT",
+      "summary": "[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas &nbsp;&nbsp; Businesskorea",
+      "query": "global semiconductor foundry advanced packaging HBM demand"
+    },
+    {
+      "title": "Will Rising Semiconductor Complexity Boost KLAC's Long-Term Growth? - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUlVQQmVqNThwTTU5VUlGWHR2SlNEV2ItQ1pRaWJQMlZicXYtZEFCcnJuUERJYk5kd3l2M3JFdjduTjVpTTEwZzBxamN1WklXZ2lTcFdITjBNMWl0S1lmMW5adDY0eTJJUENTaE45T1JMWW1NRGRiZExDRVlqZy1Qa1lWTnZDZUJpZHFPellLb0FFaTE5eUctLTl5dC1jbDROcWJkRjRKTV96SEJZWXNkcVdSU1k3YnpXcXIxVk96Zw?oc=5",
+      "published": "Thu, 17 Dec 2026 14:12:00 GMT",
+      "summary": "Will Rising Semiconductor Complexity Boost KLAC's Long-Term Growth? &nbsp;&nbsp; TradingView",
+      "query": "global semiconductor foundry advanced packaging HBM demand"
+    },
+    {
+      "title": "Samsung and TSMC Expand U.S. Investment as America Grabs Chip Production - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFZBT19hQjV2aElXcTBNN3dqWFB1b2dQR192S1ZXV1BLWnVaQ0JBTHk2Y1h0cVRDNGFWazlDdTZHQUVwQnBZLU43S1B4X2I1bmVBMkFCYzd2QTZ1ZTBOZ2ZheW5fZ2R3cFRVaFNWUk1KSmk2b2JQWVQyR2JyN1BrbDg4d0xSYnBt?oc=5",
+      "published": "Thu, 17 Dec 2026 20:58:17 GMT",
+      "summary": "Samsung and TSMC Expand U.S. Investment as America Grabs Chip Production &nbsp;&nbsp; 조선일보",
+      "query": "global semiconductor foundry advanced packaging HBM demand"
+    },
+    {
+      "title": "Samsung Electronics expands US semiconductor push beyond foundry to advanced packaging - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHUmozY25YNUNFU1pTN3BRY1BqZ2pwb0Fab1NaVnBlVGQ3ZmV0Wk9qREp2ZUprUnZEbnFqcm9Yc2pvdFZrWGM0UnIweUFfd0QyUGYzSVM1ODc2bFVLa1k3a3B3TGc2dDRZNjZjTU4wRzE?oc=5",
+      "published": "Thu, 17 Dec 2026 07:40:37 GMT",
+      "summary": "Samsung Electronics expands US semiconductor push beyond foundry to advanced packaging &nbsp;&nbsp; 머니투데이",
+      "query": "global semiconductor foundry advanced packaging HBM demand"
+    },
+    {
+      "title": "Samsung Goes 'All-In-One' at Taylor Fab ... Aggressively Chases TSMC on Big Tech's Home Turf - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43ZkdGTUg1MUhRVHBpWUowNm91VlNzdmdOemJJemRuMVoySE43UlZXdFA1T3U3T1VMdWpzb2xLck9kR2VZZGtlRGFoS2pmV0tfTTdn?oc=5",
+      "published": "Thu, 17 Dec 2026 08:38:21 GMT",
+      "summary": "Samsung Goes 'All-In-One' at Taylor Fab ... Aggressively Chases TSMC on Big Tech's Home Turf &nbsp;&nbsp; 매일경제",
+      "query": "global semiconductor foundry advanced packaging HBM demand"
+    },
+    {
+      "title": "KLA Stock Rises 16% in a Year: Here is Why You Should Buy the Stock - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5GVUROaUhRSFh6bUhETVB3SVlSNTUxVkxncE9jYlpiQlhKRTVYZVBhbDVnekduU0dzRGd1aUpHYzdHVXVubDFxMVFCLUlHcktEbVF3SmFyWks2TEdLUzJTMFc1S0kyeEhUNU9JTFN1Yy1ZVzlzc01nVldLZw?oc=5",
+      "published": "Tue, 15 Dec 2026 17:33:00 GMT",
+      "summary": "KLA Stock Rises 16% in a Year: Here is Why You Should Buy the Stock &nbsp;&nbsp; Yahoo! Finance Canada",
+      "query": "global semiconductor foundry advanced packaging HBM demand"
+    },
+    {
+      "title": "Semiconductors' GDP Contribution: Taiwan Is 2.5 Times South Korea's, Korean Study Reveals Supply-Chain Gap - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wVlhtUUN5dFBmelBPRmhScXZuci1oaWotUUN6QzlKQk1LcjVBYlc1eEQtbGtZeUxjR0NXbE4yZy1Mcnh5R1NRWVFkMkFkWlE0ZFdOQ1BxWUJnOTA1cnN5bFU3amRyY2xCdHBUdlpBZ2dqLVZqY2c?oc=5",
+      "published": "Tue, 15 Dec 2026 13:55:00 GMT",
+      "summary": "Semiconductors' GDP Contribution: Taiwan Is 2.5 Times South Korea's, Korean Study Reveals Supply-Chain Gap &nbsp;&nbsp; BigGo Finance",
+      "query": "global semiconductor foundry advanced packaging HBM demand"
+    },
+    {
+      "title": "Samsung Electronics Bets $133 Billion on Texas, to Build 3 More Advanced Fabs - bloomingbit",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9uMkk1TF9USHZzeVliUnBiZy1aT1A0aVlia3BQY0lRNG1VeTNqdlF0MkhVQmRfa3FfVV9GaTlJU0w4Rl9sTWVCMVhvWl9DaXVNWnoxMQ?oc=5",
+      "published": "Thu, 17 Dec 2026 11:15:54 GMT",
+      "summary": "Samsung Electronics Bets $133 Billion on Texas, to Build 3 More Advanced Fabs &nbsp;&nbsp; bloomingbit",
+      "query": "global semiconductor foundry advanced packaging HBM demand"
+    },
+    {
+      "title": "Micron Plans $25B Advanced Packaging Facility for HBM in New York - HPCwire",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSk9pQldZUnE4ZkFuQUdTWEVYUmF6bnNRQUVsZ19XNy10cTZZTkxXWGh1SG5LX0xOSTJVYXUyc1NQSkM2UUxDcWUyNXcyYWNnWDdSdVI0T3N4QnRwSmhrWkxldzZDdExFdDRzOHZTTF9QdlJjdEEwaUUwU2ctSUZPRmdnbGVwZ3N5T0VIa3VMNFdTcWVWaDFHU3RpNmdMZC14THpNYk1PTWtGb3M?oc=5",
+      "published": "Thu, 17 Dec 2026 18:44:25 GMT",
+      "summary": "Micron Plans $25B Advanced Packaging Facility for HBM in New York &nbsp;&nbsp; HPCwire",
+      "query": "global semiconductor foundry advanced packaging HBM demand"
+    },
+    {
+      "title": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge - Businesskorea",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBta1BSWDJpMk9pSVhjRFVEeHpaNnFoSWNmRm9XN3hhQTk4VlQ2ak5MZGh1cE1pMm5fbS0tT21mSEN1Vnpia01RTnNiUUwwTjNBNHl3TEt3VFUtQ1JZT0N6U2c5NEZMY3ZWd1hCcjNfWDNoLUpf?oc=5",
+      "published": "Thu, 17 Dec 2026 04:55:09 GMT",
+      "summary": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge &nbsp;&nbsp; Businesskorea",
+      "query": "global semiconductor foundry advanced packaging HBM demand"
+    },
+    {
+      "title": "Samsung Expands U.S. Semiconductor Investment to $133 Billion - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQlpOSmdmVUY0TzJmRTh5MlhsVEhON2F4UU85VFJ2N0pkd1JyRzVRR1VjalR4dG8yMVdCTHhYeGVaTWMyWkhKTk1rOFF1anlFVGRhNXExSEJqUGxfU2ZHOVhuakNFNHU3bzRHUUJOWUotaXgwVWI1YUgwZTFNVFEyNjRMWWMwbTdp?oc=5",
+      "published": "Thu, 17 Dec 2026 15:47:23 GMT",
+      "summary": "Samsung Expands U.S. Semiconductor Investment to $133 Billion &nbsp;&nbsp; 조선일보",
+      "query": "global semiconductor foundry advanced packaging HBM demand"
+    },
+    {
+      "title": "[Insights] Capital Efficiency Beyond Capacity Becomes Korea’s Next Chip Test - Businesskorea",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNSE11dXF4MXg1Q3ZjaUlNRHpoa0RYVkRMc0E3Z25qd05HYTVBTVpJM19LVExUaXlhaFpHV1QyZlhWWmZod1BwOG51ZUlFT0RxamplT3BybDVPTktLeHNJYTIwN3FFOXZFemdFek9TT1NoLVF3?oc=5",
+      "published": "Wed, 16 Dec 2026 03:11:20 GMT",
+      "summary": "[Insights] Capital Efficiency Beyond Capacity Becomes Korea’s Next Chip Test &nbsp;&nbsp; Businesskorea",
+      "query": "global semiconductor foundry advanced packaging HBM demand"
+    },
+    {
+      "title": "Semiconductor supply chain capacity to remain tight in 2027 - IT-Online",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONk5OTTZXcVFLMnFSY1NNNElCaVc4QVJsMWNpRUktUDhBSXNoUjJ5TFNTMmt6OXpKdmpTLTI4WWp0dDBvaHpycGlmclBaZm9OamlfMDRVMzZySHhZQXl4WHVtTXV2SHRqZGlGY2JURXo1YnFqcmVKNHUxR3NLaFJWbzdiWkR2UzhCVnI5cWNFelFYZ1lGX3NCYVpYaw?oc=5",
+      "published": "Tue, 15 Dec 2026 08:13:11 GMT",
+      "summary": "Semiconductor supply chain capacity to remain tight in 2027 &nbsp;&nbsp; IT-Online",
+      "query": "global semiconductor foundry advanced packaging HBM demand"
+    },
+    {
+      "title": "Humanoid Robots Could Go Mainstream in 2027: 2 Robotics ETFs to Watch as Factory Automation Takes Off - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYXFoczFMVEJlM1NkSWplQm9fVk9VX1RtcUx2M01XbVlvZkJYWFJqUi1kZlVfS0EtX1oxWkJjVWo0T3dJd3lLMnNCOUMwY0N4QUt6NVY2MEFsaXNWdWd6cmJCa21fcWVKb1JYSmE3SXYwOHUtT0NfYms0dUFjOS1nZVFmRUtWMXlTN1lEWHBQSV83S0xLUGFJd3VPM0xrc2M4NWlF?oc=5",
+      "published": "Wed, 16 Dec 2026 16:30:06 GMT",
+      "summary": "Humanoid Robots Could Go Mainstream in 2027: 2 Robotics ETFs to Watch as Factory Automation Takes Off &nbsp;&nbsp; Yahoo Finance",
+      "query": "global robotics automation humanoid industrial robots"
+    },
+    {
+      "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors - IEEE Spectrum",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aZk5BWGY4RlE3cEpLRU5sVEdQTlBaTDc2MUxWNDFneElIMm5zd0lBc0pOMDZSNFlPQkdFUDdXYmVPcVlhNzl4c3Y4UVExcElzSXlkc2xsZjJENHJ2dFFwRk5UdnpOQUNZcVhpaA?oc=5",
+      "published": "Tue, 15 Dec 2026 09:02:59 GMT",
+      "summary": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors &nbsp;&nbsp; IEEE Spectrum",
+      "query": "global robotics automation humanoid industrial robots"
+    },
+    {
+      "title": "Beyond the humanoid hype: Five ways physical AI will reshape the factory floor in 2027 - Robotics Tomorrow",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcGJwb2gteGJWdGJwYkxSeEdFUmYxVHFoRVl5ZTJxNl9pWC10VThIME1uRGo5YVlMT016cXdvRGxlUENZM0VHeDc1LTVkVFlPVzg4OWZ1cTBkSzJRYmdaRkVVMkp6ejlEei1KRkYydlZVaGZXdU9oWnozcHhSREM3WjVLTUR3VW9aQVFLb3NaY0xDSlZvbWlyc1laX3psVm9hdlhzeXVpZ1NlNENRVFR0SGFaZXpSS2xMbWZGU1JEd1dQRTRNLVh4RERna3JrUV9tOHo1dl90MA?oc=5",
+      "published": "Wed, 16 Dec 2026 13:53:52 GMT",
+      "summary": "Beyond the humanoid hype: Five ways physical AI will reshape the factory floor in 2027 &nbsp;&nbsp; Robotics Tomorrow",
+      "query": "global robotics automation humanoid industrial robots"
+    },
+    {
+      "title": "Beyond humanoid robots: How industrial robotics is transforming the global economy - Intelligent CIO",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOU0lOMlVacWQ1VERzREtLQTZBYy1LazlyRFl0dUVfMVF5R2N5b0lDNUl2SllvRTJVZUhCZG53V085aWJuRGprZGFQT0tNSFE1VElneE5lZ1BhMUFZU2xPLTBfWHNuTEpaWXFvWTNRMEdETDA2U0dmU01PVGswY3NKTURZejJzcDBYdDRRLUljNHhDc05YZ1dJYWVoa29IUERXcWJOdlU1R1NkUDVNWVNlUWFUZnd2eEZ1R1dRR2ZWZFUwemtaNU04OQ?oc=5",
+      "published": "Wed, 16 Dec 2026 16:55:19 GMT",
+      "summary": "Beyond humanoid robots: How industrial robotics is transforming the global economy &nbsp;&nbsp; Intelligent CIO",
+      "query": "global robotics automation humanoid industrial robots"
+    },
+    {
+      "title": "Inside Siemens’ humanoid robot tests with PIA Automation and AGIBOT - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ0dwRE9FUWp2cnNRQkliRnJ1WUdJMm9XQXZ6d2pDTE1mUm91bjFxU19YQTBjeWhZTnFGUl9XcHEyUFN5Ukh2UmhTVVIyYmpmOTgtZUxHMlJkclZONEdadmZUbTFYUmc3aU8tQkFfOS1OVUk5elhpcEZUOWhPdjlKYmpaYkVEQ1hTajAzeHpoVW1XdnlaRmFhWmZfbHV4RjQ?oc=5",
+      "published": "Wed, 16 Dec 2026 16:07:45 GMT",
+      "summary": "Inside Siemens’ humanoid robot tests with PIA Automation and AGIBOT &nbsp;&nbsp; The Robot Report",
+      "query": "global robotics automation humanoid industrial robots"
+    },
+    {
+      "title": "Industry Insights: Congressional Subcommittee Reviews U.S.-China Robotics and AI Rivalry - A3 Association for Advancing Automation",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOV25EbjJWTjlkb2xma1pyczY3cEhHOXVUWUNyWFVQY1VHYWJUckl3dmJmNGhFaWN6YWFkdDdGaE1zSEZlRXh1UXNPN1ktSlhlSjRoVWRCT1k2SjdsNzVYOVpKYmxLYlpiUmJGS2dCdURpSV92LTlTNGprT3ZhTlpUdWowbXloYnJGQW5lVE9KUWN3MHhxNUFzcDcyUHVBcWFKV050NkpiOXJ0b3lHUnZYOUgxSHRvWGhYbTRaaQ?oc=5",
+      "published": "Mon, 14 Dec 2026 15:05:34 GMT",
+      "summary": "Industry Insights: Congressional Subcommittee Reviews U.S.-China Robotics and AI Rivalry &nbsp;&nbsp; A3 Association for Advancing Automation",
+      "query": "global robotics automation humanoid industrial robots"
+    },
+    {
+      "title": "Humanoid Robots Could Go Mainstream in 2027: 2 Robotics ETFs to Watch as Factory Automation Takes Off - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRE1jQzN3NUh2b01ZMC1uUEhhMGRDc2V2QmZFU2VuZ3VVaW9QVWYxbTNDeVphcEJLVEd0Tjd2c0dyeWllZXFGM2ZMQndONWRCQUJINkVnaDFvejR2ZGVFQzVkbUptU0lLX3ZLUW4wUjBDRGx1S2dfMkRQdlRINmEtdXA0N0lxUXpkbEZOSDh1eW9pRWJoVUxiaU81azBYZmJjWF9WVjZOTHRXb2xfZWU5ZjRUSjAyN1dvTzJXQlo3TFhxMml1bUNmVUtQRWhKRHl6YUFPVS02aURVR0pkVGxFZEhFOEtydzlaUVIzMWpR?oc=5",
+      "published": "Mon, 14 Dec 2026 17:46:24 GMT",
+      "summary": "Humanoid Robots Could Go Mainstream in 2027: 2 Robotics ETFs to Watch as Factory Automation Takes Off &nbsp;&nbsp; Benzinga",
+      "query": "global robotics automation humanoid industrial robots"
+    },
+    {
+      "title": "From ‘bodies’ to ‘brains’: How Asia’s dense supply chains could capture the spoils of physical AI - Fortune",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2U1dOY25nUVotcmcxR09nV2t6T0tIeDZZWG1VcklpbWdkX3BiRW9pYmpzMzd1NWwzRVZWWFYtVmh5d3NVN2dRSm53RUZ2QkxkOHkyeWk3OS16TE1mTzBTUUFaUTJpYVllN0U5U2YtVQ?oc=5",
+      "published": "Tue, 15 Dec 2026 05:30:00 GMT",
+      "summary": "From ‘bodies’ to ‘brains’: How Asia’s dense supply chains could capture the spoils of physical AI &nbsp;&nbsp; Fortune",
+      "query": "global robotics automation humanoid industrial robots"
+    },
+    {
+      "title": "China is having so much trouble keeping track of its robots that it wants them all to get an ID - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSmExQzlsNnlzd1NrODktdE5yNWJoNjlWc1JEU3dkaWtTYjRkLWEzaHdJU1Z1NG11ZnZQWXdVNDFXOUhNampBSkxuUEpZcGNLU3BEOC1jcEpEMy10bzdpb0hfV3Q4dU04N3prX0xGb0I5VHRIaVYwalZBR0J0ZFlHOXlSNjhvbFdKS0Q0ejNNeFFkNWE2WEE?oc=5",
+      "published": "Fri, 18 Dec 2026 06:28:00 GMT",
+      "summary": "China is having so much trouble keeping track of its robots that it wants them all to get an ID &nbsp;&nbsp; Business Insider",
+      "query": "global robotics automation humanoid industrial robots"
+    },
+    {
+      "title": "China Dominates Global Humanoid Robot Production - Engineering.com",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbi01MC1nVkhHTzFmMmJubVRldWYxcko2YkFxVUktVHdMaHZOaHdFVEdyVzdQX1VqUDgzMVVWTXc4cVpTVWhsa0plb1Byb2l5Q2pnWENuY2JueUFKd3VhMlRlNEVWMlJzMGg5Y2dfNmpzZDZrekp1ZTRVM0tubDRfTkdLdw?oc=5",
+      "published": "Wed, 16 Dec 2026 14:54:52 GMT",
+      "summary": "China Dominates Global Humanoid Robot Production &nbsp;&nbsp; Engineering.com",
+      "query": "global robotics automation humanoid industrial robots"
+    },
+    {
+      "title": "China dominates global humanoid robot production - Design World",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX1N6b1lwWHZXV2RnREFTSF82YjNHZDRzTlNYS21sX2NIYW9zbDJEREN2eTNidlQxTkRKSzVmMHZpNjZjNk9hTDlnUnZ1c2Y1ZlJ5RWdVMllvdnZOUWhYQ1R4RlZjRklucmhXZ25LYVZJdFFWMkw2N1NmNjZlSnRFaW1rNEtHU2tBbWlN?oc=5",
+      "published": "Wed, 16 Dec 2026 04:48:06 GMT",
+      "summary": "China dominates global humanoid robot production &nbsp;&nbsp; Design World",
+      "query": "global robotics automation humanoid industrial robots"
+    },
+    {
+      "title": "PIA Automation Demonstrates Industrial Applications of Humanoid Robots at German Industry Event - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSWhaT09TbFRweUVnNms0dEtPLUJfZzBLVEI0RktuTWxEOG1GRGFaMjZfNXo3TnZBWVNIcDgyUzdvT1V4VjFZQlE5V3lpQXNxSVpQMmxjZnZNU3hkUUNXQmV4U1ZrVFU5UXVBdXU4VGRHbENwbU5PT21INGpyZThORlRCaWFFcEZoVmNJYmhPOTBsLVVXLVlhaXp4Q1RPbWRXXzByOGZJYUpvUVU5Vjh1TGZaVVIzQQ?oc=5",
+      "published": "Tue, 15 Dec 2026 13:02:00 GMT",
+      "summary": "PIA Automation Demonstrates Industrial Applications of Humanoid Robots at German Industry Event &nbsp;&nbsp; Yahoo Finance",
+      "query": "global robotics automation humanoid industrial robots"
+    },
+    {
+      "title": "Doozy Robotics to scale physical AI workforce worldwide - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa3pfQk5sdVBONVZaSFhJbTNXbWVUaG1aMzhMZTVwM1g4eVR6Zy1pSDJoZ0lISnZhd2xiQlVIR0t2cXk4U2RabXBSYXE2bC0weEJkZllWbks4bFVTTVVYUkN6ZTlBX2FBNHR0YjZQc1pqTkdvQU93Zi1haXFtM05YRm9YRzVVLUEyZDB6ME1B?oc=5",
+      "published": "Sat, 19 Dec 2026 04:14:12 GMT",
+      "summary": "Doozy Robotics to scale physical AI workforce worldwide &nbsp;&nbsp; The Robot Report",
+      "query": "global robotics automation humanoid industrial robots"
+    },
+    {
+      "title": "Embodied AI as the Next Major Evolution of Artificial Intelligence - Robotics Tomorrow",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpWcW9DM2tMbDRyRXhibWhR?oc=5",
+      "published": "Fri, 18 Dec 2026 18:15:16 GMT",
+      "summary": "Embodied AI as the Next Major Evolution of Artificial Intelligence &nbsp;&nbsp; Robotics Tomorrow",
+      "query": "global robotics automation humanoid industrial robots"
+    },
+    {
+      "title": "Why North American robotics deployments stall between pilot and scale - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM0lZeF9NQmY4T3g0Um04LXFwWl9BSWNxazB1NGZ4ZDlMeHFjcGpFamlKc2hSTG56cndWOThFeFhDVjR3Y3ZVdmprVEdTTm9NZ0pvQklmcnBoM1hnUWs5QmxHNE1OZ1pXZDJyakZUY2RJcDhvaE1leVlCd3VTS2ljRDJ4ckxfdjFBX2Z2Z3h3cDdqaEt2OGtqazc4NEdNZw?oc=5",
+      "published": "Sat, 19 Dec 2026 11:53:41 GMT",
+      "summary": "Why North American robotics deployments stall between pilot and scale &nbsp;&nbsp; The Robot Report",
+      "query": "global robotics automation humanoid industrial robots"
+    },
+    {
+      "title": "InOrbit.AI demonstrates multi-vendor robot orchestration at Automate 2026 - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbUU0QXlBWnF0d0dmcUUza0gzR3VzbHFPMVF4YUpEblJIa3dFZGNQb2RQTjNPeTlhX3dld1A3MGtlTThHb2pVY2pwQmxjN2VBTkR2c0htTnQydzRURzM3TUtOUnhodFJKRUtQQ1FIZUVGenhBaEFXRnVFTGlrU29jQlMwU2dEcmQ1SHBfMWEydVVPSWR6QlkyelZrakRMdF9M?oc=5",
+      "published": "Fri, 18 Dec 2026 11:24:13 GMT",
+      "summary": "InOrbit.AI demonstrates multi-vendor robot orchestration at Automate 2026 &nbsp;&nbsp; The Robot Report",
+      "query": "global robotics automation humanoid industrial robots"
+    },
+    {
+      "title": "OTTO Motors is going global with $29M series C investment - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQanNuUWxfX0xPRUNXdHlFbFZfci1BVHRBY2R0bGdvZ2lFVElHX0lXV1RwWWc1NXhUWWlXdnZZOGVSZzNteGx3WDZkWmliVnV1X01hSHE5dkNXYmVKTEdJbV9hWlJTdU5jRDVjbm52akppNGVKQWdCdF94blI1V1JhT0lCektkeU9UMUxPd2UtSXdrQQ?oc=5",
+      "published": "Thu, 17 Dec 2026 09:12:17 GMT",
+      "summary": "OTTO Motors is going global with $29M series C investment &nbsp;&nbsp; The Robot Report",
+      "query": "global robotics automation humanoid industrial robots"
+    },
+    {
+      "title": "How AMR interoperability went from a MassRobotics working group to a global standard - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbnJodDZ1c21QaXBwUnM0NWZEbDBqeFdDeXhnR3JsOWdscVA0UDlrVmtrLU9leUVRbTdiWlBZV2xZU0xmTlNqRFhkM3ZtR3lOSndRMGxuYTJoa0ZSQlJhU2FRWGEyTUNzTmJYVjdTTFJrRk10NnVQSGlEVXNmbUhXajlJWHlmMV9tanhXMjdGQjJaY1hZaVBZRDVnVXNPek9HZkpneXNxbmNNR2hhOWc?oc=5",
+      "published": "Sat, 19 Dec 2026 01:46:00 GMT",
+      "summary": "How AMR interoperability went from a MassRobotics working group to a global standard &nbsp;&nbsp; The Robot Report",
+      "query": "global robotics automation humanoid industrial robots"
+    },
+    {
+      "title": "Design storage around real-world constraints, not ideal conditions - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxON3l0djlIcFp0LUxPWWdldlo4UGUyUDQ2ZkpIV2VwTTZRVmdGUVBrMlZHNjRzc2o5am51RzNmOVRrc1l5M3R6cXQxaU1xQzhQenJJMFhNU3FDSzQ0UXJwVHdnZ1hFT2xSSHh4aHFiU1ZzOG9aMXlRZE95bndrVjBhanV2TG9QMUtUTi1UUmZleXNxaFB2b2FodmRLUW44Zw?oc=5",
+      "published": "Sat, 19 Dec 2026 00:30:34 GMT",
+      "summary": "Design storage around real-world constraints, not ideal conditions &nbsp;&nbsp; The Robot Report",
+      "query": "global robotics automation humanoid industrial robots"
+    },
+    {
+      "title": "Learn how to scale warehouse robot fleets with safety in webinar - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON2UzbWkzdjhjaHVlZ0pjMnpWR1hEbTRaMnVPdHY4X3lSV2FJd1AyT3pkeDBzVW1LdFJEbUxmWnZtbHByLXk3VU1fbGFsWFVMVGdmalMyaU03bzBoN1RJdEhqaGMxbXhKRUZORTNiUl9xLWdoQXJCSWRCSTUtdV9jQXZac3dqWWFLRktSVVFqNGJEQm1EcGM2OUpYS1I?oc=5",
+      "published": "Sat, 19 Dec 2026 06:10:42 GMT",
+      "summary": "Learn how to scale warehouse robot fleets with safety in webinar &nbsp;&nbsp; The Robot Report",
+      "query": "global robotics automation humanoid industrial robots"
+    },
+    {
+      "title": "Italy’s $48B Military Procurement Push Sparks Backlash Over Welfare Spending - The Defense Post",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TSDUxeGFIdmtZNE9GdFUxMXJrblNjX1NRREZlaVBSUEpwUzNWdlM2OEtMeHVFUEptNzBVMTdLYm95Vk5RcTg4VS1HTmMxSHJHMG9XXzZrWXdWWnh3OUlab19sTUZzN1pySzc0T2ZodDFLbkVTQ2p1ZXVCNU9Rb3c?oc=5",
+      "published": "Wed, 16 Dec 2026 11:47:34 GMT",
+      "summary": "Italy’s $48B Military Procurement Push Sparks Backlash Over Welfare Spending &nbsp;&nbsp; The Defense Post",
+      "query": "global defense aerospace military procurement"
+    },
+    {
+      "title": "Military procurement requests rise in Italy under Meloni, watchdog says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMW10M3R2RGZ1dFYxNU1YWEFMbHdNZnVOY3VkMlc3b1RLcXZHNEZqUGdHVE5CRnRqRXB6SXg4MEZHeTZrZWROZWpFSzE2MDFvbnZ4Y2tqbG5kbTZWdnFQRWozNW01R0xZbzlTTGw5RUdSMnhDYXg5VjNSbTFIa25rNFNxcFFnZHBoRWhOaVg5Nk1zY1ItN3dTM3ZRMUt1MlZKR0xrYVZjMEJaM19Td3JZQUhEeWt5SWpNUHNEV0pVTmF6RjI4eV9KOXRn?oc=5",
+      "published": "Tue, 15 Dec 2026 12:46:53 GMT",
+      "summary": "Military procurement requests rise in Italy under Meloni, watchdog says &nbsp;&nbsp; Reuters",
+      "query": "global defense aerospace military procurement"
+    },
+    {
+      "title": "Ranked: The World’s 20 Largest Defense Companies - Visual Capitalist",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTTZKWUN2aGhZVmpULVZDRXNXWXotRG5UR215RXZQWl95bTRyMy1wWVJqRzhfM25BRXRkaGVNVVR2cUdDdzQyMjFjNnhsQ3FLVkJCbFd5REtaMTcxMy1sS0J4MzhxMVRYQnhqSVE4SURBRmltWm40M2ZOd0E0NElkLWJZa3ZOb1hmc3Jv?oc=5",
+      "published": "Fri, 18 Dec 2026 16:51:40 GMT",
+      "summary": "Ranked: The World’s 20 Largest Defense Companies &nbsp;&nbsp; Visual Capitalist",
+      "query": "global defense aerospace military procurement"
+    },
+    {
+      "title": "Global Ordnance Holdings acquires AG3 Labs - Aerospace Manufacturing and Design",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWWdFMVE0MkE5RjNReUxmOGhSWGFEakxZWV9zWkJzYWtkVUVNcVJJdUt4eVpTUzRqQjBGcHNLbjZ1eTVTbEhSTE0wc0l6RDBVV0ZDSUtGNHRRWG5rMnJERzExVUk2SU02eXNWZzBUSjNHbm5XNW8tcFFTWDZoNnpBVDUwcXd0TzRaZGZLU2FYN0RReENDQ0RQZFJLeWE?oc=5",
+      "published": "Wed, 16 Dec 2026 07:00:00 GMT",
+      "summary": "Global Ordnance Holdings acquires AG3 Labs &nbsp;&nbsp; Aerospace Manufacturing and Design",
+      "query": "global defense aerospace military procurement"
+    },
+    {
+      "title": "Heico's $1.2 billion acquisition spree adds to aerospace, defense portfolio - The Business Journals",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLUoxWTFOa3V6M2ZSNTcyUUk4U3duNHp4eW5RQ1hrNWt5R2FKazNjc3ZkRXJrTUI3aWl6RkJ0NlMwX3RjMkVPVW50Z0xUN2pUZlF3c1hqYk0wTkZCelFsaURabXcxdHA0VVBBVWtNSEFQYmpfbU5Ob09DbnVJRzRMYU9LVXFhcXhaclFOTEpFN1JGazVRSzVULQ?oc=5",
+      "published": "Fri, 18 Dec 2026 18:45:00 GMT",
+      "summary": "Heico's $1.2 billion acquisition spree adds to aerospace, defense portfolio &nbsp;&nbsp; The Business Journals",
+      "query": "global defense aerospace military procurement"
+    },
+    {
+      "title": "US breaks cover with Elite 8 defence revolution - Airforce Technology",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLUxGYVJxUktIRFNsVkM2NEtKVkU4TWsyTTZDVTltaTFyVGR3WTlkMHZIVEsxLUdSZ1JfWjNIeUZyR0dETWc0RWhxVHFqNDZCRktkeFB5dXRCa0NHdm00SGszemdiU1BidHBJTVdtUmpLZ09JMk9tMldpYXNpM3VoQVpCNUNjYXE3Ml9lM0dvZ2pPVVRMTzVZVg?oc=5",
+      "published": "Wed, 16 Dec 2026 16:07:38 GMT",
+      "summary": "US breaks cover with Elite 8 defence revolution &nbsp;&nbsp; Airforce Technology",
+      "query": "global defense aerospace military procurement"
+    },
+    {
+      "title": "How did the end of the Cold War affect aerospace manufacturers? - Britannica",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaU14MUNod1l2TjZHd2hxUjFpbGg1WW9YUkJjVy11a1ZJWGFGby1BWUk5ZGNJajl2dXQ5SHBtcWtuUWRTUTUtMDlXNG5iWGtBZjgzbXVjZThVSHV2OWtCendOWTdyOFdpNG9KT2lvdHF5YlQzc3ZiV244UlpwNEtnTldVVlNfRU5RVzE1TDA4TURJMkNnWjlJTHB3RUJ2cjlIWlE?oc=5",
+      "published": "Fri, 18 Dec 2026 09:12:03 GMT",
+      "summary": "How did the end of the Cold War affect aerospace manufacturers? &nbsp;&nbsp; Britannica",
+      "query": "global defense aerospace military procurement"
+    },
+    {
+      "title": "Global Defence MRO Market: Where Does KAI Stand and What Opportunities Lie Ahead? - Envanter Medya",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaUJCSnM1ektzeDVRWlduclRva2dNM1lSX3pzbF9VbTI5Vmh6aWJfWU12ZmFyb2YzT0pTNE5GdVBsQXZPUHNYRmR3SFpkV0ZlLWpzdjlfR0czRjVIU19vcVlLSURta3FGWjZRU0dNZVFyZmVXTUdVVlg5MGFPcC1LTUd4R05jeVcwamc?oc=5",
+      "published": "Fri, 18 Dec 2026 15:52:00 GMT",
+      "summary": "Global Defence MRO Market: Where Does KAI Stand and What Opportunities Lie Ahead? &nbsp;&nbsp; Envanter Medya",
+      "query": "global defense aerospace military procurement"
+    },
+    {
+      "title": "Airshow China 2026 closes with record exhibits and impressive displays - Global Times",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGMmVsQ3BXSU9VaWV6dUpZTlBpUkZuYnlJSVJLTU1OUDE0eFo2T1VrWHVTekVsSm96RHU1Zmk4Q3hvYUhpcnB2cWN4Z2tCMEhhZE14eGxQWXZiMXJzVnpoZXhn?oc=5",
+      "published": "Sun, 13 Dec 2026 13:06:00 GMT",
+      "summary": "Airshow China 2026 closes with record exhibits and impressive displays &nbsp;&nbsp; Global Times",
+      "query": "global defense aerospace military procurement"
+    },
+    {
+      "title": "Korean defense firms develop weapons first to compete for global orders - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZUhPNkxtb21DZ1hZRDhEU1VNNE9CUnN2QXVYVFV0QTB0bDhzaHllZ1hhS0pyZFlfakhSaEVWbTZwOWlvQTZEcTlBRmd4LWxxZks3RkM2Sm5TaHBlWHM2QjYxbFpvZ21FeHlTLXhabmZPRGNlWkhtV05kNU1IVVIxcVJn0gGWAUFVX3lxTE5hVm5JOVE5YmZXRHR1Z3JyRFZHTmpjZzNHWjhJSjVUYzVjRF9Pc0VQcy1IZDljTkd3YW5SMTFUNnZ1ZkRudTkyTUpnX3JaLUtZLUZXQmN2TmdUTGdiVkEyYnIwaU5CSVlrZGt0Wnl6SVlMNnp4cGNnWnkwQ2dqRzN3SWV6X0FsM013RW9ZV3NLTUNQUXJSUQ?oc=5",
+      "published": "Sat, 12 Dec 2026 21:00:00 GMT",
+      "summary": "Korean defense firms develop weapons first to compete for global orders &nbsp;&nbsp; Chosunbiz",
+      "query": "global defense aerospace military procurement"
+    },
+    {
+      "title": "South Korea takes first Embraer C-390 millennium as Embraer’s global footprint grows - Aerospace Global News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORFc0YzBSWGV3UklVZVJENTU1Z3BrbkV3YzlINFJwbDdoc1BWX2lSUlNWQ05wR1lDb0VkclNTSWZOOTZaSC1hd1JCM0NUcEdyOFY4UFcteUNDbnkzYXFNYS1ZNDJyVXVuSmduQVNGN0pjTk4wZWViSHRmdnZORmFkU2lRb0ZMRzhiYWZZME1YeEZlNE0?oc=5",
+      "published": "Tue, 15 Dec 2026 16:59:00 GMT",
+      "summary": "South Korea takes first Embraer C-390 millennium as Embraer’s global footprint grows &nbsp;&nbsp; Aerospace Global News",
+      "query": "global defense aerospace military procurement"
+    },
+    {
+      "title": "Global Ordnance Holdings Acquires AG3 Labs, Bringing Attritable American Drone Manufacturing In-House - Webull",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zUFVLNjRXRVNLN2NsSkFsczJmVmtqN0JuUXBRNU9wdG93NzAxcC1SQUJnRExRb1NqcVVmZFdLUm5aMmNpb0hMYlJybWlpajk4aGllZUwxQkM?oc=5",
+      "published": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "summary": "Global Ordnance Holdings Acquires AG3 Labs, Bringing Attritable American Drone Manufacturing In-House &nbsp;&nbsp; Webull",
+      "query": "global defense aerospace military procurement"
+    },
+    {
+      "title": "Twenty-Six Defense Appoints Doug Bush to Board of Directors - Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZm1nV1NfVkE2U3FISjU2S05wb1VQY0hqUnpMNzVuVkpiYkhKVl9NNkhaWGpvT2xOYW1fel9XWXp6TjFxRk9FZ04xbFF3YnIyQXdsckg4UDU4aDZCQVlWWUV6ZFppLUlnaktwWVJ6R3BsX3VJTy1VRTFNTFFzXzd0S2tiaERxZnEz?oc=5",
+      "published": "Thu, 17 Dec 2026 19:26:00 GMT",
+      "summary": "Twenty-Six Defense Appoints Doug Bush to Board of Directors &nbsp;&nbsp; Yahoo Finance Singapore",
+      "query": "global defense aerospace military procurement"
+    },
+    {
+      "title": "Bombardier Defense receives order of six Global 8000 aircraft from Lufthansa Technik for the German Air Force - Canadian Manufacturing",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNWGJaOF9STkJYaUM0Vl9CZGRRa3NFQkcxc3RCRTQyYVh1S3JkSnc1YjJwa0VyN3YzQy1Wb0pWX290TEtOMmh3c0V2RTNHZ1pFUEhheEIzRDRaV19MTXdfZDhrSUtZaEZod1B6TllYNEFOQXNfaW1aelc5SGxCQWhtZ3pRTFkwQWZZbGNDZE5wNHpjZENDYkNYbThzTUxnd2t0aFM0eTNhbUpQWTcydUs3MC1LdnpKZ3FScEVnZHdBNDFKV1Z6a1dDVk1uMk45Um5EV0x1UkVZS1h3VUx3WFV0OVJOU1ZnMGhpRXFyUVhKNHhGNVVpMDJfeFBWQUlMa2tIOEtNWXFQOHA?oc=5",
+      "published": "Thu, 17 Dec 2026 16:23:38 GMT",
+      "summary": "Bombardier Defense receives order of six Global 8000 aircraft from Lufthansa Technik for the German Air Force &nbsp;&nbsp; Canadian Manufacturing",
+      "query": "global defense aerospace military procurement"
+    },
+    {
+      "title": "Germany renews VIP transport fleet with Global 8000 buy - FlightGlobal",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZWdTR29ETnVkRWZGTm5qZmlHZGtMZXAzWnB6OVlMZ04zdFBhZlpwMGY5OWllQ25Nb0RvSWhRVTZFdUw4bVNzbWt3TlktdkM5N1p2UklWTURuNlJIN1JyeXBoSWx5RVN2c083SlpWcGQ5YUY0TFdYNWpNQmNaelBUTXh6RG53UGsyWUxCS0U1MnNvZE0xS2NEamdJOEtlMUttREVv?oc=5",
+      "published": "Fri, 18 Dec 2026 10:22:28 GMT",
+      "summary": "Germany renews VIP transport fleet with Global 8000 buy &nbsp;&nbsp; FlightGlobal",
+      "query": "global defense aerospace military procurement"
+    },
+    {
+      "title": "International Armoured Vehicles 2027 Brings Global Defence Experts Together to Define the Future of Land Warfare - StreetInsider",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQTmtESGw4bHJKeG5naVY0Tkphd2ZXRWJHX0l1ZzZtMGFoYmlNaEwwX0dkRkdidWlEcE1Jcjh1eUFkOGVtcWpzclZyNVo3WS0wVzBfd0w0Xzg5ZW9QQkFvV2hkc0lVdTFnMm9mVHlnNFBBZFhObmcyTE8xbXZ3cDktVll2ODA0LVRMbUh3SmppX3ZNMlZuNDJDdkNNVzZsNkk5OGw0QktRS2k4T3RZb2lsdVQzQ3NVWVRtT1lHeDFlZ3VOUzM1Q044bVBMa1VxNW1nZnVZb1dHczhOVWEtc2E4bnJaclF6elYtcXBUU0E2NGxBbVc4TEl5VG9neU9xTHhv?oc=5",
+      "published": "Tue, 15 Dec 2026 11:01:38 GMT",
+      "summary": "International Armoured Vehicles 2027 Brings Global Defence Experts Together to Define the Future of Land Warfare &nbsp;&nbsp; StreetInsider",
+      "query": "global defense aerospace military procurement"
+    },
+    {
+      "title": "General Dynamics and the Ministry of Defence: £1.8bn in Contracts General Dynamics Corporation - Action on Armed Violence - AOAV",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wRjJ5NC1Id1hsSnRCeGEyX2hSNk5meTFON2Jvb0pVNTA5Z1h3eFVXRXlyd1NwRktVd0JBRlNET0dMcTAwQU5xVUlsRkFpRGR1U2dSS1BxMjhESlhqcWJZcC1ybGlIZnQwR0ZGSjdOTzU4ajBpY1JuclU3MDM?oc=5",
+      "published": "Thu, 17 Dec 2026 12:50:16 GMT",
+      "summary": "General Dynamics and the Ministry of Defence: £1.8bn in Contracts General Dynamics Corporation &nbsp;&nbsp; Action on Armed Violence - AOAV",
+      "query": "global defense aerospace military procurement"
+    },
+    {
+      "title": "Brazil Orders 16 More Saab Gripen E Fighters in $2.15 Billion Deal, Expanding Fleet to 52 Aircraft - FL360aero",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ1dBRDUybEN5eXdzdUJJY05mTHlEcDY3M2hJS0VtamNvcnd6SE1qblFnUlF6X2tkNGw1ckJHaTRpZFphMnA0LS1jUlY4T2JON3g1dE5RRUZReGpWWkdtSmxJcFpHMXQ5ZzgzQkJRNEwzWW1lQWNvTzd0ZHl5YzF4djdwTnAtRExSY2N5SVNHZDVHeFprakE0TjQ1M2trT2FEdHZ3ZXUxYmVuSjZTcFllOFVDRzRaS3BscG9mbGQ5OXpIR3RDR1JFbzJB?oc=5",
+      "published": "Fri, 18 Dec 2026 17:04:17 GMT",
+      "summary": "Brazil Orders 16 More Saab Gripen E Fighters in $2.15 Billion Deal, Expanding Fleet to 52 Aircraft &nbsp;&nbsp; FL360aero",
+      "query": "global defense aerospace military procurement"
+    },
+    {
+      "title": "Global Ordnance Holdings Acquires Michigan-Based Drone Manufacturer AG3 Labs - citybiz",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbmlGX0I0RXlENUJYaWd0M3kyZEtwVnQtelc3Um1KcDd2LXhSNEZhWFN1al8yQ1pLcXZ2Ti1oand3VTRUWDhHaThuRHVMUVZ6OVI2ZERRUmJqallhN0NiYmdFazVPQ05iV0ZoR0F1X2FSMXFDb0VvaEU4RmM3elZXLVhMNVlpYW51aEZNei02NWpJS0Zfb3l0M3puUk02T1ByMDNDdHd6LW9LMU96LTdSdEVIdkR4Zw?oc=5",
+      "published": "Tue, 15 Dec 2026 22:17:32 GMT",
+      "summary": "Global Ordnance Holdings Acquires Michigan-Based Drone Manufacturer AG3 Labs &nbsp;&nbsp; citybiz",
+      "query": "global defense aerospace military procurement"
+    },
+    {
+      "title": "South Korea Completes Fielding of Stand-Off Chemical Reconnaissance Vehicle - The Defense Post",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUkFUbndPR1k0TkJWVlJvVHhsU0Q0RW56QWdZU3Fyb19HRDdYdXBrbjF4VXlGa0V1cjg2SVZGenRhdTh5bm5pc0lKRlZUTk9ZV0E4YzdPSHdGbVM0SndmUTlyeGtOeWNZR01mQVhkaFh5a29SUERCTHk3Ty04ZEwzUDcyY2k4T0U1Znc?oc=5",
+      "published": "Fri, 18 Dec 2026 09:34:16 GMT",
+      "summary": "South Korea Completes Fielding of Stand-Off Chemical Reconnaissance Vehicle &nbsp;&nbsp; The Defense Post",
+      "query": "global defense aerospace military procurement"
+    },
+    {
+      "title": "Weekly market commentary - BlackRock",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLWJDTjBBalYwVHVpc0VxV1BwRE1xeUt1RWlLQ1VJdnJQRXNnb3p6MnFNbjRBV0s0TnlldW4wSVIycFRQeVNISWJ3VV9wMWdjX1ZndE1Tc24tNzc0anNYWjl0SVBsRDhSa0dVTWlyVVYxX0w5b2JhTFB0Tm9Vb2FwYVZubTU1SVJlcy0zMEpXOEM4ZlhiSU1QazdVQVlldw?oc=5",
+      "published": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "summary": "Weekly market commentary &nbsp;&nbsp; BlackRock",
+      "query": "global financial markets central banks interest rates capital flows"
+    },
+    {
+      "title": "ECB Raises Key Interest Rate - InsuranceNewsNet",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1qZm9QanNBY0RWVDBRaGRfeG9WMTUyR2ozbmVLck5lcmtqOGM2TWhmMmotZ0hHODU0Z0NoNzdKTm92dkEycjhfekFtVHZHeEZ0R0JsMFdiT1pUQl9xY2wwenZVU1ZobGREei12cE5EQldXTTJu?oc=5",
+      "published": "Fri, 18 Dec 2026 13:43:12 GMT",
+      "summary": "ECB Raises Key Interest Rate &nbsp;&nbsp; InsuranceNewsNet",
+      "query": "global financial markets central banks interest rates capital flows"
+    },
+    {
+      "title": "LatAm bond market set for busy New Year - LatinFinance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbGoyX0tzNDVlQTloQkJzNTFVVlJ0Nkd5aG1WZGRRRE1fRzNrWFFHR2JxSmplOG9oQl9yVk5wYTRhdHNBSUdseWJjSFlaZWdJNEw0eWRXVW5qZmJLdkRVSDU3dzF4dTFoWVpJcERkNWYzTlhhLW40UlEwZGZJVFcybkJZYTFvNmxRX1BWeUJRTWRzdw?oc=5",
+      "published": "Sat, 12 Dec 2026 20:16:42 GMT",
+      "summary": "LatAm bond market set for busy New Year &nbsp;&nbsp; LatinFinance",
+      "query": "global financial markets central banks interest rates capital flows"
+    },
+    {
+      "title": "Why the World Is Raising Interest Rates While China Prepares to Ease - Vocal",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTUVmUlpsb1RlS1VMclNQYTFqc3JPcFBrOGdzYjNhVlhlRm1fcnB0MlBRZkJKOWI0RVZfUE9hWWVrWGJjMlJGc3Q1SjRZZVJlQjNKQWt4YnNuZVRiR09IaWx6R1NlUFY2R3NGTFFEUFFzSnhBeGFJZ2c4WnJSb21GZVg0TzVSblRYbDl0VzVmSXgteWVibGc3RHMzOA?oc=5",
+      "published": "Wed, 16 Dec 2026 11:30:15 GMT",
+      "summary": "Why the World Is Raising Interest Rates While China Prepares to Ease &nbsp;&nbsp; Vocal",
+      "query": "global financial markets central banks interest rates capital flows"
+    },
+    {
+      "title": "Arab Republic of Egypt - CaixaBank Research",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSlFGb3NhN3oya25hTWpjWmQySHh6UFFuQmFXcnlWVjh1cFN6VzhmcGRUTmkxNl9sbk9HOExsRU1TejF0bVZmR1hrNTIzb0hMUGNwUkZpWmh6NUNiQld0NHhGa2FQa3VpZl94azNVMFd1MEVOYTIwck12ejRFUnZSUndTLWI2bm13Q1hUT1ZoSQ?oc=5",
+      "published": "Tue, 15 Dec 2026 13:35:33 GMT",
+      "summary": "Arab Republic of Egypt &nbsp;&nbsp; CaixaBank Research",
+      "query": "global financial markets central banks interest rates capital flows"
+    },
+    {
+      "title": "Why higher rates are not luring Japanese money home - Nikkei Asia",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQzJfa3FnT2N1WkNrNVZrSGxiejFGb2p5bVdtM2FIbFZaYzhFdEtOb0FUbUM3OTZtUVVfdUc5dFlHX2JCQXJ2bDVFNnFtNzNjTGs1UXJyV0FKTVhHOGVGck9Cc2tMd2x2cUJNSWtZUFV3a1VYRE9nTTBONkRnajBpcUk0dkxyUkpaTmcw?oc=5",
+      "published": "Tue, 15 Dec 2026 08:05:00 GMT",
+      "summary": "Why higher rates are not luring Japanese money home &nbsp;&nbsp; Nikkei Asia",
+      "query": "global financial markets central banks interest rates capital flows"
+    },
+    {
+      "title": "BofA’s Michael Hartnett: Off Cloud 9 — When Wall Street’s Last Safe Haven Becomes Its Next Big Short - The Dark Side Of The Boom",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUDVLaE5rU2ZSTE05NmZNbHFibjQ1Tks3SzUzMlF5Znp1MGZWLXRJTFRIZFJ4TzFVMlJaZlE5VVJEZkxPc2R6YU1CU0tRTFdPekVLMEFxUE1xX29CdGxyS0dtdUZlWkdSVjFVOVpUeTFTQkUwT1B6bzR6anoxWGlUcmxn?oc=5",
+      "published": "Sat, 12 Dec 2026 23:00:35 GMT",
+      "summary": "BofA’s Michael Hartnett: Off Cloud 9 — When Wall Street’s Last Safe Haven Becomes Its Next Big Short &nbsp;&nbsp; The Dark Side Of The Boom",
+      "query": "global financial markets central banks interest rates capital flows"
+    },
+    {
+      "title": "Will global interest rates make a major pivot next year? Markets remain in a \"rate-hike month\" while focusing on a \"rate-cut year\"! - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVzgyV2pnQ3g1eXpXbDZkNFBvQ19UZks1ZTd4UEVlcS1VZEhCSGNtbndRTkh5Z0FDRks1azdzaFhXazZzalQ4V2J3bWkwWDFlazdRZUs0d01qeElVeXNvUm5DOHM3UXlMVG0wdGF4VVF6UkxpMmRCOWpWVXV6cklhR3lwN01iQ2tWTDVPZGJ4WXNwaDc5NlY1Nm9JSXJxWHc?oc=5",
+      "published": "Wed, 16 Dec 2026 07:21:51 GMT",
+      "summary": "Will global interest rates make a major pivot next year? Markets remain in a \"rate-hike month\" while focusing on a \"rate-cut year\"! &nbsp;&nbsp; 富途牛牛",
+      "query": "global financial markets central banks interest rates capital flows"
+    },
+    {
+      "title": "BoE rate pause, ECB's cautious outlook signal global central bank policy divergence in 2027 - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOSnFOeDhTRklJc0JuTTEzUjIwYzFCVFh4cnF0TnBBU2R3eUpGTDBBNURralQzMzlMMXZmN1pqVTZiV2Vla1htczV6Q2ZHdWFYMkNMbDdmM1RROVZtY19zRjA2Yms5MkljdmE5czhSXzMwZE1TYWNXWUY0NFFPa1pXT0lfR0JPcEVCNlRNVkxpR0d3QUZPRnNyd3YzWjc4Xzh3UExFeDVEeFJKZksxcWloWWI0bEpxZFBaY3hvbHFWcWNGWnB2eE1ZWEdScVp3c2NvNnVFY0FfdURkNGFuY0I2MW1MU1JuS0s3NWY5SjU4Rl9EWFdfTHAzUzJEb3NRQzRROGpLbnVMRG9IMGvSAZACQVVfeXFMTi10TEprejVCa1JBRF9zdWxueUVrNHNtMEpTcnJIa3YxTFJVRTFPMVpmaldWUXBaaW1qLXcyMHZpZEdmeThySFRleHYyYm9vLVZCSkNyRHlsTTNqdXJNdmF6N1dSTlg3WmdoTWxFY0VyN0dBa1hSd0JTSmIxRnFSSGlRa0RjVzdPbzNzN2FCcWhMMU1FOFQwRmotU1otYmhIWFZfdDhJbjlXb08xc2FGcmNGQXhRYU1Dc3JNVlB5WXlhdDZ3enZJd283aFoyTW9FbUpJQ3ExZkJjQUg2aF9FZlNiRUloQzhLVzJISXV3bUpaT3JKMU1STGpTbmdOTFEyaHVLWXZTN21rNVNRVnU0VXc?oc=5",
+      "published": "Fri, 18 Dec 2026 06:52:09 GMT",
+      "summary": "BoE rate pause, ECB's cautious outlook signal global central bank policy divergence in 2027 &nbsp;&nbsp; The Economic Times",
+      "query": "global financial markets central banks interest rates capital flows"
+    },
+    {
+      "title": "Why has Japan raised interest rates to a 31-year high, and what does it mean for the global economy? - Firstpost",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZlBhdmNlSUxmc2s4UFRRWGJvTk9SSGRtVEktN3FNc3dyVmtDNkMxSEVMMFpWeWVFUUlrMkNGSlJVZDQ1bkNENzFNNUtMS0FOX05TUXRQUWlhRGlQUEJfSEF0c2IyLWh6aGkyNW1UZUJRUHladGZDaHN3bjNsM3hXekJtdFJFbzdwRXU4ZTA0czdqM19xZVRBYnRwb1RKVy1pQ21GV2d4b19RRFZZeGhEUHFZdGdyUFo1Y1hyTlJIa2ZkU1NIS3pMZlFUWUgtcFVlWWttNUk0ZU5mU3J1by1pN9IB5gFBVV95cUxOZGdiY1ZnMDVwcW5TQ0g4Qy1QYmJBR29iWHhMVlh2Q1gzdWFTYmlRcEN5c1I0ZWVvdXhJbXRtemtoX3lVVXNKU2JrYlNmenJFcDJnbktYdk03Z2w2ZWlaVXVscm1IRzZ3dUVnSUFvNlpTaThpeks1N0VscVhhZThPTDhsU3Nab0lkMnFmSkF4am5ja1dhMGxwdGlGbU1WZkNBWDJoQmFWUUdFNjFwek1vSE1CUDF0ME9vbTQyWmNSZ3NCYWJ2OU93MVpnTUNMZTk5N1dhUUhOU0xNdWpwX1pObFRqN1VQQQ?oc=5",
+      "published": "Fri, 18 Dec 2026 08:17:32 GMT",
+      "summary": "Why has Japan raised interest rates to a 31-year high, and what does it mean for the global economy? &nbsp;&nbsp; Firstpost",
+      "query": "global financial markets central banks interest rates capital flows"
+    },
+    {
+      "title": "The Dollar’s Resurgence: Global Currency Markets Brace for a New Era of Monetary Policy Divergence - Mena FN",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQU0d4WTVHbVNTSWFVZFV6Y3piNFBQYzZncGsyUEgyNVN2UWpkeklxSnBTSGVjYmVtWlVQZDNfVktqakdId3g1ckdtaUh1b3h5Y3E5OXJ6VDNfeXpESDcyS0QybUZJZ2xyZEJuWEpZN3VfV3hOWjJUSE91LUx0X2Jia3gtVTlTMU1mUnV3dUtpZWpkaDVWYmdLTGItdHoyVGtzbkZxUl9haC1UTldjMng3bGlXZGFpNVVOUXlxUmpUeV9nZjN4?oc=5",
+      "published": "Tue, 15 Dec 2026 13:38:58 GMT",
+      "summary": "The Dollar’s Resurgence: Global Currency Markets Brace for a New Era of Monetary Policy Divergence &nbsp;&nbsp; Mena FN",
+      "query": "global financial markets central banks interest rates capital flows"
+    },
+    {
+      "title": "Will Japan’s rate decision shake global markets? - Latest news from Azerbaijan",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90cEp0QjR2NTJsSC1XUFd5aGpxVjJ6NGFEMG5OUVF4X1RlZXpxQW5SOGJMaWl0Q0ZiUk1ZN3JqOUN3ZWVwYWdKNFlKN2trb1puMGM4OHNXbTc3ZUJyVmRidXU4al9SOU44djlNcWpqLU0wZ1YtWlE?oc=5",
+      "published": "Thu, 17 Dec 2026 09:43:22 GMT",
+      "summary": "Will Japan’s rate decision shake global markets? &nbsp;&nbsp; Latest news from Azerbaijan",
+      "query": "global financial markets central banks interest rates capital flows"
+    },
+    {
+      "title": "BTC, XRP slide as Dollar Index nears 106, China's economy disappoints - CoinDesk",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUHVBSVg3Y002SEdQbUItVGxyQ1ZXelF0MlRYS25qSUtnc0ZHSzZxbW9qc1B3dzFiaFNkcXphVHh2elVpWk1mUmExSmJET0NIVFVxbmprQmpEb1Yxc3BKUkNVeFVrV3dlWW5WUGFDcHdDT0NTVjc4Q1NqNmY4S0NNVmhRRGxBUFc2Y2FVa3NwQzFwc1RRY3U4VmlCNHBuVjJFQ3dKZDZhM0gzbFJNYWVEZ1V3S0liYnNjaGJpVkVoQktodmNWNG4zSkhGV2kydkZTMEVNcnlRbw?oc=5",
+      "published": "Tue, 15 Dec 2026 06:53:48 GMT",
+      "summary": "BTC, XRP slide as Dollar Index nears 106, China's economy disappoints &nbsp;&nbsp; CoinDesk",
+      "query": "global financial markets central banks interest rates capital flows"
+    },
+    {
+      "title": "Gold price outlook for 2027: can prices recover after a 16% fall through November? - Newswav",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTFcwSjVkTFRERXNXNDZLQmN2LWZqSklEYjZMX1JtZkFfa1gzdm9CV1M1Znpfa0Vma0VqZHJpS3VUdllIdzZ0Z1ZIOFJTRHJfWE5oVDdOUHRsSE8wNERaVzBCNlY3OHM4ZWdPRllFcjdsVWJzd3R6bEMzOWYzTXVwWXFkaS1aaEVEZHI2RWVyd1pUUFhiT0dxeU5qQWNqOVo1OHFXUjVjU2Z1dmw4TVNoMVY1OHZTX1E?oc=5",
+      "published": "Sun, 13 Dec 2026 06:16:56 GMT",
+      "summary": "Gold price outlook for 2027: can prices recover after a 16% fall through November? &nbsp;&nbsp; Newswav",
+      "query": "global financial markets central banks interest rates capital flows"
+    },
+    {
+      "title": "From the AI ​​bubble to domestic demand: risks considered by Central Bank of Armenia when raising interest rates - Arka.am",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZ0dvTlh4T21vcjAxcERVeWdvRnlfTkZyZnV4Wi1BMjl2R2R0WmtXYWdJSVhXX1BJZmNod2NiMXg1VkJmeE9UVEdSRExFNlNzVXN4SUVWYTdFNWVfODZMWS1zUllzQnU0VHhjbzBlcDdPYzdhWVBlamw0RDkzVW1GemJTSDk4eThEbDI1QlQtWTlnSWdJSUpkdjZxeTZBRnJZRkhzSVZDUE9qY2FjUExKZzVuVVNDdk1mMG1DZDFCTUxTY0M5U1NlT1VfTV9xbHdh?oc=5",
+      "published": "Wed, 16 Dec 2026 08:55:00 GMT",
+      "summary": "From the AI ​​bubble to domestic demand: risks considered by Central Bank of Armenia when raising interest rates &nbsp;&nbsp; Arka.am",
+      "query": "global financial markets central banks interest rates capital flows"
+    },
+    {
+      "title": "Semiconductor boom propels Asian markets amid uncertain global outlook - Businessamlive",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUXN0Y1k5UEFCYWZWTDJDbGpSZ2VITnoxNmp3aDBRczNzMlh6S1E2SlBsUHd4Ym9tTlJxODZwczFVSl9JNUx1WHFGZ2JITGM2Qm1hZU56bjNEUEx1UWdCdHJEdzlMQk54VGRxcng1clU5YTdLSnhpQUJrQnR5SUNoQjZLRDlCWnBxdjlxNzRubWQ5WkRyT1ZCLUxBUUtQZmc?oc=5",
+      "published": "Thu, 17 Dec 2026 09:16:17 GMT",
+      "summary": "Semiconductor boom propels Asian markets amid uncertain global outlook &nbsp;&nbsp; Businessamlive",
+      "query": "global financial markets central banks interest rates capital flows"
+    },
+    {
+      "title": "Global Stocks Rebound as Investors Reassess the 2027 Interest-Rate Outlook - kalkine.ca",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZjZOb2o2d09HSmxLb1BCbVFkLTBBT2JsdUtnS09fZm0xVU5VWUluUHA4OTN1SmM5VGpJVV9mSTFhYTh4VWk5QVVyVUM2a29XT0h3UTVNeWRDZnh6d29XMDlrUGJ6cmhQT2FZM2ZpSFlWel9ManRXRDdlOGlFaUUzSWg0YUVySGlWVE1TRVVJLWVSaVNuVVQ2VlZhUkpNZ2JENTZKNC1mdUYwZ2VjQ2VQUA?oc=5",
+      "published": "Thu, 17 Dec 2026 16:14:00 GMT",
+      "summary": "Global Stocks Rebound as Investors Reassess the 2027 Interest-Rate Outlook &nbsp;&nbsp; kalkine.ca",
+      "query": "global financial markets central banks interest rates capital flows"
+    },
+    {
+      "title": "FX Daily: Unrelenting Dollar Strength — But Beware the Technodollar's Achilles' Heel - The Dark Side Of The Boom",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUUV0YkJZRTR2N3EyNTg5UXJtSjF4Y1pPTThfYUJsOThVUkNUUHI3d05KbzFQSEZld0RIMXAzbVItLWJ0UWJqV2RTNnp0OWZyUEY1djBaUUFnTkV3cmZ2RFRqMUdjS2l6b0lYVWtrN25xNXAwSFRfZUZsZFJ0R2ZWRkp3S05aT0E?oc=5",
+      "published": "Tue, 15 Dec 2026 08:30:27 GMT",
+      "summary": "FX Daily: Unrelenting Dollar Strength — But Beware the Technodollar's Achilles' Heel &nbsp;&nbsp; The Dark Side Of The Boom",
+      "query": "global financial markets central banks interest rates capital flows"
+    },
+    {
+      "title": "Bank of Japan rate hike: Japanese yen outlook for 2027 - www.equiti.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPXzBBUEJPZjdaRm9TQ0pxcWZJdGlMRzFfdklBRTBVdk81QWlQVkFlSzRUMEZ6UDg0S2F4b0dvZlY3RXFJTktHYkUyd0tEUk1YRDBDU2YtLUhKZVB2YjF4OVdrYlVRV3g0RURzMGJSRy1CZDZrNk81QjlqZGdPM3ZRaXg2ak1ERDZieXJrdjdoWVlvdUdiWFN3VHpRSXNyRFRSeTUw?oc=5",
+      "published": "Fri, 18 Dec 2026 14:51:54 GMT",
+      "summary": "Bank of Japan rate hike: Japanese yen outlook for 2027 &nbsp;&nbsp; www.equiti.com",
+      "query": "global financial markets central banks interest rates capital flows"
+    },
+    {
+      "title": "U.S. stocks face a barrage of tests this week: Caught between a hawkish Federal Reserve and growing skepticism over AI investments, the spotlight falls on earnings reports from Oracle and Micron, as well as chip industry hearings. - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeWZaLUkyMEVfb291UzRHYkNFTUFVYjA0V0FvN0d5UW5QbG9sQk5CUUhLQVhRWEk3eDM2MTJmWFh1VndwUEVxcXJQWERGZ3M5YS1qNWlrZUdsVkY2UlpWRHVEeHZQNGd4NXNTZ0VlVXRQbXNRYVVjOFFtTDNPMldncTBycW5JQkpKd0s3bmlta3pOUFpBd0NMSw?oc=5",
+      "published": "Mon, 14 Dec 2026 01:12:00 GMT",
+      "summary": "U.S. stocks face a barrage of tests this week: Caught between a hawkish Federal Reserve and growing skepticism over AI investments, the spotlight falls on earnings reports from Oracle and Micron, as well as chip industry hearings. &nbsp;&nbsp; 富途牛牛",
+      "query": "global financial markets central banks interest rates capital flows"
+    },
+    {
+      "title": "Outdated Grids Hold Back a World Hungry for Power - Energy Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SYmZNMnYyT3pJbHlNYm5zaDFxTF84M0lvTFRacG44Ylp1bHdrV2drRWNIa2VpN0FYbUp5NFJ4RGtoNDlhbHpIUXFLWUp3YzktWnFyZEdaYmRubnctMmJkR3lkVEVwTGR3MzBNeU9WTWd2dw?oc=5",
+      "published": "Tue, 15 Dec 2026 15:20:44 GMT",
+      "summary": "Outdated Grids Hold Back a World Hungry for Power &nbsp;&nbsp; Energy Intelligence",
+      "query": "global energy electricity grid HVDC storage nuclear power"
+    },
+    {
+      "title": "Masdar and ScottishPower deliver first power from 1.4 GW East Anglia THREE - energynews.pro",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbmNwa2l2WEhxSFc4aVhNYVN0TU9la25US1l6RGNTZTNwWXFIZkEzSVByaVhpdUY5OVhBOEdDRmZKOUxKQllWNnE0dTBEX0NDR3BoQmRuZVgwVnl1LTUzQzFheERfWFBxUFpmWGxoZEFIUmhYWTAwZ2kzenE1bWdyc1ZobFlvTGFia0tGNWRlX0l1QkNIbDV2eWtOZDFFOG1G?oc=5",
+      "published": "Thu, 17 Dec 2026 10:01:58 GMT",
+      "summary": "Masdar and ScottishPower deliver first power from 1.4 GW East Anglia THREE &nbsp;&nbsp; energynews.pro",
+      "query": "global energy electricity grid HVDC storage nuclear power"
+    },
+    {
+      "title": "Powering India’s energy transition: Balancing reliability, affordability and sustainability - ET EnergyWorld",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONnl2RGNPeGNkb1QwalNpRjlTbW02VEY5c2ZCS1IxdWJ2UkdqSGZmSHR5RDNFOFA3M2ZhUkpOUWNvc2VWbWc4N3M5azJackRFbC1LMVJRUld6bm1oTHgzNHJSOG1admQwY3l5Q1Y5UHAtQW1fOVViazRsS25Vc1JnWkt0VzNaTGNUNUFBbFUzR2JOWUxuZWwwQ2hsQlBTTXYwdnp6a3JEcm1iWW9La2lQYXhKMi0weXFhS1FjSUVRb3VJZG11VmlJV2JMTnRUeDlPOE5NWkVybUN2UHpDXy1QNWJ2UG1QVGdz0gHuAUFVX3lxTE9NcHdPM1l5UlN0ZUowMERRaWxBNXMwOUk4elM3Q095Qm8tMHFqYWp5NE9JbHAyVEJDUHE3MG54X2lSbWpRdVA4elRFYXRleVVnSExFV2ZoNkQwRlJ0ZExpMjc3YVNTcG55WEdXYlFydW93N1BSdWd4a2tpMi1qU0E3WVRWT0RBVWJtb1hUQUNZSlFhREhTZnVsVkRwNWhCRDdqeV9tSmZNS2hNQnc1Ymlxc3I3TkVBX3hISFl6ZjVfU1VVdm5ndUxDekdpVDllcEV6U3RPTjRJdl9VMHlSSlFWY2pqaDVLWFZtZXpyUVE?oc=5",
+      "published": "Fri, 18 Dec 2026 18:09:59 GMT",
+      "summary": "Powering India’s energy transition: Balancing reliability, affordability and sustainability &nbsp;&nbsp; ET EnergyWorld",
+      "query": "global energy electricity grid HVDC storage nuclear power"
+    },
+    {
+      "title": "Unlocking the Atom: Exploring the role of nuclear power in India’s electricity mix - Powerline Magazine",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbDA0TDhfVlZLTVpaYy02UllzX2RFdlNrNWpDQTdMdzVDbzFKMWpRRnFhUVEtaEJFaTBEbWx6eTY0N2Njb3lMUUNsSmd3ZmlDUXVGcUlmWjZINEoxdmoyZU5YVEhLc3B0ejQ5WHZLbnZmSGczdEVuZmZ6YjVJX0g5WTBNOHRZRWNsUloxVnRkR25TQ0NmVGNSTEU1OHluSTlSVVBPdGthclc4VE53eVllVTI0Rm8yR0dJaDVRaUFrZw?oc=5",
+      "published": "Thu, 17 Dec 2026 18:30:37 GMT",
+      "summary": "Unlocking the Atom: Exploring the role of nuclear power in India’s electricity mix &nbsp;&nbsp; Powerline Magazine",
+      "query": "global energy electricity grid HVDC storage nuclear power"
+    },
+    {
+      "title": "GE Vernova Inc. (NYSE: GEV): Powering the Global Electricity Supercycle Through Energy Infrastructure Leadership - kalkine.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYXgwYzZldG5iajcxdm5MNm41Z3VRQUd4TUhZR2V0dlBLLTFqZ09iOUQybFR2V1FQekxmbnhDUlgxU0NzcEktWm5DajhlX1dwaFBIN3hWRDUyeFJQMzg2cXgwM0N2LWhoUkpKY2hqZVFtZmFEcG9Ha1dyUzhQZGJxUnVLaDFLb2RwUGpaZDAwT0xjSEhUOTcyM2tMclNlSE9sUS03NXlId2ZsQlFVZEhLbG1WZ09MdVM4Z2doYzl6TWVMeEJvZTdHblVwOXpZMEhTazR6NkJR?oc=5",
+      "published": "Fri, 18 Dec 2026 05:25:40 GMT",
+      "summary": "GE Vernova Inc. (NYSE: GEV): Powering the Global Electricity Supercycle Through Energy Infrastructure Leadership &nbsp;&nbsp; kalkine.co.uk",
+      "query": "global energy electricity grid HVDC storage nuclear power"
+    },
+    {
+      "title": "Global Coal Demand to Hit Record 8.9 Billion Tonnes in 2026 as LNG Prices Surge, India Leads Growth - GreentechLead",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZjlkTGtCb1JZTjZpMWUyNVd6TUd4cUFDcW5FZ0JBMzc3SVFhQ1NqTW42LUFVcG1LakxKX29UNDQxUWdXcXoxS1dNV2t2dUdadXJCLVo2dDBXdzBoLWpGSjV2SWswQUM0YzM0UjlvTXJIRmdmdUZSSjRJYTAwbmQwMzRyM3MyZXlHWVZJWVpzY3RkdU5hNVE?oc=5",
+      "published": "Thu, 17 Dec 2026 05:58:43 GMT",
+      "summary": "Global Coal Demand to Hit Record 8.9 Billion Tonnes in 2026 as LNG Prices Surge, India Leads Growth &nbsp;&nbsp; GreentechLead",
+      "query": "global energy electricity grid HVDC storage nuclear power"
+    },
+    {
+      "title": "Polar Capital Global Healthcare – Back in demand - QuotedData",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc1FMVkpPZ0N1Umt5cXZNbFFoNC1hM2tjMi1YdzdudE1MN3cxb2NfcUg1RHFFSVRKMlJuZW10V0l1NTRDcVIyeFEzY3FSaS15Z1Q1YnpSREM2TmNhWjU1Sk0yb2pQZDkyTzluZkNfUGVGQnpJUVhTX052SDQzMUV0cmJxbF9UTnJINkE?oc=5",
+      "published": "Tue, 15 Dec 2026 14:16:03 GMT",
+      "summary": "Polar Capital Global Healthcare – Back in demand &nbsp;&nbsp; QuotedData",
+      "query": "global healthcare biotechnology pharmaceutical industry"
+    },
+    {
+      "title": "Fierce Biotech Fundraising Tracker '26: Airfield takes off with $285M; Terray pulls in $157M series C - Fierce Biotech",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnNIYUVmZkJnUzFkM3dqNFpZaFZRRUdTUWNxb2lMeDY4NklMMGJobEM0NDU3LUQ2ZmRhYjNNaTlRM3N4MzZHOExoV3BGQXk1a1dKNDFHaHlrT0RZX3pYd0g0OVhlNnZobEtEdzBtLTh3ZnRsSWFpbGNjRVVpU1VIMA?oc=5",
+      "published": "Thu, 17 Dec 2026 08:00:00 GMT",
+      "summary": "Fierce Biotech Fundraising Tracker '26: Airfield takes off with $285M; Terray pulls in $157M series C &nbsp;&nbsp; Fierce Biotech",
+      "query": "global healthcare biotechnology pharmaceutical industry"
+    },
+    {
+      "title": "France Remains One of Europe’s Leading Biotech Funding Hubs - PharmTech.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc0N4ZEM3M2p5WTNNbm9xcVNWaW9JdEYtZkFjZmtiNFRDbWdyMlZZYnZacWg4blNUZDFtSW1USmp0bGRTVE5NVlktRXN6Z1N3VGZkNDU0XzctbjdGX3JldlktY2h1SkNnaHIzZXpTU2VJdHgyRE5HNXctbktfQ29tb2w5MmFLeW4xSXB3QlRWNUtuX2Rx?oc=5",
+      "published": "Wed, 16 Dec 2026 13:31:00 GMT",
+      "summary": "France Remains One of Europe’s Leading Biotech Funding Hubs &nbsp;&nbsp; PharmTech.com",
+      "query": "global healthcare biotechnology pharmaceutical industry"
+    },
+    {
+      "title": "The Best Biotech Stocks to Buy for 2027 - Morningstar",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LVzQxbTd5SlM0VzVDWWU4dGxVUUk1SGFkc3RncGc4OFB5dTJfN1VQS3pzVGVWV3RtZjJ5NHBRc3FqLVBBTmMzS2pKRkxiQXhEeEhPWGs2ejVmTlRQUkZiRDhaTmg1TVNpRmc?oc=5",
+      "published": "Wed, 16 Dec 2026 08:00:00 GMT",
+      "summary": "The Best Biotech Stocks to Buy for 2027 &nbsp;&nbsp; Morningstar",
+      "query": "global healthcare biotechnology pharmaceutical industry"
+    },
+    {
+      "title": "PE backs medical communications as drug pipelines grow: 7 deals - PEI Private Equity",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQVRFVGxXdE9VUDhia1V3MTlPT1Y5MW81UzRJSEtSOTZPWFZaSmZJTWZma2RVYUVaMW9yMzZkOGpJaXFuOWFtY3FNY25hVHoxY2lGYS11Z1c3VHBlaGhTSkEyU0ZMTkkwREpramF0Y21hQV9lSzV2TFF4VjV0MTNqcW9aNkVkcmloRTRCLWUwMjJ2dHJpcXhCYWwyZ19kc2RZQVA5NWhqVkFXQQ?oc=5",
+      "published": "Fri, 18 Dec 2026 12:00:45 GMT",
+      "summary": "PE backs medical communications as drug pipelines grow: 7 deals &nbsp;&nbsp; PEI Private Equity",
+      "query": "global healthcare biotechnology pharmaceutical industry"
+    },
+    {
+      "title": "Europe’s biotech ambitions face a technology neutrality test - Decode39",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUDRGdzhGZXhxa2FHc242SzlDLUJ5YW1DZXd5NlBvSnN4by00NERFOHdDUnlsdUg1eXBXeG5HbnF0R1E1X1V1ZTdLaU1uRHdDRW51UW5GYjE2WV9jdTR0czBrSzN2SXRaSlA0ZC1WU2JZM1FxdEtwMGtoWmJQLXRIRg?oc=5",
+      "published": "Thu, 17 Dec 2026 17:38:45 GMT",
+      "summary": "Europe’s biotech ambitions face a technology neutrality test &nbsp;&nbsp; Decode39",
+      "query": "global healthcare biotechnology pharmaceutical industry"
+    },
+    {
+      "title": "Blau Farmacêutica Signs International Licensing Agreement for Pembrolizumab Biosimilar, Paving the Way for Brazilian Biotechnology in the Global Market - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQeF8wU1Zlcmxscmp2V05EcGdnOWI0YUtLVVNQbDJqR3BhbFFMSllRbVFuSHh2SDhFR05YMDZiSHZLekRubTdDVnN6YmJGTzA3dUFrbk1JRUdiMFRBTnVOQmpJMnRPSUhZdzhrVjVlX1c2Rngwc0xjeTRMX0ZRQm5ENnlLUHJNeklSSjlIdDJjcVVhdFRoMGw0eDhfOTF5c2lNQkVHNFVSanRhS3ZzZmctUFZEQ3lXZE42bGJlQXdvYWZhWU04cnhsY09BdDNsRGNxVXJ5TUJ4RUdGWk13SzdfSzZsR19oYTE5elJBWXdpRVpzTkoyc1NZVzJTUXhWbUlhcEJTZHRIeG8xaW9vRzBQSkgwWWRaVzhmdkE?oc=5",
+      "published": "Wed, 16 Dec 2026 01:08:16 GMT",
+      "summary": "Blau Farmacêutica Signs International Licensing Agreement for Pembrolizumab Biosimilar, Paving the Way for Brazilian Biotechnology in the Global Market &nbsp;&nbsp; BioSpace",
+      "query": "global healthcare biotechnology pharmaceutical industry"
+    },
+    {
+      "title": "Nomura Healthcare Fund Q3 2026 Commentary - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY2w4eVl6TlVVeE5IeGVBZVdqM0hrWmRMcmx4M0VJTjNfMUNVaVFGZml0S2hHNHJkVXctMjg2SW9pT0VURi1ESzJxbmVabkVVcWxRNFg2Q3QyMmsyd0h3ZXA2RkR2MmpHUFhGQUgzSVRNSFp0UWh4anYxSTBMa2U3bEx0VU1NT25LUWc?oc=5",
+      "published": "Wed, 16 Dec 2026 15:51:00 GMT",
+      "summary": "Nomura Healthcare Fund Q3 2026 Commentary &nbsp;&nbsp; Seeking Alpha",
+      "query": "global healthcare biotechnology pharmaceutical industry"
+    },
+    {
+      "title": "Saudi Arabia eyeing greater role in global drug development, says expert - TradeArabia",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZkFDUHRGR1d4VFBOM0tMZjRCVWVfTkxxb2pDb3ZQd1MtUUZVOS10WE41RXA3RXYtWVp1dUtXdk5lMEl4RUQ1dHVaakotTktYMkNLQWN6SndIUnRmNXBwckZoWHZoMUZWdHczNEtvYWpOYzNsRlBjR1U1aS1JaU5vSmF0Tkp5VVBUTFlMUUticHp0RE5vdVZqclZQcXNBT243NldYRXdWSWkwd1RwYjlDMQ?oc=5",
+      "published": "Wed, 16 Dec 2026 12:27:46 GMT",
+      "summary": "Saudi Arabia eyeing greater role in global drug development, says expert &nbsp;&nbsp; TradeArabia",
+      "query": "global healthcare biotechnology pharmaceutical industry"
+    },
+    {
+      "title": "Healthcare Without Borders Requires Legal Strategy Without Borders - Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNVBsc2lRYXR4VmV3dmdueUZjV09ydnBnZjNDZzJKZU5nM1dXMDJpNEhVNHFjb2dqQ0F2d0FwWW1RYzdxR0tzczVPaklPdGZRU0ROOWtFS1VvcUhLVTQycHJKZE9JSE41eUM4cEhLMFZTUV9LOGlHZTZ4UmNmdlNRN1hLa2M4em5hczlMSTVhTk5PSk5tVFJXNzhpMDk5MEhRRHVQNF93aDFFYV93VEpQcEFNSHVZODdaQWUyaTFsUTNkSl9UYkJOU2JzRkluUUlrcFNHbG42a21KVGlMUmow?oc=5",
+      "published": "Sun, 13 Dec 2026 19:23:42 GMT",
+      "summary": "Healthcare Without Borders Requires Legal Strategy Without Borders &nbsp;&nbsp; Legal 500",
+      "query": "global healthcare biotechnology pharmaceutical industry"
+    },
+    {
+      "title": "SPIMACO: From Manufacturer To Ecosystem Builder - Forbes Middle East",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWlR4YXpPUWJwbkU4RllGc1N6Q3Q2ODRySklmeUN6dFFaZnA2X1l4WUF1MURhc3hqUzBZdGVoQmIxRlVUSElNS2dNcm8xQktaQ3JoczNUdUs4aVpWOW93UXh0WmlGU1VET3pOTDNSQjFQU0g1UlRjRkFsYkt2ek90bnZhZVVTZHlKRU14QTJkTDlPa2dVckFwb1RwaUZWWE5UenlFeTNB?oc=5",
+      "published": "Wed, 16 Dec 2026 21:58:16 GMT",
+      "summary": "SPIMACO: From Manufacturer To Ecosystem Builder &nbsp;&nbsp; Forbes Middle East",
+      "query": "global healthcare biotechnology pharmaceutical industry"
+    },
+    {
+      "title": "How Drug and Device Makers Are Cracking India and ASEAN’s Market of 2 Billion People - GeneOnline",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOajVxU2k4UGtGc193OFh1ZVc5dmYyMWJGTDdzb1dFQS1OSVFUVFNRNGFaVmFiVldPZGNyQlYtUnVHN29nMDQ3dFZwb1lHajZ3TnllbmZkS0cydmo1eDB2N1ZnRHVfMnF6OTFCX2dzWi1Qbi1pSUdtQkJ1Wk5uZWZNWFJRS0Y1VmtKc3lvS0NjVncwU1loOTJZbnBiMmpkNUpJSGVBRklORFFOM0Z3bEFHag?oc=5",
+      "published": "Mon, 14 Dec 2026 01:23:59 GMT",
+      "summary": "How Drug and Device Makers Are Cracking India and ASEAN’s Market of 2 Billion People &nbsp;&nbsp; GeneOnline",
+      "query": "global healthcare biotechnology pharmaceutical industry"
+    },
+    {
+      "title": "SMDG Announces Appointment of Dr. Nana K. Mainoo to Its Strategic Advisory and Patient Engagement Board - The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOaWVXdW04U2d6UDc3NUxwV3ZVRnNLVnVSbTNYb3JQeDJsTGF6U3h2UWlpeGdZUzhWdWU4QXZRRXZDSlFJS19PYWJ5ZldHUFZvdHd4bnFpdnBHT1ZxMzRzLUVjRFp4M3kyZDhYblRsQldYNTJCWWlRa3FNaVVWUG9JZ0h1WFBYOEUtVHczRW9CUmk0YVBwTzRvN01DWW12WXBjNllkLWVfOFFYSWoxSklQaGpIOXE4eFhlMnhTTFIxT2hJT0N6Z3lQem02MGJVTEtzODhFbEhRMzZXUEtTVkVyMXdUNDBmYlMtRmRCNTln?oc=5",
+      "published": "Wed, 16 Dec 2026 05:57:02 GMT",
+      "summary": "SMDG Announces Appointment of Dr. Nana K. Mainoo to Its Strategic Advisory and Patient Engagement Board &nbsp;&nbsp; The Detroit News",
+      "query": "global healthcare biotechnology pharmaceutical industry"
+    },
+    {
+      "title": "Orbital Biomanufacturing and the Space Bioeconomy: Strategy and Roadmap for 2026-2040 - orfonline.org",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbDFSV1RyM29CSE1MZ0NwdzlKb0ducTlZSFhfYkFTV2pOXzlRVkJKWjBSRDY0LWp2UEpXVlBKbjlyelA1b0dsSGd5aVNUVlI3RTYzbGlVclJjalozYVJybTZqYzU4TW5DQVA4YUQyT0V6aW5fOHJFekVUcTRXTS02SVZrNFlyNWhvUmVmbzIwdU9tMzJrOHE0SVVqTW1CdnhhVVRtNTNBbjkwaE9Hd2Y5UWhYbldWaGhhYzVB?oc=5",
+      "published": "Fri, 18 Dec 2026 06:04:33 GMT",
+      "summary": "Orbital Biomanufacturing and the Space Bioeconomy: Strategy and Roadmap for 2026-2040 &nbsp;&nbsp; orfonline.org",
+      "query": "global healthcare biotechnology pharmaceutical industry"
+    },
+    {
+      "title": "Polar Capital Global Healthcare – Back in demand - QuotedData",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcWdIVVNIQy0wVUFDYUEzSjNZYWxXZ1g3S0JZNVRKRzNPSTk0UW1sWXBpUWpzRXVTZWVXTWJmSzRFdkV4ZGZDVHBBbl9iRENlMVNjVFltQU9rN01fZGkwSXJNRUg5ZGtsaTliTHoxVnBBTWg2aDZIWUZETzEzQ2FPQ1U1dWNWUVFDbHc?oc=5",
+      "published": "Tue, 15 Dec 2026 14:33:12 GMT",
+      "summary": "Polar Capital Global Healthcare – Back in demand &nbsp;&nbsp; QuotedData",
+      "query": "global healthcare biotechnology pharmaceutical industry"
+    },
+    {
+      "title": "IBMI Unveils Ten-Year Blueprint for Going Global, With Healthcare Leading the Way to a Trillion-Dollar Industry Opportunity｜Institute for Biotechnology and Medicine Industry│IBMI - 全球醫療採購網",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeXNQWnkzZDJnbEI4MjI4SjM1cDFYTXFaakMxZ2J6YVdiN1ZSbGJ5SXZKWXQ0ai1KeERxcGFabTJrT2tKb202ME1mVzhnYUMyMFhZeUNsTFRWaFVnYUtIMVh2eE5DV2lYbmVyTHVMdTZtR0FaTlVOdnYwdmJOR3N5WkRUWWFWczFwb3FGaGdjRnNqVVkyZjQ1bmhHV2d3cmdyLUdFRGc0Z01Pa2k3bDhEekFrdnlFY0ZS?oc=5",
+      "published": "Fri, 18 Dec 2026 07:01:02 GMT",
+      "summary": "IBMI Unveils Ten-Year Blueprint for Going Global, With Healthcare Leading the Way to a Trillion-Dollar Industry Opportunity｜Institute for Biotechnology and Medicine Industry│IBMI &nbsp;&nbsp; 全球醫療採購網",
+      "query": "global healthcare biotechnology pharmaceutical industry"
+    },
+    {
+      "title": "Saudi Arabia Set To Play Greater Role In Global Drug Development, Says Leading Clinical Trials Expert - Mena FN",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYlVQMXE3Q3pSblhUcGlOWWpBcGxQUTk0NmxtUDBRbU1rS3hVcXJYSlhmVFNhMnhTZkd3c3hZUzZuUktQWlZISWxfZWxEck1HTk91dkh5aVJPU0R3LURKeWt3Q2h3N2tFeThDdjB2Q3RldGs2RF8wTEtpUkxycFNjanpDZjMtUnlaZzhxX2xGVld4emh4OVNYSk5ZaGJLZExmRmk4ZWNoaW9FMkJYSmlWTUN6WHQwTUlHcjVFbXlQbjh1WGFlTWFabFN3?oc=5",
+      "published": "Wed, 16 Dec 2026 07:00:23 GMT",
+      "summary": "Saudi Arabia Set To Play Greater Role In Global Drug Development, Says Leading Clinical Trials Expert &nbsp;&nbsp; Mena FN",
+      "query": "global healthcare biotechnology pharmaceutical industry"
+    },
+    {
+      "title": "GSK to Acquire Clement Therapeutics in $1.4 Billion Deal - Voice of Healthcare",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVHFLVVlOM1hGakItRm80R3BfT19tZlRWNFZEejN2cTZWU0oybzBFRE9XN014T1RFSzJDS0VkNUcxOFl4bzlfRDdzS3RrRHVHc0FnSEMyemRHMEUtclM5bGhGaENtSmRaMVhkX1psc1dNV2dDWlVxLW1McjlnbnpxX3FrMzREcGREZGFDOFd1Nk5wanBSRUs5Qk1WNU94cUtJUW5Qc0lQbkM1Yl9IVzNyZGNoSlk0OWEwR0pnMlZQeVdTUQ?oc=5",
+      "published": "Thu, 17 Dec 2026 06:40:48 GMT",
+      "summary": "GSK to Acquire Clement Therapeutics in $1.4 Billion Deal &nbsp;&nbsp; Voice of Healthcare",
+      "query": "global healthcare biotechnology pharmaceutical industry"
+    },
+    {
+      "title": "Polar Capital Global Healthcare – Back in demand? - QuotedData",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUHBuMlFjYlEzZzNHbEJrUk1GVzF4eXo0SzUtakd1UjVSdjJ3N2RmYm9INW9VdWc4WUxKc1UwMkp6YVNWYTBOLW96UmJMbkZNWVNndHNMdjctVlNLbWo4NkdrRENoUG5OdGxfZGhJOExZYzE0R3J0UzVaSmp1N1d2d0dXZDM2empwOEE?oc=5",
+      "published": "Tue, 15 Dec 2026 13:59:37 GMT",
+      "summary": "Polar Capital Global Healthcare – Back in demand? &nbsp;&nbsp; QuotedData",
+      "query": "global healthcare biotechnology pharmaceutical industry"
+    },
+    {
+      "title": "Vertex to Present at the J.P. Morgan 2027 Healthcare Conference on January 11 - Business Wire",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUzdCQWxRZV9fbG84dWF2VGZvVm5oMUZQd04wZWRfaEQxV09oVmZRV3FHTm4xUmlVN2lrUVRzU3kwVGxycVQyX29zdEJsY0lqMzlaSHVUWFlETldxT1hwdFd5MnNPbUZWUTRzYkFJZ01CMENvWDMyaUY5SVIwd1dYbXVPSmdvM0NlS1NNMjhkendhSGlpOVZZWWFCLWUyd3ZwUWYzM0lmUFQ3cjRkSnExZjhhdzl0cHExX0xadDlERFo1QkZlbFY4cV9YYUJHMzA?oc=5",
+      "published": "Mon, 14 Dec 2026 21:00:00 GMT",
+      "summary": "Vertex to Present at the J.P. Morgan 2027 Healthcare Conference on January 11 &nbsp;&nbsp; Business Wire",
+      "query": "global healthcare biotechnology pharmaceutical industry"
+    },
+    {
+      "title": "COMMODITIES 2027: Europe's offshore wind supply chain braces for installation 'valley' - S&P Global",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNjlxcjIxSHVuNHY4cnljS3EwaWdvbWw4NnZxSXR1QTVUaEhvWmhrN001YnN2dHc3LVE5MTF5UEdWQW9yZGxCbGo5dEJzRFZEZEg3S3RDcDUzMnpsMWhHdVpBSWZ0dVlENHZTSGxIQnpCX0cxdHJIQnBmSURHeGpySVFGSnZYa1Nic2czN1l0Znc2cVoyRlRjazd2X3dBck4wcFVrTlZ4Z2N2TDkwUXpzVFdTY3h1blZpY0RyeEhZeGRESTJTc1RwNzZNTWVheXc0eUstTHpTTDlMOEVFS096dW44QnBXaENUdHctc1dnRS1yZjlsdU1Sdg?oc=5",
+      "published": "Fri, 18 Dec 2026 04:41:15 GMT",
+      "summary": "COMMODITIES 2027: Europe's offshore wind supply chain braces for installation 'valley' &nbsp;&nbsp; S&P Global",
+      "query": "global commodities supply chain manufacturing investment"
+    },
+    {
+      "title": "From Haynesville Wells to LNG Exports, Centalion Grows North American Gas Bet - Hart Energy",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTnlGVUJuNFA3M3FvNHZwZzRvNVQ1dnlrenN6dWFCQTVURUNVSl9nWXQ0XzVVZjQ0Vm1veE9GeU82WkpaT2hNdDE2WEZHRlJfaDVKeUdKRHA1ZFNERmpoYWlBNkwwQlhZZ3hmcWt0bkp1ZkFYWnJmSlZnUHdqbjlfWnEtNVhHazdibm53YzNITjZ6aWtzdkE?oc=5",
+      "published": "Fri, 18 Dec 2026 01:00:25 GMT",
+      "summary": "From Haynesville Wells to LNG Exports, Centalion Grows North American Gas Bet &nbsp;&nbsp; Hart Energy",
+      "query": "global commodities supply chain manufacturing investment"
+    },
+    {
+      "title": "What’s happening this week in economics? - Deloitte",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcV9VYnV0R0RPcWN0d2g1SHJIVlNmaVA1TV9nXzRKdVlFcWtSMjQ1T1B0djE4dDNRanZvSVFGX0ZBNUd6cnZkVnAtenFuMnFzdU9zYzg5cFdkTVRxU1F5YVVXVFhVWGdhd2RsTDBkNS1Xcm9ub1FnMFp5NnB3WVBYa3JJa1FVbG5IT0ZRRHphTUhtNThkenVJS1ZrdWNDdw?oc=5",
+      "published": "Wed, 16 Dec 2026 08:00:00 GMT",
+      "summary": "What’s happening this week in economics? &nbsp;&nbsp; Deloitte",
+      "query": "global commodities supply chain manufacturing investment"
+    },
+    {
+      "title": "Stocks Under the Trump Administration: What Drove Markets in 2026? - U.S. Bank",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcUowVHR1VXAzd0Zfamw1MkVSejFsRGo1bkdGdHhjNVBZVFdwU3VpcE5neGJOeWl6RmdQVkFsYlcxNEVTRGg3WHNYSGR1d1BpTjV4T2NqdWdER3ZtQ0RVbU40WTcyRXRaTEM5bFZteVlYNE5EYkM1M1BaR0lYTGlUeFlTeDhVMzRaWFFqZEZhcGc3RFJoZy1qZy1mTGViQQ?oc=5",
+      "published": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "summary": "Stocks Under the Trump Administration: What Drove Markets in 2026? &nbsp;&nbsp; U.S. Bank",
+      "query": "global commodities supply chain manufacturing investment"
+    },
+    {
+      "title": "Mary Kay Names Deanna Fell Chief Supply Chain Officer to Power Future-Ready Global Operations - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUTdUTW5USDk5MDRrVkFuLWx3aGZhYmV2N1hWMHQ0V25NMmotTGxweDdmWkYzTC1yeDVSNTd0MGFPd0xxVmYyQ3JvTThsZGdBcXhUajhHZ3VNdUpxSlJOY2JVMXlZV2pmd1hlbUx3QW14OU0wLWlMLVZsU0ZhS3RSS1dPMk5ZUVRjLXZ6eG42NHlkd2tCVWc?oc=5",
+      "published": "Thu, 17 Dec 2026 13:01:00 GMT",
+      "summary": "Mary Kay Names Deanna Fell Chief Supply Chain Officer to Power Future-Ready Global Operations &nbsp;&nbsp; Yahoo Finance",
+      "query": "global commodities supply chain manufacturing investment"
+    },
+    {
+      "title": "India Opens Its Economy to Western Markets, Creating Opportunities for U.S. Agriculture - AgroLatam",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcnFWdjdlTHRpaU1HbWZJTVhfcUI4N1M5eGgtNjl4WFV2NUlHdk9fMnYzcVAtb2M5eEw2SnJJMEhjaTFTcVVaTVhQUEpENkRYal9kYVg5U2VneUFzV01DM1RFMjZ1dFhrZXBWNzY1YTRCaWVfSmZtX0FyVWF3UHkwU2dPYV8xUklPbjQyYWw4WmVkcWk4TXR2T0dEdl9rdEFCOHRia0xoVkJxamd2ZWEwZEVLcllOa0xoUFliWXZR?oc=5",
+      "published": "Wed, 16 Dec 2026 12:12:59 GMT",
+      "summary": "India Opens Its Economy to Western Markets, Creating Opportunities for U.S. Agriculture &nbsp;&nbsp; AgroLatam",
+      "query": "global commodities supply chain manufacturing investment"
+    },
+    {
+      "title": "Uzbekistan pursues wider US mineral ties - Metal Tech News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONm5QR0ZSUzVzc2FhNEJtT3RHRVNqY0JRcFNWaHNVS3dBQ09WZjg4d3ZvSXJEYl9uZnZfUWtkSThvaEpHNXBIX0VuU2hiMnVVRGZ5R3pmSkcxZEE4V2Q2Q2xDc1ZaVWtLOVk0eWdLQTY4Y0dpOTA2Ny1HTU9BRDloSjFtODZzTmw2SWQyQlI0ZTNMU3lHcWluOXBzRFdZRXlJT3dEUTZldlpLdm9NQUE?oc=5",
+      "published": "Mon, 14 Dec 2026 21:33:58 GMT",
+      "summary": "Uzbekistan pursues wider US mineral ties &nbsp;&nbsp; Metal Tech News",
+      "query": "global commodities supply chain manufacturing investment"
+    },
+    {
+      "title": "Switzerland Gets a Warning About Threats to Pharma Investment - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSVV2WHd4VjdsdFJTU3JfVkdwaE1JSEJzTF9FWXhvYXpNOHcxV3BzR1B5bTdmMm1WN3RjRVJkXzlEU1dQNEZXbUppeG1jVE5vN3RfRFdtdzQ0bDJPLUxIT2F6LUUxbEt0ZUhfOEJzVloxU3VtTnhydVFnUzRGOGNSbVp0ekszVmpuUmZySTJKTVlDN3JEY2FZWTZBcXpBek43ZHJxMHVjVVU1WC0yQ0ROQ3Z3?oc=5",
+      "published": "Tue, 15 Dec 2026 12:00:00 GMT",
+      "summary": "Switzerland Gets a Warning About Threats to Pharma Investment &nbsp;&nbsp; Bloomberg",
+      "query": "global commodities supply chain manufacturing investment"
+    },
+    {
+      "title": "Tungco invests $33 million in Kentucky tungsten recycling expansion - Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRTlZNVNtYkR1aE8yMEFzRFlQb2FWdlVOcnp4Nnk3NmZ5dTFRaVdvb0NRNDQzcHVZbGlVaUJXbTlmOU5uZENWVFV4Y3Q4cU4xWGx6QmJ2QVdrYlZOc1ZTUHVFalFSRFpLVjVWN0NBSXVBVTFySU9XSllsYjJ6SndQcjhKRjNKRm5sSEVFcWFKQ3FtN3A1VDVN?oc=5",
+      "published": "Tue, 15 Dec 2026 21:28:45 GMT",
+      "summary": "Tungco invests $33 million in Kentucky tungsten recycling expansion &nbsp;&nbsp; Mining.com",
+      "query": "global commodities supply chain manufacturing investment"
+    },
+    {
+      "title": "TROOPS, Inc. (NASDAQ: TROO) Signs Definitive US$1 Billion Environmental Commodities Supply and Market-Making Agreement with Aither Group AG - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOaXVUSE8zSVFfd2ZIblpCRE1nMkczZHRaWjJmRVZkX2g0M1JWdFdvS213SXR2U3ZUSWt0UkIzREhIdzN3cE84TlhfM2VQOHpzdU1Bc3RaVi04SXFLVjY2TnFmQzVNR3hTQkUxdmNyTkNFYmNMWTk0VzczY3NPZDFsUFMtem9zejJxVDc2SExLakQ1SGE5QjdlNGpBa2xNZFNGcjVfRmpuQnFoWmRLR1FNV21Zb0dTamNRbzFMdVVWbGU3OGxINWxRNFMxZWJFcEtiSHVoWTJwV2t6SVY1NkV3M3FCQUhDY0hfa1BwVzd1NzRPZE1HWFBtenJjNHNEVF9YTXN3UUhEc0RmUmdZTXV5RmRrcGZuNll2N0pLakk0VzM?oc=5",
+      "published": "Tue, 15 Dec 2026 13:30:00 GMT",
+      "summary": "TROOPS, Inc. (NASDAQ: TROO) Signs Definitive US$1 Billion Environmental Commodities Supply and Market-Making Agreement with Aither Group AG &nbsp;&nbsp; TradingView",
+      "query": "global commodities supply chain manufacturing investment"
+    },
+    {
+      "title": "Asian markets mixed after BOJ hikes rate to 1.5%; U.S. futures dip on Micron outlook - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdE5DUmx5a3N3WG8wZmxNVzRlYkJlTG1sNU5OYk0ySnJIMGxKcU0wOVZiSW1HSF9iTjl5V0ZJY2UyNjcteEFEYlJkR2VOOVdPaUI2XzN3cjVHWU5seE9OdnI0dnpFSGlxRVhiRF81MlY1UnAtRWc5ZURQNkVndm44d2JDeHBjT0RfeFZIOUY5ck9nYVBGZ0FfVzJTdGRNVTVybTA4X1I2bmlqQTBqZk1LaFNpTXczcV8x?oc=5",
+      "published": "Fri, 18 Dec 2026 05:58:18 GMT",
+      "summary": "Asian markets mixed after BOJ hikes rate to 1.5%; U.S. futures dip on Micron outlook &nbsp;&nbsp; Seeking Alpha",
+      "query": "global commodities supply chain manufacturing investment"
+    },
+    {
+      "title": "Sprott Uranium Trust in Advanced Talks to Buy Yellow Cake - Investing News Network",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CeWhpc3J6NUt3LUFqT1FOZ3dNMjZTM1hDdXVnNjBhSHZaMDBqREZjaHJKYV96WDhLSnU0dW41ZXhuemMyd0RwTXRfZDVyejUwbFFVNmxiTTl2dUR1ZDFRMXRxbDNMNFFkaE9V?oc=5",
+      "published": "Fri, 18 Dec 2026 20:23:00 GMT",
+      "summary": "Sprott Uranium Trust in Advanced Talks to Buy Yellow Cake &nbsp;&nbsp; Investing News Network",
+      "query": "global commodities supply chain manufacturing investment"
+    },
+    {
+      "title": "7 Best Silver ETFs to Buy in 2027 - US News Money",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPS0NmOVlOUkdjOHpwRDRtNk1tUWNmcThCaGtoeG9EbC11alVmZl9DWmdRZkhud3diMmpDMkM4TExVcTZrdjVveGxPbHZyOEpvdHdCb1YwN0VKcThEWk9vSGhuYXJqWWVPWDBGYXpvT1VFcFIyR0ZQTmNhQ01OTUVFbmtn?oc=5",
+      "published": "Mon, 14 Dec 2026 20:42:00 GMT",
+      "summary": "7 Best Silver ETFs to Buy in 2027 &nbsp;&nbsp; US News Money",
+      "query": "global commodities supply chain manufacturing investment"
+    },
+    {
+      "title": "Yellow Cake, SPUT Plan $10B Uranium Fund in Landmark Merger Deal - Global Banking & Finance Review",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ0FGZ1UzZ3BqZjhoQ2Vha3ZSTHVkSW1malpoMHFnMGdTSHNCM2RGSUo0dVJYeC1ONDctQzRza09OODRsbmdzTXhSTzNQclBYdDEtN1NrZm54NUhsR1dIX2Y1aEZSMC1wWDd5aXd3YjVZLVU2ZnFGY3FqMU13NDNZRFR1bmRnY2Z6dWVSWW93V2ZvcVp0S1kzT3ItSkxOUFZU?oc=5",
+      "published": "Fri, 18 Dec 2026 08:32:15 GMT",
+      "summary": "Yellow Cake, SPUT Plan $10B Uranium Fund in Landmark Merger Deal &nbsp;&nbsp; Global Banking & Finance Review",
+      "query": "global commodities supply chain manufacturing investment"
+    },
+    {
+      "title": "EU report urges rare earth production boost to cut China dependence - S&P Global",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZzB6alRwTVhGYWRUUXIwbHVpTXdkQXBKYXdsazZIb1ZXR1J5QU9KX0xiMmxURUlyZzNtemtfdnNJQVBjSkZsLS1wcGt2RmZWREdBRFJXeE5vWlBkTGNkTTZkcVQxdHdTR1V3MGxhd2lqc0tNSUJ1eV9lWkNXd21tY2tGM0dmM2hoYllnV0dNYmNNVElNUVNSTUNNYXpsXzZLcEFMUjBlMlFfOHBKOFE2cUhjRXQ5emtySzRZX0lKYnJrTE05QVhmMk9yeFFaYmV3NzZWLU1kQVJSQQ?oc=5",
+      "published": "Sat, 19 Dec 2026 05:07:17 GMT",
+      "summary": "EU report urges rare earth production boost to cut China dependence &nbsp;&nbsp; S&P Global",
+      "query": "global commodities supply chain manufacturing investment"
+    },
+    {
+      "title": "India, Arab nations seek to boost ties with partnerships in energy, manufacturing - Arab News",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVDlaSmVkWlJMQjZ6TDJ2OFoyUjVaZ3hrZmZQVEJORzQzZDJqN1g2V3RnTEp3dU9iT3NmMktSYkNORk5JY1dmZjB4YVdxN1BmMnJndTN6aGlGWUZyQ0oyQTRvMjNRVmVqbVlHR2d5X1JGbEtreGtsLS1XOS1sdjc2cGZvUHhtWXczUU1XakkwbGpoTGVJOVNSTW5HZXI0U1o2elZIeGszUm5qWVBNVWJUZWVkYzFhTERKZWc?oc=5",
+      "published": "Sat, 19 Dec 2026 12:55:47 GMT",
+      "summary": "India, Arab nations seek to boost ties with partnerships in energy, manufacturing &nbsp;&nbsp; Arab News",
+      "query": "global commodities supply chain manufacturing investment"
+    },
+    {
+      "title": "WisdomTree Launches AI Infrastructure Fund (WAGI) - Yahoo Finance Australia",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWXpDTlNkcUcta3E2Z3ExRjRBYXNWUlJJR25STThWRnJHLXVxVURyZnJuWTBVQWpTVnEtZ3gwUWtxUUs2R04zZkFkRFlXVVdQNHNLY3hObmpLVFFlak9rQktXNkZJdGE2ZHhNb2lib0t3OVJfNy1HaXlPaXVYMVdULXZHUjhDMmN4OGRPdkJsNlk3Zmhpbnc?oc=5",
+      "published": "Thu, 17 Dec 2026 11:00:00 GMT",
+      "summary": "WisdomTree Launches AI Infrastructure Fund (WAGI) &nbsp;&nbsp; Yahoo Finance Australia",
+      "query": "global commodities supply chain manufacturing investment"
+    },
+    {
+      "title": "Rare Earths Market Forecast: Top Trends for Rare Earths in 2027 - Investing News Network",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QX2E2R2l4TmJBMWRUcHJQMUlHaWwxYmdhRzNFOUlhdWZPWm1vdWNYbUlrM2Y1WlNDT1ZOUGZCQ0RQZGdfbVhIRGlFUElQOFlVM3lTV0pnbFlweGM?oc=5",
+      "published": "Tue, 15 Dec 2026 22:00:00 GMT",
+      "summary": "Rare Earths Market Forecast: Top Trends for Rare Earths in 2027 &nbsp;&nbsp; Investing News Network",
+      "query": "global commodities supply chain manufacturing investment"
+    },
+    {
+      "title": "US flash PMI signals abrupt economic slowdown as manufacturing output contracts - S&P Global",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZVhzT0JkMDdoU0RmWWtKRFNXY1lFb0EtdG5HX1hWOHc5YTFnZGZLakJCMG04aEJVUnJKOTlnWl9MUEZ5dGNvN1ZPS0NQWmExaExLLW1mNkdjNnp1bWhidFVRUzF4bFNBT0xwU3Awa3BDdUpwZVpYWmJYRWxmT1QxQlVlZVlUejQ3VVpfR1FaM2ZPQmtjVldkN2xPR0RRRHhOVVJONVNXR0ZjS1BjeWtiejBwR3RYZ1JuSWNsR3J6aEFrN1dXSnYwbjkxRFB5WVdCN1VrTThYZUhaeFItR3M3a29BMHBrUjJ2Rkp3Y2k5MA?oc=5",
+      "published": "Thu, 17 Dec 2026 11:35:12 GMT",
+      "summary": "US flash PMI signals abrupt economic slowdown as manufacturing output contracts &nbsp;&nbsp; S&P Global",
+      "query": "global commodities supply chain manufacturing investment"
+    },
+    {
+      "title": "Quantinuum Announces Strategic Investment in Monarch Quantum to Strengthen U.S. Supply Chain for Utility-Scale Quantum Computing - Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMnVudGI2SDhCeUk3c3E0SmRBWEdhNGZxSHVydmZqREFwVWRyUHd6VmhvdU52bUF4OGpXYVVvSzRCd29nWW1MSEl3MzhYTzl2ZDRNemY2a3dEQTVuaWgwbVdBWUNoQ0lCSXpHV294TUxXMkNYNnVEU1B3TlNXTU1IVzZUTEJ6cmFLLURhdnVxdDF1Nk1LNGFRdG5mVDZ0QUk?oc=5",
+      "published": "Tue, 15 Dec 2026 13:00:00 GMT",
+      "summary": "Quantinuum Announces Strategic Investment in Monarch Quantum to Strengthen U.S. Supply Chain for Utility-Scale Quantum Computing &nbsp;&nbsp; Yahoo Finance Singapore",
+      "query": "global commodities supply chain manufacturing investment"
+    },
+    {
+      "title": "Taiwan's Exports Are Booming. Is Its Economy Becoming Too Dependent on AI? - 天下雜誌",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aeWZ0MjJOamNKczFxa2JQOWt3TUpBZ3I5LTJWY1FtZVVZNFpURUcwOE8zRzZVZjhOeElrcVl2SEg5eTVUcU81aG1TLTN2Q0QyU28zeUZyTWFsSXZGTVNPVlZNWVdaOTQ?oc=5",
+      "published": "Thu, 17 Dec 2026 01:23:20 GMT",
+      "summary": "Taiwan's Exports Are Booming. Is Its Economy Becoming Too Dependent on AI? &nbsp;&nbsp; 天下雜誌",
+      "query": "Taiwan listed companies AI server power cooling optical communication supply chain"
+    },
+    {
+      "title": "CICC 2027 Annual Outlook | AIDC Energy Infrastructure: Seeking Structural Growth Opportunities - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRzVtSWN1ZVpyWVBQeDVqenU5Y2dBSk1Md0VYUWJRYnZTQUJmYTZmTFBKWS1oWUQzREc1SXludzNnSUNST29CSXQtd1AwWTV1RVJxOGdBRjE4MlNtZnlwX01OSkV2U2ZwZTgxY05rVGh0UDV4TEZONHVick50aXNWZ2NPM1hBMGN0bjhfZk5qRWNRUlc3VDhrb0ZmU3E2bERlQnkwRDI3SzRzYW1aVkJCbzByWjhYZlFkdEZacA?oc=5",
+      "published": "Fri, 18 Dec 2026 06:21:19 GMT",
+      "summary": "CICC 2027 Annual Outlook | AIDC Energy Infrastructure: Seeking Structural Growth Opportunities &nbsp;&nbsp; 富途牛牛",
+      "query": "Taiwan listed companies AI server power cooling optical communication supply chain"
+    }
+  ],
+  "collection_errors": [],
+  "limitations": [
+    "RSS headlines/snippets are not full-text article crawling.",
+    "News coverage is not a complete census of all global public information.",
+    "Market-flow claims require independent market-data sources."
+  ]
+}
